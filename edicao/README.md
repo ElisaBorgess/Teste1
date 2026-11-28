@@ -1,6 +1,6 @@
 # Edição dos vídeos (Remotion)
 
-Estilo: legendas brancas em caixa alta (Montserrat Black, 1 a 3 palavras, palavras-chave em amarelo), zoom alternado de 13% a cada corte, pausas cortadas (>0,3 s), inserts ilustrados em traço fino sobre papel bege (Higgsfield), cartelas serifadas (Playfair) com órbitas, listas numeradas, whoosh nos inserts e música baixa (6%).
+Estilo: legendas só nas frases-chave listadas em "frases" no plano (Montserrat Black, caixa alta, palavras-chave em amarelo), zoom alternado de 13% a cada corte, pausas cortadas (>0,3 s), cartelas serifadas (Playfair) com órbitas, listas numeradas, whoosh nos inserts.
 
 Fluxo:
 1. Baixar os .MOV do Drive para `brutos/`.
