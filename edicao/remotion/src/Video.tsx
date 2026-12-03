@@ -4,8 +4,10 @@ import {continueRender, delayRender} from 'remotion';
 
 const SANS = 'MontserratLocal';
 const SERIF = 'PlayfairLocal';
+const INTER = 'InterLocal';
 const fontes: [string, string, FontFaceDescriptors][] = [
   [SANS, 'fontes/montserrat.woff2', {weight: '100 900'}],
+  [INTER, 'fontes/inter.woff2', {weight: '100 900'}],
   [SERIF, 'fontes/playfair.woff2', {weight: '400 900'}],
   [SERIF, 'fontes/playfair-it.woff2', {weight: '400 900', style: 'italic'}],
 ];
@@ -16,23 +18,46 @@ if (typeof document !== 'undefined') {
 const PAPEL = '#EFE9DF';
 const TINTA = '#1E1E1E';
 
-type Clip = {src: string; from: number; start: number; dur: number; zoom: number; zx?: number; zy?: number};
+type Clip = {src: string; from: number; start: number; dur: number; zoom: number; zx?: number; zy?: number; vertical?: boolean; pb?: boolean};
 type Cap = {s: number; e: number; words: {t: string; s: number; destaque?: boolean}[]};
-type Insert = {type: 'imagem' | 'video' | 'cartela' | 'passos'; s: number; e: number; src?: string; titulo?: string; sub?: string; itens?: string[]; ativo?: number};
+type Insert = {type: 'imagem' | 'video' | 'cartela' | 'passos'; s: number; e: number; src?: string; from?: number; titulo?: string; sub?: string; itens?: string[]; ativo?: number};
 type Sfx = {src: string; s: number; vol?: number};
-export type Props = {durationInFrames: number; clips: Clip[]; caps: Cap[]; inserts: Insert[]; sfx: Sfx[]; musica?: {src: string; vol: number}};
+export type Props = {durationInFrames: number; estiloLegenda?: 'hormozi' | 'inter'; clips: Clip[]; caps: Cap[]; inserts: Insert[]; sfx: Sfx[]; musica?: {src: string; vol: number}};
 
 const ClipView: React.FC<{c: Clip}> = ({c}) => {
   const f = useCurrentFrame();
   // leve deriva dentro do plano fechado, para não parecer congelado
   const drift = c.zoom > 1 ? interpolate(f, [0, c.dur], [0, 0.015]) : 0;
+  const filtro = c.pb ? 'grayscale(1) contrast(1.05)' : undefined;
+  if (c.vertical) {
+    return (
+      <AbsoluteFill style={{overflow: 'hidden', background: 'black', filter: filtro}}>
+        <OffthreadVideo src={staticFile(c.src)} startFrom={c.from} muted
+          style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(40px) brightness(0.6)', transform: 'scale(1.15)'}} />
+        <OffthreadVideo src={staticFile(c.src)} startFrom={c.from}
+          style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'contain'}} />
+      </AbsoluteFill>
+    );
+  }
   return (
-    <AbsoluteFill style={{overflow: 'hidden'}}>
+    <AbsoluteFill style={{overflow: 'hidden', filter: filtro}}>
       <OffthreadVideo
         src={staticFile(c.src)}
         startFrom={c.from}
         style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${c.zoom + drift})`, transformOrigin: `${(c.zx ?? 0.5) * 100}% ${(c.zy ?? 0.4) * 100}%`}}
       />
+    </AbsoluteFill>
+  );
+};
+
+const LegendaInter: React.FC<{c: Cap}> = ({c}) => {
+  const f = useCurrentFrame();
+  const op = interpolate(f, [0, 4], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 150}}>
+      <div style={{fontFamily: INTER, fontWeight: 400, fontSize: 64, lineHeight: 1.2, color: 'white', textAlign: 'center', maxWidth: 1500, opacity: op}}>
+        {c.words.map((w) => w.t).join(' ')}
+      </div>
     </AbsoluteFill>
   );
 };
@@ -82,7 +107,7 @@ const InsertView: React.FC<{i: Insert}> = ({i}) => {
         <Papel>
           {i.type === 'imagem'
             ? <Img src={staticFile(i.src!)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`}} />
-            : <OffthreadVideo src={staticFile(i.src!)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
+            : <OffthreadVideo src={staticFile(i.src!)} startFrom={i.from ?? 0} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
         </Papel>
       </AbsoluteFill>
     );
@@ -137,7 +162,7 @@ export const Video: React.FC<{data: Props}> = ({data}) => (
       <Sequence key={'i' + k} from={i.s} durationInFrames={i.e - i.s}><InsertView i={i} /></Sequence>
     ))}
     {data.caps.map((c, k) => (
-      <Sequence key={'l' + k} from={c.s} durationInFrames={c.e - c.s}><Legenda c={c} /></Sequence>
+      <Sequence key={'l' + k} from={c.s} durationInFrames={c.e - c.s}>{data.estiloLegenda === 'inter' ? <LegendaInter c={c} /> : <Legenda c={c} />}</Sequence>
     ))}
     {data.sfx.map((s, k) => (
       <Sequence key={'s' + k} from={s.s}><Audio src={staticFile(s.src)} volume={s.vol ?? 0.5} /></Sequence>
