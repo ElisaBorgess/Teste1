@@ -19,6 +19,7 @@ def words(n):
 clips, caps, mapa = [], [], []   # mapa: (arquivo, src_ini, src_fim, out_ini_frame)
 out = 0
 zoom_i = 0
+todas = []
 dest = {d.lower() for d in plano.get('destaques', [])}
 corr = plano.get('correcoes', {})
 def txt(w):
@@ -49,6 +50,7 @@ for n, a, b in plano['segmentos']:
             caps.append({'s': max(out, s), 'e': None, 'words': [{'t': txt(x['w']), 's': out + round((x['s'] - si) * FPS), 'destaque': txt(x['w']).lower().strip('-') in dest} for x in g]})
             g.clear()
         for w in bl:
+            todas.append((w, out + round((w['s'] - si) * FPS)))
             g.append(w)
             junto = ' '.join(x['w'] for x in g)
             if len(g) >= 3 or len(junto) >= 14 or re.search(r'[.,;!?…]$', w['w']): fecha()
@@ -78,6 +80,26 @@ for ins in plano.get('inserts', []):
 # legenda sai de cima de cartelas e listas (o texto já está na tela)
 cobre = [(i['s'], i['e']) for i in inserts if i['type'] in ('cartela', 'passos')]
 caps = [c for c in caps if not any(c['s'] < e and c['e'] > s for s, e in cobre)]
+
+# só frases de destaque, se o plano listar
+def norm(t): return re.sub(r'[^\wà-ú]', '', t.lower())
+if 'frases' in plano:
+    seq = [norm(w['w']) for w, _ in todas]
+    novas = []
+    for fr in plano['frases']:
+        alvo = [norm(x) for x in fr.split()]
+        achou = [i for i in range(len(seq)) if seq[i:i+len(alvo)] == alvo]
+        if not achou: print('NÃO ACHEI:', fr); continue
+        ws = todas[achou[0]:achou[0]+len(alvo)]
+        for k in range(0, len(ws), 3):
+            ch = ws[k:k+3]
+            novas.append({'s': ch[0][1], 'e': None, 'words': [{'t': txt(w['w']), 's': f, 'destaque': txt(w['w']).lower() in dest} for w, f in ch]})
+    novas.sort(key=lambda c: c['s'])
+    for i, c in enumerate(novas):
+        fim = c['words'][-1]['s'] + 14
+        nxt = novas[i+1]['s'] if i+1 < len(novas) else out
+        c['e'] = max(c['s'] + 8, min(fim, nxt))
+    caps = [c for c in novas if not any(c['s'] < e and c['e'] > s for s, e in cobre)]
 
 edl = {'durationInFrames': out, 'clips': clips, 'caps': caps, 'inserts': inserts, 'sfx': sfx}
 if plano.get('musica'): edl['musica'] = plano['musica']
