@@ -1,0 +1,88 @@
+{
+ "base": "/home/user/edicao/v4",
+ "pasta": "v4/",
+ "saida": "edl_v4.json",
+ "estilo_legenda": "inter",
+ "caixa_alta": false,
+ "gap": 0.8,
+ "pad_i": 0.12,
+ "pad_f": 0.2,
+ "zoom": 1.08,
+ "correcoes": {},
+ "segmentos": [
+  [
+   "IMG_7897",
+   3.5,
+   25.2
+  ],
+  [
+   "IMG_7897",
+   36.0,
+   42.2
+  ],
+  [
+   "IMG_7902",
+   2.8,
+   18.2
+  ],
+  [
+   "IMG_7903",
+   1.9,
+   72.1
+  ],
+  [
+   "IMG_7904",
+   1.0,
+   29.7
+  ],
+  [
+   "IMG_7905",
+   2.1,
+   113.25
+  ],
+  [
+   "IMG_7905",
+   122.62,
+   130.8
+  ],
+  [
+   "IMG_7906",
+   2.0,
+   32.5
+  ],
+  [
+   "IMG_7906",
+   42.6,
+   52.3
+  ],
+  [
+   "IMG_7907",
+   1.2,
+   10.9
+  ],
+  [
+   "IMG_7909",
+   3.4,
+   14.7
+  ],
+  [
+   "IMG_7909",
+   22.9,
+   29.5
+  ],
+  [
+   "IMG_7910",
+   2.2,
+   6.8
+  ]
+ ],
+ "frases": [
+  "quase me matou por dentro",
+  "Quais livros eu gosto?",
+  "eu não precisava morrer por dentro pra fazer isso",
+  "começar por aquilo que tu rejeita",
+  "se perdoe por trabalhar 12 horas",
+  "A vida é muito maior"
+ ],
+ "inserts": []
+}
