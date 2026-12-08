@@ -1,0 +1,192 @@
+{
+ "base": "/home/user/edicao/v2",
+ "pasta": "v2/",
+ "saida": "edl_v2.json",
+ "estilo_legenda": "inter",
+ "caixa_alta": false,
+ "gap": 0.8,
+ "pad_i": 0.12,
+ "pad_f": 0.2,
+ "zoom": 1.08,
+ "correcoes": {
+  "tbh": "TDAH",
+  "iaas": "IAs",
+  "iao": "IA",
+  "bravo": "bom",
+  "inseticível": "inseticida"
+ },
+ "segmentos": [
+  [
+   "IMG_7544",
+   9.5,
+   245.6
+  ],
+  [
+   "IMG_7544",
+   254.5,
+   331.8
+  ],
+  [
+   "IMG_7544",
+   336.3,
+   358.0
+  ],
+  [
+   "IMG_7544",
+   372.8,
+   425.0
+  ],
+  [
+   "IMG_7544",
+   429.3,
+   659.0
+  ],
+  [
+   "IMG_7544",
+   677.6,
+   728.6
+  ],
+  [
+   "IMG_7541",
+   0,
+   11.2,
+   {
+    "sem_zoom": true
+   }
+  ],
+  [
+   "IMG_7544",
+   729.3,
+   805.4
+  ],
+  [
+   "IMG_7544",
+   807.0,
+   829.0
+  ],
+  [
+   "IMG_7544",
+   835.2,
+   997.4
+  ],
+  [
+   "IMG_7545",
+   0,
+   18.6,
+   {
+    "sem_zoom": true
+   }
+  ],
+  [
+   "IMG_7544",
+   999.3,
+   1000.77
+  ],
+  [
+   "IMG_7536",
+   0,
+   13.6,
+   {
+    "vertical": true,
+    "pb": true,
+    "legenda_total": true,
+    "inteiro": true
+   }
+  ]
+ ],
+ "frases": [
+  "criação de conteúdo é costume",
+  "eu quero trazer uns conteúdos mais eu",
+  "a gente tá se descobrindo todos os dias",
+  "Deixar a tua vida passar em branco",
+  "o que a gente mais precisa é de pessoas de verdade",
+  "múltiplos interesses, mas é quem eu sou",
+  "é bom treinar a paciência => paciência é bom treinar",
+  "E ninguém nasce perfeito => ninguém nasce perfeito",
+  "É só ir construindo a sua realidade",
+  "Eu acho que você vai se tornando => você vai se tornando",
+  "Mas eu espero que você goste de quem eu sou => eu espero que você goste de quem eu sou"
+ ],
+ "inserts": [
+  {
+   "type": "video",
+   "src": "v2/IMG_7535.mp4",
+   "from": 1,
+   "em": [
+    "IMG_7544",
+    34.5
+   ],
+   "dur": 4
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7542.mp4",
+   "from": 0,
+   "em": [
+    "IMG_7544",
+    66.5
+   ],
+   "dur": 3
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7530.mp4",
+   "from": 4,
+   "em": [
+    "IMG_7544",
+    569.5
+   ],
+   "dur": 4
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7534.mp4",
+   "from": 3,
+   "em": [
+    "IMG_7544",
+    574.0
+   ],
+   "dur": 4
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7537.mp4",
+   "from": 0.5,
+   "em": [
+    "IMG_7544",
+    650.0
+   ],
+   "dur": 4
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7550.mp4",
+   "from": 3,
+   "em": [
+    "IMG_7544",
+    893.5
+   ],
+   "dur": 5
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7531.mp4",
+   "from": 1.5,
+   "em": [
+    "IMG_7544",
+    946.0
+   ],
+   "dur": 4
+  },
+  {
+   "type": "video",
+   "src": "v2/IMG_7532.mp4",
+   "from": 2,
+   "em": [
+    "IMG_7544",
+    958.0
+   ],
+   "dur": 3
+  }
+ ]
+}
