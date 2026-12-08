@@ -1,37 +1,48 @@
-# Funil de destaques do Instagram
+# Destaques do Instagram (@elisaborgesyt)
 
 Objetivo: transformar visita no perfil em inscrito no YouTube e na newsletter.
-Ordem dos destaques: Comece aqui → Vídeos → Leituras → Newsletter.
+Tese que costura tudo: "primeiro crie. depois, torne-se quem criou."
+Ordem: comece aqui · do zero · vídeos · leituras · cartas
 
-## Destaque 1 · "comece aqui" (12 stories)
+Capas: fotos reais em tom neutro, sem ícone pronto. Sugestão: papel com a palavra escrita à mão, mãos segurando um livro, janela com luz lateral. O nome do destaque vai em minúsculas, uma ou duas palavras.
 
-Texto curto, em minúsculas, tom de diário. Um story = uma ideia. Fatos só do que a Elisa já contou (registro.md).
+Regras: texto curto, em minúsculas, tom de diário, um story = uma ideia. Fatos só do que a Elisa contou (registro.md). Sem travessão, sem palavras proibidas (guias/marca-bastidor.md).
+
+## 1 · "comece aqui" (12 stories)
 
 | # | Função | Texto na tela | Imagem sugerida |
 |---|---|---|---|
-| 1 | Gancho | na primeira noite no meu apartamento, eu sentei na cama no meio das caixas e chorei. | Foto do apartamento ou das caixas |
-| 2 | Tensão | não era tristeza. eu demorei dias pra entender o que era. | Detalhe da cama ou janela |
-| 3 | Contexto | eu era a mulher responsável. 12 horas por dia na frente do computador. do trabalho pro curso, do curso pra casa. | Mesa de trabalho, tela |
-| 4 | Ferida | por fora, tudo certo. por dentro, se alguém perguntasse do que eu gostava fora do trabalho, eu travava. | Rosto, luz baixa |
-| 5 | Conflito | decidi pedir demissão pra abrir minha empresa. minha mãe pediu pra eu esperar até o fim do ano. | Celular, caderno |
-| 6 | Virada | eu fui mesmo assim. com medo. e meu chefe virou o primeiro cliente da minha empresa. | Notebook aberto |
-| 7 | Clímax | depois veio o apartamento. e aquela noite. eu chorei porque, pela primeira vez, eu não precisava ser personagem nenhum. só eu. | Apartamento hoje |
-| 8 | Ideia | uma frase que o nietzsche pegou de um poeta grego me explicou tudo: torna-te quem tu és. é um verbo. a gente não se encontra parada. | Livro ou desenho da frase |
-| 9 | O perfil | é sobre isso que eu falo aqui: identidade, ambição sem perder a alma, leituras e vida real. sem fórmula. só uma pessoa pensando em voz alta. | Você gravando |
-| 10 | Espelho | se você conquistou coisas por fora e ainda se sente dividida por dentro, você está no lugar certo. | Você olhando pra câmera |
-| 11 | CTA 1 | o vídeo inteiro dessa história está no youtube. começa por ele. [sticker de link] | Thumb do vídeo "Meter o louco" |
-| 12 | CTA 2 | e toda semana eu escrevo sobre isso na newsletter. me segue aqui pra eu te ver na sua próxima versão. [sticker de link] | Você acenando |
+| 1 | Gancho | na primeira noite no meu apartamento, eu sentei no meio das caixas e chorei. | Caixas, cama |
+| 2 | Tensão | não era tristeza. eu demorei dias pra entender o que era. | Janela |
+| 3 | Contexto | eu era a responsável. 12 horas por dia no computador. do trabalho pro curso, do curso pra casa. | Mesa, tela |
+| 4 | Ferida | e eu planejava tudo. curso, planilha, método. começar mesmo, quase nunca. | Caderno cheio |
+| 5 | Conflito | um dia pedi demissão pra abrir minha empresa. minha mãe pediu pra eu esperar até o fim do ano. | Celular, mãos |
+| 6 | Virada | eu fui com medo. e meu chefe virou meu primeiro cliente. | Notebook aberto |
+| 7 | Clímax | naquela noite no apartamento eu entendi: eu não me encontrei antes de ir. eu fui me encontrando indo. | Apartamento hoje |
+| 8 | Ideia | é por isso que tudo aqui parte de uma frase: primeiro crie. depois, torne-se quem criou. | Frase escrita à mão |
+| 9 | O perfil | aqui eu falo do que vem antes da técnica: medo de ser vista, plano que vira esconderijo, cabeça que quer tudo e os livros que me ajudam a pensar. | Você gravando |
+| 10 | Espelho | se você sabe muito, pensa muito e começa pouco, fica. [enquete: "isso é você?" sim / muito] | Você olhando pra câmera |
+| 11 | CTA 1 | essa história inteira virou vídeo no youtube. começa por ele. [link] | Thumb "Chorei na primeira noite" |
+| 12 | CTA 2 | e toda semana eu escrevo uma carta sobre isso. [link] me conta aqui: o que você tá adiando começar? [caixinha] | Você acenando |
 
-Regras: story 1 sem sticker, só a frase grande. Usar enquete ou caixinha no story 10 ("isso é você?" sim / muito) para aumentar o engajamento do destaque.
+A frase do story 7 é uma proposta de leitura: a Elisa precisa confirmar se é assim que ela sente.
 
-## Destaque 2 · "vídeos"
+## 2 · "do zero" (diário do perfil, atualizar toda semana)
 
-Um story por vídeo do YouTube: thumb + frase da thumb + sticker de link. Atualizar a cada lançamento, o mais novo primeiro.
+Prova em construção: números pequenos ditos sem vergonha.
+- Story fixo de abertura: "comecei esse perfil do zero. no primeiro dia, éramos 6 pessoas aqui. e eu comecei mesmo assim."
+- Um story por semana: número real de seguidores + o que eu postei + uma coisa que eu aprendi (uma frase). Mais recente primeiro.
+- Quando um vídeo ou reel passar de um marco, entra aqui com print.
 
-## Destaque 3 · "leituras"
+## 3 · "vídeos"
 
-Um story por autor já usado nos vídeos: capa do livro + uma frase sua sobre o que ele mudou em você + link do vídeo onde ele aparece. (Precisa das frases da Elisa.)
+Um story por vídeo do YouTube: thumb + frase da thumb + link. O mais novo primeiro.
 
-## Destaque 4 · "newsletter"
+## 4 · "leituras"
 
-3 stories: o que ela é (1 frase), um trecho de uma edição, link de inscrição.
+Um story por autor já usado: capa do livro + uma frase da Elisa sobre o que ele mudou nela + link do vídeo.
+Autores até agora: Nietzsche, Montaigne, Brené Brown, Alan Watts, Oliver Burkeman. (Faltam as frases dela.)
+
+## 5 · "cartas" (newsletter)
+
+3 stories: o que é ("uma carta por semana sobre o que eu tô aprendendo a viver"), um trecho de uma edição, link de inscrição.
