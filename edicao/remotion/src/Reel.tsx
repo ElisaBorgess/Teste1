@@ -48,6 +48,14 @@ const InsertLayer: React.FC<{ins: Insert}> = ({ins}) => {
   const len = Math.round(ins.dur * FPS);
   const opacity = interpolate(f, [0, 3, len - 8, len], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const scale = interpolate(f, [0, len], [1.0, 1.08]);
+  if (ins.kind === 'card') {
+    const pop = interpolate(f, [0, 8], [0.92, 1], {extrapolateRight: 'clamp'});
+    return (
+      <AbsoluteFill style={{opacity, backgroundColor: 'rgba(0,0,0,0.55)'}}>
+        <Img src={staticFile(ins.src)} style={{position: 'absolute', top: 300, left: 90, width: 900, borderRadius: 36, boxShadow: '0 30px 80px rgba(0,0,0,0.6)', transform: `scale(${pop})`}} />
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{opacity, backgroundColor: '#000'}}>
       <AbsoluteFill style={{transform: `scale(${scale})`}}>

@@ -1,0 +1,4 @@
+{"id":"R20-Theo","title":{"sans":["Perguntaram pro meu filho"],"serif":"onde eu estava.","end":7.0},
+"cuts":[["theo",1.9,4.3],["theo",7.0,11.6],["theo",12.5,14.6],["theo",15.6,17.3],["theo",20.6,22.9],["theo",25.2,26.5],["theo",29.3,31.1],["theo",32.9,33.7],["theo",53.5,58.8],["theo",78.2,81.6],["theo",96.3,100.0]],
+"keys":["Rio de Janeiro,","prêmio.","bom artista.","quadros.","sim!","saudade!","papai."],
+"inserts":[{"src":"theo_whats.jpg","kind":"card","at_word":"saudade!","dur":4.5}]}
