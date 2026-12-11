@@ -5,7 +5,8 @@ spec: {id, title:{sans,serif,end?}, cuts:[[clip,from,to],...], keys:[...], fix:{
 """
 import json, sys, re, unicodedata
 spec = json.load(open(sys.argv[1])); WD = sys.argv[2]
-GAP = spec.get('gap', 0.32); PRE, POST = 0.08, 0.14
+RAW = spec.get('raw', False)
+GAP = 99 if RAW else spec.get('gap', 0.32); PRE, POST = 0.08, 0.14
 norm = lambda s: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode())
 keys = {norm(k) for k in spec.get('keys', [])}
 fix = spec.get('fix', {})
@@ -40,9 +41,10 @@ for cut in spec['cuts']:
         else: runs[-1].append(w)
     for r in runs:
         s0 = max(a, r[0][0] - PRE); s1 = min(b + 0.35, r[-1][1] + POST)
+        if RAW: s0, s1 = a, b
         if s1 <= s0: continue
         zoom = opt.get('zoom', 1.0 if z % 2 == 0 else 1.09); z += 1
-        ps = pieces(clip, s0, s1, [w[0] for w in r])
+        ps = [(s0, s1)] if RAW else pieces(clip, s0, s1, [w[0] for w in r])
         def tl(x):  # tempo da fonte -> tempo da timeline
             o = acc
             for pa, pb in ps:
