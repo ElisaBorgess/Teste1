@@ -10,6 +10,7 @@ Os textos completos ficam no Notion (página "Conteúdos": vídeos na coluna da 
 | 22/11 | O que sempre volta | EU LARGO TUDO QUE COMEÇO. e descobri que isso não é um defeito | Constância de estação | Alan Watts | Constância de estação | Dado surpreendente (lista do que largou) | Ordem contrária; pergunta de seleção; mapa de níveis |
 | 22/11 | Custou um carro | 6 MESES DEPOIS: o que mudou na minha vida (e do que eu abri mão) | Seis meses | Oliver Burkeman | Preço do sim | Pergunta incômoda | Número pessoal (vlog); medida de algo invisível; aviso |
 | 08/12 | (reel avulso) | Faxina de desculpas antes de 2027 (roteiros/reels/2026-12-08-faxina-de-desculpas.md) | n/a | Aristóteles (virtude pela prática) | Faxina de desculpas | Afirmação com objeto inesperado | n/a |
+| 11/12 | (série de reels) | Série multipotenciais, 5 reels (roteiros/reels/2026-12-11-serie-multipotenciais.md) | n/a | Art & Fear; Fernando Pessoa; Steve Jobs; Da Vinci (Isaacson); Kurt Vonnegut | Teoria da aula de cerâmica; várias com endereço; três estágios; curiosidade sem permissão; teste do jantar | Teoria com nome; identidade elogiosa; pergunta de seleção; detalhe estranho; aviso | n/a |
 
 Títulos seguem os padrões de `analises/2026-11-22-titulos-virais-youtube.md`.
 
