@@ -21,3 +21,16 @@ então faz a sua hoje. pode ser uma pasta no celular, um caderno ou uma caixa de
 salva pra começar a sua caixa hoje. e me conta aqui: o que entraria primeiro na sua?
 
 #criacaodeconteudo #multipotencial #processocriativo #autoconhecimento
+
+## Legenda curta (v2, menos de 500 caracteres; preferir esta em reels)
+a coreógrafa twyla tharp começa todo projeto com uma caixa vazia.
+
+tudo que chama a atenção dela entra ali: recorte, livro, frase de guardanapo. sem decidir pra que serve. quando trava, ela abre a caixa.
+
+eu fazia o contrário: tentava decidir quem eu era antes de criar. e não postava.
+
+faz a sua hoje: uma pasta no celular chamada "o que me chama". 30 dias, sem justificar. o que mais se repetir lá dentro é o seu primeiro post.
+
+salva e me conta: o que entraria primeiro?
+
+#multipotencial #processocriativo #criacaodeconteudo
