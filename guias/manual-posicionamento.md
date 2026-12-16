@@ -150,3 +150,14 @@ Diferentes das que já estão em `analises/2026-12-08-curadoria-docs-drive.md`.
 - O conceito batizado aparece depois, explicado?
 - Está dentro de um dos 4 pilares?
 - Tem algo que só você poderia dizer (uma cena, um fato seu, uma leitura)?
+
+---
+
+## 9. Emoji assinatura: 🧵
+
+Por quê: é a linha que junta todos os interesses (o conceito central e o produto Costura). Também é o fio de Ariadne, o fio que guia alguém para fora do labirinto, e casa com o arquétipo da sábia que conduz (bastidor, nunca explicar isso em público). O carretel vermelho conversa com o acento vermelho das artes.
+
+Onde usar: no nome do perfil (Elisa Borges 🧵), no fim da bio, como assinatura discreta no fim de legendas e stories, na capa do destaque "comece aqui". Um só, sempre o mesmo, sem excesso.
+
+Apoio (raro): ✍️ para bastidor de escrita, 🗝️ para começos e recomeços.
+Evitar: 🕯️ ✨ 🔮 🌙 (leem como espiritualidade, regra 8).
