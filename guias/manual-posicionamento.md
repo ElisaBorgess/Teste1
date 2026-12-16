@@ -16,12 +16,18 @@ Os nomes que a gente criou (costura, inteligência de vitrine, constância de es
 
 ## 2. Frase de valor
 
-**Principal:** eu ajudo quem gosta de muita coisa a começar a criar conteúdo sem travar e sem virar personagem.
+**Principal (v2, 16/12):** você não precisa escolher um nicho. eu te ajudo a juntar tudo o que você gosta num perfil que as pessoas entendem, e a postar ainda essa semana.
 
-**Versões curtas (bio, apresentação, collab):**
-- conteúdo pra quem gosta de tudo e trava na hora de postar
-- pra quem sabe muito, pensa muito e começa pouco
-- criar conteúdo sendo você inteira, sem escolher um nicho só
+Por que converte: quebra uma crença (inimigo: "escolha um nicho"), entrega um resultado que dá pra ver (um perfil que as pessoas entendem), tem prazo curto (essa semana) e não pede pra pessoa abrir mão de nada. Não promete seguidores: a prova é o próprio perfil dela crescendo do zero e o produto Costura entrega exatamente isso.
+
+**Bio (até 150 caracteres):** você não precisa escolher um nicho. eu te ajudo a juntar tudo que você gosta num perfil que as pessoas entendem ↓
+
+**Variações para testar:**
+- de "gosto de tudo e não posto nada" pra um perfil com a sua cara, em 7 dias
+- pra quem tem ideia demais, perfil parado e vergonha de postar: você sai do planejamento essa semana
+- seus mil interesses não são o problema. são o seu diferencial. eu te mostro como juntar tudo e começar
+
+**Frase antiga (vaga demais, não usar como promessa):** eu ajudo quem gosta de muita coisa a começar a criar conteúdo sem travar e sem virar personagem.
 
 **Assinatura (fecha vídeo, manifesto, destaque):** primeiro crie. depois, torne-se quem criou.
 
