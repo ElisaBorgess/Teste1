@@ -12,7 +12,7 @@ type Item = {img: string; txt: string};
 type Rodada = {s: number; e: number; nome?: string; dia: Item[]; semana: Item[]; mes: Item[]};
 type Seg = {src: string; from: number; start: number; dur: number};
 type Cap = {s: number; e: number; t: string; y?: number};
-export type ReelProps = {durationInFrames: number; segs: Seg[]; titulo?: {s: number; e: number; t: string}; rodadas: Rodada[]; caps: Cap[]};
+export type ReelProps = {durationInFrames: number; segs: Seg[]; titulo?: {s: number; e: number; t: string}; rodadas: Rodada[]; caps: Cap[]; tops?: number[]};
 
 const SOMBRA = '0 2px 10px rgba(0,0,0,0.35)';
 const txt = (size: number, peso = 500): React.CSSProperties => ({fontFamily: INTER, fontWeight: peso, fontSize: size, color: 'white', textAlign: 'center', textShadow: SOMBRA, lineHeight: 1.12});
@@ -31,15 +31,15 @@ const Linha: React.FC<{titulo: string; itens: Item[]; top: number}> = ({titulo, 
   </div>
 );
 
-const Grade: React.FC<{r: Rodada}> = ({r}) => {
+const Grade: React.FC<{r: Rodada; tops?: number[]}> = ({r, tops = [290, 950, 1350]}) => {
   const f = useCurrentFrame();
   const op = interpolate(f, [0, 3], [0, 1], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{opacity: op}}>
       {r.nome && <div style={{position: 'absolute', top: 228, width: '100%', ...txt(34, 400), opacity: 0.9}}>{r.nome}</div>}
-      <Linha titulo="todo dia" itens={r.dia} top={290} />
-      <Linha titulo="uma vez por semana" itens={r.semana} top={950} />
-      <Linha titulo="uma vez por mês" itens={r.mes} top={1350} />
+      <Linha titulo="todo dia" itens={r.dia} top={tops[0]} />
+      <Linha titulo="uma vez por semana" itens={r.semana} top={tops[1]} />
+      <Linha titulo="uma vez por mês" itens={r.mes} top={tops[2]} />
     </AbsoluteFill>
   );
 };
@@ -57,7 +57,7 @@ export const Reel: React.FC<{data: ReelProps}> = ({data}) => (
       </Sequence>
     )}
     {data.rodadas.map((r, i) => (
-      <Sequence key={'r' + i} from={r.s} durationInFrames={r.e - r.s}><Grade r={r} /></Sequence>
+      <Sequence key={'r' + i} from={r.s} durationInFrames={r.e - r.s}><Grade r={r} tops={data.tops} /></Sequence>
     ))}
     {data.caps.map((c, i) => (
       <Sequence key={'c' + i} from={c.s} durationInFrames={c.e - c.s}>
