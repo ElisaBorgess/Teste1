@@ -20,11 +20,11 @@ const txt = (size: number, peso = 500): React.CSSProperties => ({fontFamily: INT
 const Linha: React.FC<{titulo: string; itens: Item[]; top: number}> = ({titulo, itens, top}) => (
   <div style={{position: 'absolute', top, left: 0, width: '100%'}}>
     <div style={{...txt(62, 500), letterSpacing: -0.5}}>{titulo}</div>
-    <div style={{display: 'flex', justifyContent: 'center', gap: 40, marginTop: 12}}>
+    <div style={{display: 'flex', justifyContent: 'center', marginTop: 20}}>
       {itens.map((it, i) => (
-        <div key={i} style={{width: 260, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-          <Img src={staticFile(it.img)} style={{width: 200, height: 200, objectFit: 'cover', borderRadius: 4}} />
-          <div style={{...txt(31, 500), marginTop: 8, width: 260}}>{it.txt}</div>
+        <div key={i} style={{width: 290, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+          <Img src={staticFile(it.img)} style={{width: 188, height: 188, objectFit: 'cover', borderRadius: 3}} />
+          <div style={{...txt(31, 500), marginTop: 14, width: 270}}>{it.txt}</div>
         </div>
       ))}
     </div>
