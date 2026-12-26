@@ -44,3 +44,11 @@ Nome: **Costura: o kit pra montar seu perfil quando você gosta de mil coisas**
 
 - Data do encontro ao vivo.
 - Confirmar se quer o bônus do áudio, que dá cerca de 30 min de trabalho para cada 10 compradoras.
+
+## Varredura de mercado (26/12/2026)
+
+- **Mais vendidos na Hotmart e na Kiwify:** renda online, marketing e redes sociais, saúde e ansiedade. Nicho genérico de Instagram tem muita concorrência, então o recorte específico (multipotenciais que querem começar) é vantagem.
+- **IA:** é o formato que mais cresce. Segundo um blog, cursos de IA na Hotmart cresceram 700% em 2 anos, e a Hotmart já permite vender agentes treinados com o método da produtora. Nosso Agente Costura entra exatamente aí.
+- **Comunidades pagas e vínculo:** são a tendência mais citada para 2026. Proposta: grupo de 30 dias "diário do zero coletivo" no WhatsApp ou Telegram, como bônus do kit.
+- **Templates e pacotes:** vendem de R$57 a R$97, mas pedem uma página caprichada.
+- **Ressalva:** não existe ranking oficial público. As fontes são blogs de SEO e de afiliados.
