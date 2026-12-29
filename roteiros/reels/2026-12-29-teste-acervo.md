@@ -11,7 +11,7 @@ Modelo: narrar a própria vida em terceira pessoa (F94, 2,6 milhões). Voz em of
 
 **Virada:** Só que tinha um detalhe. Entre uma desistência e outra, quatro coisas sempre voltavam. Criar, escrever, ler e desenhar. Ela largava, passava um tempo, e quando via estava ali de novo. A lista do que ela abandonou era enorme. A do que nunca foi embora cabia num post-it.
 
-**Fecho:** Hoje a Elisa trabalha com marketing, lê filosofia e conversa com uma câmera. E, pelo visto, vai continuar começando coisas. O que sempre volta pra você? Me segue aqui pra eu te ver na sua próxima versão. Tchau, tchau.
+**Fecho:** Hoje a Elisa trabalha com marketing, lê filosofia e conversa com uma câmera. E, pelo visto, vai continuar começando coisas. Agora é a sua vez: comenta uma coisa que você largou e uma que sempre volta.
 
 **Legenda:**
 o material de artesanato foi usado duas vezes. eu contei.
@@ -31,9 +31,9 @@ Modelo: número, negação do óbvio e um sinal por vez (F80, 5,3 milhões). Fal
 
 **Tensão:** Falta de ideia é a desculpa oficial. Os sinais de verdade parecem trabalho, e é por isso que ninguém percebe.
 
-**Virada:** Primeiro: você troca a bio. De novo. Muda a foto, muda a cor, e o último post continua sendo de três meses atrás. Segundo: você salva mais do que posta. Sua pasta de referências tem duzentos vídeos, e o seu perfil tem quatro. O terceiro é o mais difícil de admitir. Você grava, assiste, pensa em uma pessoa específica vendo aquilo, e apaga. Você sabe exatamente quem é essa pessoa. E olha que curioso: provavelmente ela nem ia assistir até o final. Eu conheço bem isso. Eu passei muito tempo planejando coisas que nunca começaram, e eu trabalho com marketing.
+**Virada:** Primeiro: você troca a bio. De novo. Muda a foto, muda a cor, e o último post continua sendo de três meses atrás. Segundo: você salva mais do que posta. Sua pasta de referências tem duzentos vídeos, e o seu perfil tem quatro. Antes do terceiro, manda esse vídeo pra aquela pessoa que tem um perfil parado há meses. O terceiro é o mais difícil de admitir. Você grava, assiste, pensa em uma pessoa específica vendo aquilo, e apaga. Você sabe exatamente quem é essa pessoa. E olha que curioso: provavelmente ela nem ia assistir até o final. Eu conheço bem isso. Eu passei muito tempo planejando coisas que nunca começaram, e eu trabalho com marketing.
 
-**Fecho:** Então hoje, não troca a bio. Posta o vídeo que você ia apagar. E manda esse aqui pra alguém que tá no segundo sinal. Me segue aqui pra eu te ver na sua próxima versão. Tchau, tchau.
+**Fecho:** Então hoje, não troca a bio. Posta o vídeo que você ia apagar. E comenta o número do seu sinal: 1, 2 ou 3.
 
 **Legenda:**
 o terceiro sinal tem nome e sobrenome, e você pensou na pessoa agora.
@@ -55,7 +55,7 @@ Modelo: três constatações curtas que terminam em gentileza (F70, 3,3 milhões
 
 **Virada:** William James, um dos pais da psicologia, escreveu lá em 1890 que uma pessoa tem tantos eus sociais quantas são as pessoas que a reconhecem. Eu acho um alívio. Porque então você não é confusa. Você é um arquivo espalhado, com uma pasta na mão de cada um. E só existe um lugar onde todas as pastas estão juntas: você.
 
-**Fecho:** Alguém vai assistir e dizer "nossa, não sabia que você era assim". Não sabia mesmo. Agora sabe. Me segue aqui pra eu te ver na sua próxima versão. Tchau, tchau.
+**Fecho:** Alguém vai assistir e dizer "nossa, não sabia que você era assim". Não sabia mesmo. Agora sabe. Manda esse vídeo pra quem conhece mais pastas suas e pergunta: qual você acha que tá faltando?
 
 **Legenda:**
 "nossa, não sabia que você era assim."
@@ -77,7 +77,7 @@ Modelo: a história inteira na primeira frase (F75, 1,4 milhão) e um problema d
 
 **Virada:** Ninguém me avisou dessa parte. Eu achava que medo era aviso de que eu tinha escolhido errado. Aí eu encontrei uma ideia do Kierkegaard, que dizia que a angústia é a vertigem da liberdade. É como olhar pra baixo de um lugar alto: a tontura vem porque você percebe tudo que pode acontecer. Eu tava tonta. E eu tava no lugar certo. As duas coisas, na mesma noite.
 
-**Fecho:** Então, se você conseguiu o que queria e mesmo assim deu medo, isso não prova que foi um erro. Às vezes é só a altura. Me segue aqui pra eu te ver na sua próxima versão. Tchau, tchau.
+**Fecho:** Então, se você conseguiu o que queria e mesmo assim deu medo, isso não prova que foi um erro. Às vezes é só a altura. Salva pra ouvir de novo quando for a sua vez. E me segue, porque eu tô contando essa história enquanto ela acontece.
 
 **Legenda:**
 eu chorei na primeira noite no apartamento que eu sonhei em ter.

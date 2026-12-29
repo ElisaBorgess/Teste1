@@ -55,7 +55,7 @@ Cerca de 12 minutos de fala, em torno de 1.600 palavras.
 4. A ideia que ilumina (cerca de 2min30): uma fonte da lista abaixo que dá sentido à história, e um conceito batizado com nome próprio, novo a cada vídeo.
 5. O espelho (cerca de 1min30): devolve a pergunta para quem assiste.
 6. O gesto (cerca de 1 min): uma prática pequena para hoje.
-7. Fechamento (cerca de 45s): uma frase-síntese, a ponte para outro vídeo e o bordão.
+7. Fechamento (cerca de 45s): uma frase-síntese, a ponte para outro vídeo e o CTA.
 
 ## Estrutura dos shorts
 
@@ -64,17 +64,20 @@ De 60 a 90 segundos, uma ideia só, aprofundada.
 1. Gancho (até 3s)
 2. Tensão (até 15s)
 3. Virada (40 a 60s): onde mora a profundidade.
-4. Fecho: uma frase que fica, seguida do bordão.
+4. Fecho: uma frase que fica, seguida do CTA.
 
 ## Frases para reels de 12 segundos
 
 De 2 a 3 frases, entre 25 e 35 palavras, em minúsculas e com tom de diário reflexivo. Estrutura: um detalhe que só a história dela tem, o que ela fazia ou acreditava e o que entende hoje. Teste final: se outra pessoa pudesse postar exatamente aquilo, reescreva.
 
-## Bordão
+## CTA (o bordão antigo foi aposentado pela Elisa em 29/12/2026)
 
-"Me segue aqui pra eu te ver na sua próxima versão. Tchau, tchau."
+Não usar mais "Me segue aqui pra eu te ver na sua próxima versão. Tchau, tchau." Cada vídeo termina com um CTA próprio, que nasce do assunto e varia de um roteiro para o outro. Modelos tirados do acervo:
 
-É a única frase que se repete de propósito, no fim de todos os vídeos.
+- Enviar: "manda pra [pessoa bem específica]". Pode entrar no meio, antes do último item de uma lista.
+- Comentar: um número, uma palavra ou uma resposta fácil de dar.
+- Salvar: com o momento em que a pessoa vai precisar.
+- Seguir: sempre com um motivo concreto.
 
 ## Tipos de gancho para rodiziar
 
