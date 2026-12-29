@@ -1,6 +1,6 @@
-# Fotos em aprovação
+# Fotos aprovadas
 
-Status: aguardando aprovação da Elisa. Licenças CC BY e CC BY-SA pedem crédito do autor (sugestão: na legenda).
+Status: todas aprovadas pela Elisa em 29/12/2026. Licenças CC BY e CC BY-SA pedem crédito do autor (sugestão: na legenda).
 
 ## 1. Plantão no recesso
 
