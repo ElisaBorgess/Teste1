@@ -133,6 +133,8 @@ Referência: [@miareisz](https://www.instagram.com/reel/DfTFbBruPqU), 2.7M visua
 
 Por que prende: Uma imagem comum com um texto honesto sobre idade tira a culpa de quem se sente atrasada.
 
+Como gravar: 9s, 1 cena(s). Imagem: você na mesa estudando ou fazendo a coisa, câmera parada, plano médio. Voz: sem fala. Texto: um parágrafo branco no centro o vídeo todo. Música: música brasileira conhecida. CTA: nenhum.
+
 1. Gancho: Fazendo [coisa] aos [idade], porque aos [idade menor] eu [verdade engraçada]
 2. Tensão: A cena é você fazendo a coisa, sem posar
 3. Virada: O humor protege a vulnerabilidade
@@ -440,6 +442,8 @@ Referência: [@maynazupelliferreira](https://www.instagram.com/reel/Df9ZsxRsiJo)
 
 Por que prende: Retrato tão exato que a pessoa ri. Depois vem o nome do fenômeno.
 
+Como gravar: 119s, 7 cena(s). Imagem: sentada no sofá, câmera parada, com cenas de apoio e fotos sobrepostas embaixo. Voz: fala calma, com narração sobre as cenas. Texto: legenda branca, frases curtas. Música: piano suave. CTA: seguir e comentar uma palavra aos 110s.
+
 1. Gancho: Existe um tipo de mulher que [cena minúscula e exata]
 2. Tensão: Mais duas cenas do mesmo tipo
 3. Virada: O que está por trás: a vontade de voltar ao que ficou aberto
@@ -566,10 +570,12 @@ Por que prende: Pergunta que mexe numa regra que todo mundo aceita. Divide opini
 Exemplo: Se você precisa esconder metade do que gosta para ter seguidor, de que vale esse seguidor?
 
 ### F42 · Além de fazer, preciso divulgar
-do zero · fala · rosto: sim · até 1 hora · para quando estou cansada
+do zero · texto na tela · rosto: sim · até 1 hora · para quando estou cansada
 Referência: [@souantisocialmedia](https://www.instagram.com/reel/De3_z4chUkK), 1.1M visualizações, 14.9x a mediana
 
 Por que prende: Reclamação pequena, engraçada e universal, gravada em qualquer lugar.
+
+Como gravar: 16s, 2 cena(s). Imagem: descendo a escada rolante, a câmera se afasta; corte para um ângulo mais perto. Voz: áudio falado rápido, tom de cansaço. Texto: uma frase branca com contorno preto no alto o vídeo todo. Música: sem música, só o áudio falado. CTA: nenhum.
 
 1. Gancho: Eu quando lembro que, além de [fazer bem], eu preciso [tarefa chata]
 2. Tensão: Você no meio de algo banal: escada, fila, ônibus
@@ -596,6 +602,8 @@ biblioteca · lista · rosto: sim · até 1 hora · para quando estou sem ideia
 Referência: [@aimee.aespinosa](https://www.instagram.com/reel/DeAdP4JqPCB), 1.3M visualizações, 22.8x a mediana
 
 Por que prende: O título não promete aprender, promete lembrar quem você é. A lista gera salvamento.
+
+Como gravar: 86s, 6 cena(s). Imagem: em frente à estante, plano médio fechado, câmera parada, pilha de livros na mão. Voz: fala articulada, um livro por vez. Texto: legenda branca embaixo. Música: sem música. CTA: pedir uma indicação no fim (84s).
 
 1. Gancho: Cinco livros para você ler e lembrar que [verdade]
 2. Tensão: Um por vez, uma frase cada, com o livro na mão
@@ -646,10 +654,12 @@ Exemplo: Tem uma frase da minha avó que eu só entendi esse ano
 Cuidado: Confira a frase no livro. Muita citação famosa na internet é falsa.
 
 ### F48 · Falta página para resolver isso
-biblioteca · esquete · rosto: sim · até 1 hora · para quando estou animada
+biblioteca · texto na tela · rosto: sim · até 1 hora · para quando estou animada
 Referência: [@nosso_universo_literario](https://www.instagram.com/reel/Deondpzt7VC), 1.6M visualizações, 448.7x a mediana
 
 Por que prende: Uma situação que só quem é do assunto entende. Piada interna cria turma.
+
+Como gravar: 12s, 1 cena(s). Imagem: sentado lendo, câmera parada, expressão piorando até olhar para a lente. Voz: sem fala. Texto: uma frase branca com contorno preto no alto. Música: música dramática em alta. CTA: nenhum, o vídeo recomeça.
 
 1. Gancho: Quando [situação específica de quem gosta de X]
 2. Tensão: A sua cara percebendo
@@ -663,6 +673,8 @@ biblioteca · fala · rosto: sim · até 1 hora · para quando estou perdida
 Referência: [@psi.priscilaandrica](https://www.instagram.com/reel/DechJJJJG-S), 4.9M visualizações, 1904.6x a mediana
 
 Por que prende: O maior resultado do acervo: 4,9 milhões num perfil de 10 mil seguidores. Problema atual, resposta num livro antigo.
+
+Como gravar: 45s, 1 cena(s). Imagem: rosto perto, câmera parada, sem corte. Voz: fala reflexiva. Texto: frase grande amarela no centro nos 3 primeiros segundos, depois legenda branca. Música: sem música. CTA: nenhum.
 
 1. Gancho: Eu estou em [situação boa], mas [sentimento confuso]
 2. Tensão: Em [livro], [personagem] passa por isso: conta a cena
@@ -693,6 +705,8 @@ biblioteca · texto na tela · rosto: não · até 1 hora · para quando estou r
 Referência: [@ojohnmiler](https://www.instagram.com/reel/DfnletGInPr), 2.7M visualizações, 13.8x a mediana
 
 Por que prende: Traduz a frase clichê e mostra a original, mais bonita. Convida a ler devagar.
+
+Como gravar: 5s, 1 cena(s). Imagem: sentado à janela com o livro aberto, quase parado. Voz: sem fala. Texto: chamada no alto e a citação inteira em um cartão claro, o vídeo todo. Música: instrumental lento. CTA: nenhum.
 
 1. Gancho: [Autora] poderia ter dito "[clichê]", mas foi além:
 2. Tensão: A citação verdadeira, com livro e ano
@@ -748,6 +762,8 @@ Referência: [@paginasagridoces](https://www.tiktok.com/@paginasagridoces/video/
 
 Por que prende: Parece que o vídeo escolheu a pessoa. Ela quer saber que grupo é esse.
 
+Como gravar: 158s, 1 cena(s). Imagem: sentada à mesa, rosto e ombros, câmera parada, sem corte. Voz: conversa natural. Texto: legenda no alto da tela. Música: sem música. CTA: nenhum.
+
 1. Gancho: Se esse vídeo chegou em você, você pertence ao grupo de quem [traço]
 2. Tensão: O que esse grupo tem em comum
 3. Virada: Três recomendações feitas só para ele
@@ -788,6 +804,8 @@ do zero · texto na tela · rosto: sim · até 1 hora · para quando estou inspi
 Referência: [@rebbekaq](https://www.instagram.com/reel/DehijhZJr8H), 1.7M visualizações, 729.5x a mediana
 
 Por que prende: Mostra a transformação em cena, não em depoimento.
+
+Como gravar: 13s, 1 cena(s). Imagem: corpo inteiro, câmera na mão acompanhando duas pessoas no trabalho. Voz: sem fala. Texto: POV em letra branca no alto. Música: música pop animada. CTA: nenhum.
 
 1. Gancho: pov: você aprendeu [coisa] e agora [alguém] te pede ajuda
 2. Tensão: Você ensinando de verdade, filmada de longe
@@ -921,6 +939,8 @@ Referência: [@andressacarrascoza](https://www.tiktok.com/@andressacarrascoza/vi
 
 Por que prende: Rotina vira história quando tem uma pergunta no começo.
 
+Como gravar: 82s, 26 cena(s). Imagem: um dia inteiro em cortes de uns 3s, casa e rua. Voz: narração tranquila. Texto: título no centro e etiquetas com o horário. Música: eletrônica leve. CTA: compra do produto nos últimos 3s (é publicidade).
+
 1. Gancho: Um dia comigo: [papel 1] de manhã, [papel 2] de noite
 2. Tensão: Cenas curtas com hora na tela
 3. Virada: O momento em que os dois mundos se cruzam
@@ -935,6 +955,8 @@ Referência: [@vitoriaciolli](https://www.instagram.com/reel/DefotD7RnZ7), 2.8M 
 Por que prende: A cena desperta curiosidade antes da ideia. A pessoa fica para saber se é triste ou bonito.
 
 Como foi construído: Abre dizendo onde está e o que comemora (0s). Nega as explicações fáceis: não é pelo lugar, nem pela viagem (15s). Aos 31s generaliza para as mulheres. Perto do fim volta para o prazer de se conhecer.
+
+Como gravar: 141s, 1 cena(s). Imagem: selfie na mesa do restaurante, pouca luz, sem corte. Voz: fala apaixonada, como áudio para amiga. Texto: uma frase curta parada no meio da tela. Música: só o som do lugar. CTA: nenhum.
 
 1. Gancho: Eu estou sozinha agora em [lugar], [fazendo algo que se faz acompanhada]
 2. Tensão: Não é importante por causa de [motivo óbvio 1], nem de [motivo óbvio 2]
@@ -968,6 +990,8 @@ Por que prende: É uma carta para uma pessoa só, e por isso qualquer um se colo
 
 Como foi construído: Vídeo parado no espelho, em casa. O texto responde a alguém que duvidou, com idade e situação atual.
 
+Como gravar: 13s, 1 cena(s). Imagem: sala da casa vista de longe, você entra e arruma as coisas. Voz: sem fala. Texto: uma carta curta em branco no centro o vídeo todo. Música: canção brasileira com violão. CTA: nenhum.
+
 1. Gancho: Viu, [pessoa]? Agora eu tenho [idade] e não [medo que ela tinha]
 2. Tensão: Duas coisas concretas que deram certo do seu jeito
 3. Virada: Uma que ainda não deu, dita com carinho
@@ -983,6 +1007,8 @@ Por que prende: A espera já é a história. A pessoa quer saber que dia é esse
 
 Como foi construído: Texto diz que o áudio estava guardado. O áudio fala de superação enquanto ela ri e cobre a boca, sem explicar tudo.
 
+Como gravar: 33s, 1 cena(s). Imagem: selfie na luz do sol, emocionada, a câmera mostra o lugar só no fim. Voz: áudio de outra pessoa por cima. Texto: uma frase no alto e o desfecho embaixo. Música: piano emocional. CTA: nenhum.
+
 1. Gancho: Guardei [áudio / roupa / frase] para usar um dia
 2. Tensão: A sua reação, sem falar
 3. Virada: O texto revela o que aconteceu hoje
@@ -994,16 +1020,20 @@ Exemplo: Guardei essa caneca para o dia em que eu vendesse a primeira peça. Hoj
 antes da técnica · texto na tela · rosto: sim · até 1 hora · para quando estou cansada
 Referência: [@mavicarpin](https://www.instagram.com/reel/DgvLtMVMWGK), 1.6M visualizações, 58.6x a mediana
 
-Por que prende: A pergunta é séria e a resposta é ridícula de tão honesta. Riso com verdade dentro.
+Por que prende: Ela conta para você a resposta que não pode dar em voz alta. Quem lê vira cúmplice.
 
-Como foi construído: Selfie rindo com a mão na boca. A pergunta fica no alto da tela e a resposta foge do esperado.
+Como foi construído: O texto traz a pergunta, a resposta verdadeira que não dá para falar e, no fim, a resposta segura que ela dá: "cobra". Ela só segura o riso.
 
-1. Gancho: Quando me perguntam qual é o meu maior medo
-2. Tensão: Pausa com a sua cara pensando
-3. Virada: A resposta pequena, estranha e verdadeira
-4. Fecho: E o seu?
+Como gravar: 9s, 1 cena(s). Imagem: selfie de baixo, luz colorida, mão na boca, segurando o riso. Voz: sem fala. Texto: um parágrafo branco no alto. Música: áudio em alta. CTA: nenhum.
 
-Exemplo: Quando me perguntam qual é o meu maior medo: alguém do trabalho dizer "vi o seu vídeo" e não dizer mais nada
+1. Gancho: Quando me perguntam [pergunta comum] e eu não posso falar que é
+2. Tensão: A resposta verdadeira, específica e um pouco exagerada
+3. Virada: Aí eu falo [resposta segura e curta]
+4. Fecho: A sua cara segurando o riso
+
+Exemplo: Quando me perguntam qual é o meu maior medo e eu não posso falar que é alguém do trabalho achar o meu perfil e curtir um vídeo de três meses atrás. Aí eu falo "altura"
+
+Cuidado: O original faz piada com o corpo e o caráter do marido. Não precisa diminuir ninguém para funcionar.
 
 ### F74 · Me conte algo que ninguém sabe
 costura · texto na tela · rosto: sim · até 1 hora · para quando estou com vergonha
@@ -1012,6 +1042,8 @@ Referência: [@relatosporangelica](https://www.instagram.com/reel/Deewv9LvAWe), 
 Por que prende: A pergunta promete segredo e convida a responder nos comentários.
 
 Como foi construído: Pergunta no alto, confissão no meio, convite embaixo. A imagem é só ela olhando para a câmera.
+
+Como gravar: 5s, 1 cena(s). Imagem: selfie parada, olhar pensativo. Voz: sem fala. Texto: pergunta no alto e o relato completo em um cartão branco embaixo. Música: funk animado. CTA: seguir para mais relatos, escrito na tela o vídeo todo.
 
 1. Gancho: Me conte algo sobre você que quase ninguém sabe
 2. Tensão: A sua confissão em duas ou três linhas
@@ -1066,6 +1098,8 @@ Por que prende: Ele se coloca no lugar de uma pessoa bem específica e fala a d�
 
 Como foi construído: Grupo e situação exatos (0s). Repete a objeção com a voz da pessoa (5 a 20s). Dois motivos numerados. Pede para mandar a quem precisa (104s).
 
+Como gravar: 120s, 1 cena(s). Imagem: em pé na janela, câmera um pouco baixa, comendo uvas, sem corte. Voz: conversa de vizinho. Texto: título amarelo com o público até os 34s e legenda branca. Música: sem música. CTA: compartilhar aos 110s e seguir aos 115s.
+
 1. Gancho: Se eu fosse [pessoa em situação específica], eu [conselho]
 2. Tensão: Aí você vai me dizer: "[objeção]"
 3. Virada: Primeiro ponto. Segundo ponto. Fala simples
@@ -1080,6 +1114,8 @@ Referência: [@marceladermatologista](https://www.instagram.com/reel/Df0Gk06JeFL
 Por que prende: Duas negações derrubam o que a pessoa ouviu a vida toda. Só depois vem o nome certo.
 
 Como foi construído: Duas negações e a afirmação (0s). Descreve a vida de quem passa por isso (5 a 30s). Tira a culpa ("não é"). Explica e pede para compartilhar (87s).
+
+Como gravar: 132s, 7 cena(s). Imagem: começa com tela dividida (problema em cima, você apontando embaixo) e segue em plano médio. Voz: fala firme e didática. Texto: faixa vermelha e branca com o gancho nos 3 primeiros segundos, depois legenda em destaque. Música: eletrônica baixa. CTA: compartilhar aos 87s e comentar aos 125s.
 
 1. Gancho: Isso não é [nome errado 1], isso não é [nome errado 2], é [nome certo]
 2. Tensão: O que quem passa por isso costuma ouvir
@@ -1097,6 +1133,8 @@ Referência: [@renatakopf](https://www.instagram.com/reel/Dfn0y2jMYC0), 4.2M vis
 Por que prende: Uma fala exagerada abre a cena e a resposta calma ensina no meio da risada.
 
 Como foi construído: Começa pela frase mais absurda, que só acontece depois na conversa (0s). Volta ao início (3s). Pergunta e resposta até o diagnóstico (83s). Retoma a piada no fim (117s).
+
+Como gravar: 128s, 1 cena(s). Imagem: a profissional trabalhando, câmera parada, a outra pessoa fora do quadro. Voz: conversa entre duas pessoas. Texto: frase curiosa em um cartão no alto e legenda branca. Música: sem música. CTA: nenhum.
 
 1. Gancho: A frase mais dramática que a sua cliente já disse
 2. Tensão: Volta e mostra a conversa do começo
@@ -1134,6 +1172,8 @@ Por que prende: Uma tabela que dá para usar na hora. Muita informação e pouco
 
 Como foi construído: Ela olha para a câmera com uma tabela de duas colunas parada na tela, com música. O vídeo repete.
 
+Como gravar: 6s, 1 cena(s). Imagem: selfie com cara neutra. Voz: sem fala. Texto: tabela grande com duas colunas, rosa e verde, seis linhas, o vídeo todo. Música: balada lenta. CTA: nenhum.
+
 1. Gancho: Não erre mais: [assunto]
 2. Tensão: Duas colunas: evite e prefira
 3. Virada: De 5 a 8 linhas curtas
@@ -1150,6 +1190,8 @@ Referência: [@karolbabadeira](https://www.tiktok.com/@karolbabadeira/video/7696
 Por que prende: Começa com uma história de alguém que não vendeu nada. A torcida segura até o fim.
 
 Como foi construído: Conta como encontrou a pessoa e o dia ruim dela (0s). Diz o que escreveu para ela (16s). Abre a caixa e reage item por item (31s). Fecha com uma opinião sobre vender (111s).
+
+Como gravar: 122s, 28 cena(s). Imagem: à mesa abrindo a caixa enquanto conta a história, com closes dos produtos. Voz: conversa animada. Texto: título no começo e o @ da pessoa ajudada. Música: música baixa e som da embalagem. CTA: visitar a marca ajudada, no fim.
 
 1. Gancho: Eu estava [rolando a tela / andando na feira] e vi [pessoa] que [dificuldade]
 2. Tensão: O que eu escrevi ou comprei
@@ -1168,6 +1210,8 @@ Por que prende: A peça avança e a bebê cresce no mesmo vídeo. O tempo passa 
 
 Como foi construído: Diz para quem é a peça (0s). Cruza o projeto com um acontecimento da vida (15s). Trechos curtos de vários dias. Compara o tamanho da bebê no começo e no fim (63s).
 
+Como gravar: 136s, 41 cena(s). Imagem: cortes de uns 3s, mãos, casa e bebê, ao longo de meses. Voz: narração carinhosa. Texto: print que deu origem à história no começo. Música: acústica animada. CTA: comentar e marcar a pessoa, aos 126s.
+
 1. Gancho: Eu que fiz [projeto], e ele começou junto com [acontecimento da vida]
 2. Tensão: Um trecho por dia, sem pressa
 3. Virada: Mostra o quanto as duas coisas mudaram
@@ -1184,6 +1228,8 @@ Referência: [@aleixo.gi](https://www.tiktok.com/@aleixo.gi/video/77017435810226
 Por que prende: A emoção é do dia e a história tem personagem, obstáculo e virada antes da opinião.
 
 Como foi construído: Avisa que está mexida e que serve de alerta (0s). Conta o caso em ordem, com detalhes (15 a 70s). Diz que não é um caso isolado (69s). Só depois opina.
+
+Como gravar: 168s, 1 cena(s). Imagem: rosto muito perto, de roupão, sem produção, sem corte. Voz: fala emocionada. Texto: uma palavra parada no alto ("Cuidado!") e legenda branca. Música: piano triste e baixo. CTA: nenhum.
 
 1. Gancho: Eu ainda estou pensando numa coisa que aconteceu hoje no meu trabalho
 2. Tensão: Conta em ordem: quem, o que precisava, o que deu errado
@@ -1202,6 +1248,8 @@ Por que prende: Conselho de mãe com arrependimento de filha. A autoridade vem c
 
 Como foi construído: Promessa com humor: a mãe implorava e ninguém ouvia (0s). Escolhe um conselho só. Dois motivos práticos (15s). Anuncia o próximo vídeo (38s).
 
+Como gravar: 48s, 6 cena(s). Imagem: duas pessoas em pé na sala, dividindo as falas, câmera parada. Voz: fala rápida, uma completa a outra. Texto: legenda branca com palavras em amarelo e vermelho, imagens no alto. Música: batida leve. CTA: seguir para ver a próxima parte, aos 46s.
+
 1. Gancho: Coisas que [minha mãe, que é X] implorava para eu fazer e eu não ouvia
 2. Tensão: O conselho, com a voz dela
 3. Virada: Por que ela estava certa: motivo 1, motivo 2
@@ -1216,6 +1264,8 @@ Referência: [@eupatriciamapa](https://www.tiktok.com/@eupatriciamapa/video/7705
 Por que prende: Situação comum, frase pronta. Dá para usar no mesmo dia.
 
 Como foi construído: A primeira troca vem na primeira frase (0s). Promete quantas são e pede para salvar (7s). Um ritmo só: quando acontecer isso, não diga X, diga Y.
+
+Como gravar: 71s, 2 cena(s). Imagem: tela dividida (retrato em cima, você na mesa embaixo) e tela cheia no fim. Voz: narração firme e pausada; você só fala no fim. Texto: faixa no centro com o gancho e legenda maiúscula. Música: fundo discreto. CTA: salvar no começo, comentar e seguir aos 68s.
 
 1. Gancho: Quando alguém te disser [frase], não responda [automático]
 2. Tensão: São [número] trocas, salva
@@ -1234,6 +1284,8 @@ Por que prende: Compara dois mundos que não têm nada a ver e trata o seu com a
 
 Como foi construído: Mulher concentrada na academia, corte para as mãos no papel, no mesmo ritmo. A piada está na semelhança do esforço.
 
+Como gravar: 23s, 10 cena(s). Imagem: 8s de treino na academia, depois cortes de 1 a 2s do trabalho manual. Voz: sem fala. Texto: uma frase branca no alto só nos primeiros 8s. Música: eletrônica com batida marcada. CTA: nenhum.
+
 1. Gancho: Não julgue o [treino / plantão / campeonato] da outra
 2. Tensão: Cenas sérias do mundo conhecido
 3. Virada: Corta para o seu, com o mesmo enquadramento e a mesma cara
@@ -1248,6 +1300,8 @@ Referência: [@joiasatacadogd](https://www.instagram.com/reel/DhAs3IsqPsN), 1.1M
 Por que prende: O começo é tão simples que o final parece truque. Quase não precisa de texto.
 
 Como foi construído: Mão segurando a peça crua com o texto que termina em dois pontos (0s). Corta para a peça pronta.
+
+Como gravar: 12s, 3 cena(s). Imagem: mão segurando a peça crua até os 7s, corte para a bandeja de peças prontas. Voz: sem fala. Texto: "transformar isso:" até os 7s e "nisso" até o fim. Música: vocal dramático em alta. CTA: nenhum.
 
 1. Gancho: O meu trabalho é transformar isso:
 2. Tensão: A matéria crua, feia, na mão
@@ -1281,6 +1335,8 @@ Por que prende: Projeto com problema é mais interessante do que projeto pronto.
 
 Como foi construído: Começa no meio do caos (0s). O que já deu certo e o que ainda não (5s). Um acidente novo muda tudo (33s). Fecha comparando com o que ela já venceu na vida (52s).
 
+Como gravar: 56s, 10 cena(s). Imagem: provando e montando a peça em casa, closes das mãos, selfie na rua no fim. Voz: narração bem humorada. Texto: título da saga no alto, comentário de seguidora na tela e legenda branca. Música: instrumental alegre. CTA: nenhum.
+
 1. Gancho: Calma, que esse [projeto] está dando mais trabalho do que eu pensei
 2. Tensão: O que já está pronto e o que está me tirando o sono
 3. Virada: E aí, depois de tudo, [aconteceu isto]
@@ -1296,6 +1352,8 @@ Por que prende: Derruba as desculpas antes de a pessoa pensar nelas. Menos de 30
 
 Como foi construído: Mostra a peça pronta com o convite na tela (0s). Elimina barreiras uma a uma: sem forno, barato, sem ferramenta cara. Fecha com o prazer de largar o celular (16s).
 
+Como gravar: 27s, 23 cena(s). Imagem: mãos trabalhando à mesa, cortes de uns 1s, peça pronta no começo e no fim. Voz: narração tranquila. Texto: título curto no alto o vídeo todo. Música: acústica leve. CTA: comentar uma palavra para receber o link, aos 13s.
+
 1. Gancho: Te convencendo a começar [hobby]
 2. Tensão: Você não precisa de [barreira 1], nem de [barreira 2]
 3. Virada: O passo que é o mais gostoso
@@ -1309,7 +1367,9 @@ Referência: [@daliane_reinaldo_](https://www.instagram.com/reel/Db88EhrCCIn), 3
 
 Por que prende: A imagem calma deixa a pessoa ouvir uma opinião até o fim, mesmo sem mostrar rosto.
 
-Como foi construído: Mãos moldando argila o vídeo inteiro. A narração define uma palavra comum de outro jeito, dá exemplos e fecha com o próprio caso.
+Como foi construído: Mãos modelando uma peça em molde de silicone. A narração define uma palavra comum de outro jeito, dá exemplos e fecha com o próprio caso.
+
+Como gravar: 74s, 3 cena(s). Imagem: mãos modelando vistas de cima, depois a peça pronta na mão. Voz: narração reflexiva de outra pessoa. Texto: nenhum texto. Música: acústica suave. CTA: nenhum.
 
 1. Gancho: Para mim, [palavra comum] é outra coisa
 2. Tensão: As suas mãos fazendo algo do começo ao fim
@@ -1327,6 +1387,8 @@ Referência: [@rafaellavalerian1](https://www.tiktok.com/@rafaellavalerian1/vide
 Por que prende: Ela se contradiz na primeira frase e o número é grande. Quase 7 minutos e a pessoa fica para ver se deu.
 
 Como foi construído: Frase com contradição e o dinheiro caindo (0s). O tamanho do desafio: mais de 1.400 doces (15s). Um pedido por vez. A massa acaba às 23h (198s). Todos prontos no fim (397s).
+
+Como gravar: 427s, 20 cena(s). Imagem: bancada da cozinha vista do alto, câmera parada, acelerado, fotos prontas no fim. Voz: narração calma do começo ao fim. Texto: nenhum texto. Música: som da cozinha bem baixo. CTA: perguntar se gostam de vídeo em parte única, aos 392s.
 
 1. Gancho: Ah, porque eu não [regra que eu mesma criei]. (corta) Eu fazendo
 2. Tensão: O tamanho da encrenca, com número e prazo
@@ -1360,6 +1422,8 @@ Por que prende: Mostra o final primeiro e promete aproveitar uma coisa que todo 
 
 Como foi construído: Resultado pronto (0s) e a promessa sobre o objeto comum (5s). Passos em ordem com verbo no começo. Fecha com quanto custa e pedido para salvar (51s).
 
+Como gravar: 64s, 26 cena(s). Imagem: mãos fazendo passo a passo, resultado pronto no começo e no fim. Voz: narração amigável, um verbo por cena. Texto: legenda maiúscula branca e amarela. Música: acústica alegre. CTA: curtir, salvar e seguir, aos 57s.
+
 1. Gancho: Olha [resultado] feito com [coisa comum]
 2. Tensão: Você nunca mais vai jogar [coisa] fora
 3. Virada: Pega, corta, dobra, cola: um verbo por cena
@@ -1371,12 +1435,14 @@ Exemplo: Olha essa capa de caderno feita com uma camisa velha
 do zero · montagem · rosto: não · até 1 hora · para quando estou sem ideia
 Referência: [@eucarllaatelie](https://www.instagram.com/reel/Deo9mL4uzi7), 1.2M visualizações, 85.3x a mediana
 
-Por que prende: Ritual com começo, meio e fim. Som, textura e cuidado seguram sem uma palavra.
+Por que prende: Ritual com começo, meio e fim. O encaixe e o cuidado seguram sem uma palavra.
 
 Como foi construído: Câmera de cima. Perfume nas peças, arrumação, fechamento. Cada gesto aparece inteiro e termina na caixa pronta.
 
+Como gravar: 36s, 1 cena(s). Imagem: mesa branca vista de cima, câmera parada, acelerado. Voz: sem fala. Texto: nenhum texto. Música: música animada, sem o som do ambiente. CTA: nenhum.
+
 1. Gancho: As suas mãos começam sem explicar
-2. Tensão: Cada etapa inteira, com o som real
+2. Tensão: Cada etapa inteira, um pouco acelerada
 3. Virada: O detalhe de carinho que ninguém pediu
 4. Fecho: A caixa, mala ou marmita fechada
 
@@ -1389,6 +1455,8 @@ Referência: [@nossolarap305](https://www.instagram.com/reel/Db5tKn6Pzaq), 1.8M 
 Por que prende: O erro é o jeito que todo mundo faz. A transformação é rápida e dá para copiar.
 
 Como foi construído: A cena largada da cena com um "não faça isso" (0s). Cortes no ritmo da música. A cena arrumada no fim.
+
+Como gravar: 64s, 28 cena(s). Imagem: mesa de jantar, do jeito largado ao arrumado, cortes de uns 2s. Voz: sem fala. Texto: "não faça isso" nos 4 primeiros segundos e "faça isso" nos 8 últimos. Música: balada romântica. CTA: código do produto na tela aos 4s (é divulgação).
 
 1. Gancho: Não faça [jeito comum]
 2. Tensão: A cena do jeito que todo mundo faz
@@ -1406,6 +1474,8 @@ Referência: [@geyselauanyy](https://www.tiktok.com/@geyselauanyy/video/77010640
 Por que prende: Um narrador apresenta você como personagem de documentário. A mania vira superpoder.
 
 Como foi construído: "Essa é a..." e o que ela faz de diferente (0s). Contraste com a internet perfeita (6s). Lista de feitos com cenas. Termina rindo da mania (43s).
+
+Como gravar: 44s, 26 cena(s). Imagem: você em ação em vários lugares, cortes de uns 2s, corpo inteiro no começo e no fim. Voz: narrador homem, animado, falando de você. Texto: só o seu @. Música: eletrônica animada. CTA: nenhum.
 
 1. Gancho: Essa é a [seu nome]. Ela [o que faz] sem [sacrifício comum]
 2. Tensão: Algumas pessoas usam a internet para [comum]. Ela usa para [seu jeito]

@@ -338,7 +338,16 @@
    }
   ],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 9,
+   "cenas": 1,
+   "imagem": "você na mesa estudando ou fazendo a coisa, câmera parada, plano médio",
+   "voz": "sem fala",
+   "texto_na_tela": "um parágrafo branco no centro o vídeo todo",
+   "musica": "música brasileira conhecida",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1109,7 +1118,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 119,
+   "cenas": 7,
+   "imagem": "sentada no sofá, câmera parada, com cenas de apoio e fotos sobrepostas embaixo",
+   "voz": "fala calma, com narração sobre as cenas",
+   "texto_na_tela": "legenda branca, frases curtas",
+   "musica": "piano suave",
+   "cta": "seguir e comentar uma palavra aos 110s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1380,7 +1398,7 @@
   "id": "F42",
   "pilar": "do zero",
   "nome": "Além de fazer, preciso divulgar",
-  "formato": "fala",
+  "formato": "texto na tela",
   "mostra_o_rosto": "sim",
   "sentimento": "cansada",
   "tempo": "até 1 hora",
@@ -1406,7 +1424,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 16,
+   "cenas": 2,
+   "imagem": "descendo a escada rolante, a câmera se afasta; corte para um ângulo mais perto",
+   "voz": "áudio falado rápido, tom de cansaço",
+   "texto_na_tela": "uma frase branca com contorno preto no alto o vídeo todo",
+   "musica": "sem música, só o áudio falado",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1472,7 +1499,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 86,
+   "cenas": 6,
+   "imagem": "em frente à estante, plano médio fechado, câmera parada, pilha de livros na mão",
+   "voz": "fala articulada, um livro por vez",
+   "texto_na_tela": "legenda branca embaixo",
+   "musica": "sem música",
+   "cta": "pedir uma indicação no fim (84s)"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1578,7 +1614,7 @@
   "id": "F48",
   "pilar": "biblioteca",
   "nome": "Falta página para resolver isso",
-  "formato": "esquete",
+  "formato": "texto na tela",
   "mostra_o_rosto": "sim",
   "sentimento": "animada",
   "tempo": "até 1 hora",
@@ -1604,7 +1640,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 12,
+   "cenas": 1,
+   "imagem": "sentado lendo, câmera parada, expressão piorando até olhar para a lente",
+   "voz": "sem fala",
+   "texto_na_tela": "uma frase branca com contorno preto no alto",
+   "musica": "música dramática em alta",
+   "cta": "nenhum, o vídeo recomeça"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1637,7 +1682,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 45,
+   "cenas": 1,
+   "imagem": "rosto perto, câmera parada, sem corte",
+   "voz": "fala reflexiva",
+   "texto_na_tela": "frase grande amarela no centro nos 3 primeiros segundos, depois legenda branca",
+   "musica": "sem música",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1703,7 +1757,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 5,
+   "cenas": 1,
+   "imagem": "sentado à janela com o livro aberto, quase parado",
+   "voz": "sem fala",
+   "texto_na_tela": "chamada no alto e a citação inteira em um cartão claro, o vídeo todo",
+   "musica": "instrumental lento",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1835,7 +1898,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 158,
+   "cenas": 1,
+   "imagem": "sentada à mesa, rosto e ombros, câmera parada, sem corte",
+   "voz": "conversa natural",
+   "texto_na_tela": "legenda no alto da tela",
+   "musica": "sem música",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -1946,7 +2018,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 13,
+   "cenas": 1,
+   "imagem": "corpo inteiro, câmera na mão acompanhando duas pessoas no trabalho",
+   "voz": "sem fala",
+   "texto_na_tela": "POV em letra branca no alto",
+   "musica": "música pop animada",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2276,7 +2357,16 @@
   },
   "outras_provas": [],
   "como_foi_construido": "",
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 82,
+   "cenas": 26,
+   "imagem": "um dia inteiro em cortes de uns 3s, casa e rua",
+   "voz": "narração tranquila",
+   "texto_na_tela": "título no centro e etiquetas com o horário",
+   "musica": "eletrônica leve",
+   "cta": "compra do produto nos últimos 3s (é publicidade)"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2309,7 +2399,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 141,
+   "cenas": 1,
+   "imagem": "selfie na mesa do restaurante, pouca luz, sem corte",
+   "voz": "fala apaixonada, como áudio para amiga",
+   "texto_na_tela": "uma frase curta parada no meio da tela",
+   "musica": "só o som do lugar",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2384,7 +2483,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 13,
+   "cenas": 1,
+   "imagem": "sala da casa vista de longe, você entra e arruma as coisas",
+   "voz": "sem fala",
+   "texto_na_tela": "uma carta curta em branco no centro o vídeo todo",
+   "musica": "canção brasileira com violão",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2417,7 +2525,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 33,
+   "cenas": 1,
+   "imagem": "selfie na luz do sol, emocionada, a câmera mostra o lugar só no fim",
+   "voz": "áudio de outra pessoa por cima",
+   "texto_na_tela": "uma frase no alto e o desfecho embaixo",
+   "musica": "piano emocional",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2428,16 +2545,16 @@
   "mostra_o_rosto": "sim",
   "sentimento": "cansada",
   "tempo": "até 1 hora",
-  "por_que_prende": "A pergunta é séria e a resposta é ridícula de tão honesta. Riso com verdade dentro.",
-  "como_foi_construido": "Selfie rindo com a mão na boca. A pergunta fica no alto da tela e a resposta foge do esperado.",
+  "por_que_prende": "Ela conta para você a resposta que não pode dar em voz alta. Quem lê vira cúmplice.",
+  "como_foi_construido": "O texto traz a pergunta, a resposta verdadeira que não dá para falar e, no fim, a resposta segura que ela dá: \"cobra\". Ela só segura o riso.",
   "esqueleto": {
-   "gancho": "Quando me perguntam qual é o meu maior medo",
-   "tensao": "Pausa com a sua cara pensando",
-   "virada": "A resposta pequena, estranha e verdadeira",
-   "fecho": "E o seu?"
+   "gancho": "Quando me perguntam [pergunta comum] e eu não posso falar que é",
+   "tensao": "A resposta verdadeira, específica e um pouco exagerada",
+   "virada": "Aí eu falo [resposta segura e curta]",
+   "fecho": "A sua cara segurando o riso"
   },
-  "exemplo": "Quando me perguntam qual é o meu maior medo: alguém do trabalho dizer \"vi o seu vídeo\" e não dizer mais nada",
-  "cuidado": "",
+  "exemplo": "Quando me perguntam qual é o meu maior medo e eu não posso falar que é alguém do trabalho achar o meu perfil e curtir um vídeo de três meses atrás. Aí eu falo \"altura\"",
+  "cuidado": "O original faz piada com o corpo e o caráter do marido. Não precisa diminuir ninguém para funcionar.",
   "referencia": {
    "plataforma": "Instagram",
    "perfil": "mavicarpin",
@@ -2450,7 +2567,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 9,
+   "cenas": 1,
+   "imagem": "selfie de baixo, luz colorida, mão na boca, segurando o riso",
+   "voz": "sem fala",
+   "texto_na_tela": "um parágrafo branco no alto",
+   "musica": "áudio em alta",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2483,7 +2609,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 5,
+   "cenas": 1,
+   "imagem": "selfie parada, olhar pensativo",
+   "voz": "sem fala",
+   "texto_na_tela": "pergunta no alto e o relato completo em um cartão branco embaixo",
+   "musica": "funk animado",
+   "cta": "seguir para mais relatos, escrito na tela o vídeo todo"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2600,7 +2735,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 120,
+   "cenas": 1,
+   "imagem": "em pé na janela, câmera um pouco baixa, comendo uvas, sem corte",
+   "voz": "conversa de vizinho",
+   "texto_na_tela": "título amarelo com o público até os 34s e legenda branca",
+   "musica": "sem música",
+   "cta": "compartilhar aos 110s e seguir aos 115s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2633,7 +2777,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 132,
+   "cenas": 7,
+   "imagem": "começa com tela dividida (problema em cima, você apontando embaixo) e segue em plano médio",
+   "voz": "fala firme e didática",
+   "texto_na_tela": "faixa vermelha e branca com o gancho nos 3 primeiros segundos, depois legenda em destaque",
+   "musica": "eletrônica baixa",
+   "cta": "compartilhar aos 87s e comentar aos 125s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2666,7 +2819,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 128,
+   "cenas": 1,
+   "imagem": "a profissional trabalhando, câmera parada, a outra pessoa fora do quadro",
+   "voz": "conversa entre duas pessoas",
+   "texto_na_tela": "frase curiosa em um cartão no alto e legenda branca",
+   "musica": "sem música",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2741,7 +2903,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 6,
+   "cenas": 1,
+   "imagem": "selfie com cara neutra",
+   "voz": "sem fala",
+   "texto_na_tela": "tabela grande com duas colunas, rosa e verde, seis linhas, o vídeo todo",
+   "musica": "balada lenta",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2774,7 +2945,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 122,
+   "cenas": 28,
+   "imagem": "à mesa abrindo a caixa enquanto conta a história, com closes dos produtos",
+   "voz": "conversa animada",
+   "texto_na_tela": "título no começo e o @ da pessoa ajudada",
+   "musica": "música baixa e som da embalagem",
+   "cta": "visitar a marca ajudada, no fim"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2807,7 +2987,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 136,
+   "cenas": 41,
+   "imagem": "cortes de uns 3s, mãos, casa e bebê, ao longo de meses",
+   "voz": "narração carinhosa",
+   "texto_na_tela": "print que deu origem à história no começo",
+   "musica": "acústica animada",
+   "cta": "comentar e marcar a pessoa, aos 126s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2840,7 +3029,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 168,
+   "cenas": 1,
+   "imagem": "rosto muito perto, de roupão, sem produção, sem corte",
+   "voz": "fala emocionada",
+   "texto_na_tela": "uma palavra parada no alto (\"Cuidado!\") e legenda branca",
+   "musica": "piano triste e baixo",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2873,7 +3071,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 48,
+   "cenas": 6,
+   "imagem": "duas pessoas em pé na sala, dividindo as falas, câmera parada",
+   "voz": "fala rápida, uma completa a outra",
+   "texto_na_tela": "legenda branca com palavras em amarelo e vermelho, imagens no alto",
+   "musica": "batida leve",
+   "cta": "seguir para ver a próxima parte, aos 46s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2906,7 +3113,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 71,
+   "cenas": 2,
+   "imagem": "tela dividida (retrato em cima, você na mesa embaixo) e tela cheia no fim",
+   "voz": "narração firme e pausada; você só fala no fim",
+   "texto_na_tela": "faixa no centro com o gancho e legenda maiúscula",
+   "musica": "fundo discreto",
+   "cta": "salvar no começo, comentar e seguir aos 68s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2939,7 +3155,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 23,
+   "cenas": 10,
+   "imagem": "8s de treino na academia, depois cortes de 1 a 2s do trabalho manual",
+   "voz": "sem fala",
+   "texto_na_tela": "uma frase branca no alto só nos primeiros 8s",
+   "musica": "eletrônica com batida marcada",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2972,7 +3197,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 12,
+   "cenas": 3,
+   "imagem": "mão segurando a peça crua até os 7s, corte para a bandeja de peças prontas",
+   "voz": "sem fala",
+   "texto_na_tela": "\"transformar isso:\" até os 7s e \"nisso\" até o fim",
+   "musica": "vocal dramático em alta",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3047,7 +3281,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 56,
+   "cenas": 10,
+   "imagem": "provando e montando a peça em casa, closes das mãos, selfie na rua no fim",
+   "voz": "narração bem humorada",
+   "texto_na_tela": "título da saga no alto, comentário de seguidora na tela e legenda branca",
+   "musica": "instrumental alegre",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3080,7 +3323,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 27,
+   "cenas": 23,
+   "imagem": "mãos trabalhando à mesa, cortes de uns 1s, peça pronta no começo e no fim",
+   "voz": "narração tranquila",
+   "texto_na_tela": "título curto no alto o vídeo todo",
+   "musica": "acústica leve",
+   "cta": "comentar uma palavra para receber o link, aos 13s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3092,7 +3344,7 @@
   "sentimento": "reflexiva",
   "tempo": "até 1 hora",
   "por_que_prende": "A imagem calma deixa a pessoa ouvir uma opinião até o fim, mesmo sem mostrar rosto.",
-  "como_foi_construido": "Mãos moldando argila o vídeo inteiro. A narração define uma palavra comum de outro jeito, dá exemplos e fecha com o próprio caso.",
+  "como_foi_construido": "Mãos modelando uma peça em molde de silicone. A narração define uma palavra comum de outro jeito, dá exemplos e fecha com o próprio caso.",
   "esqueleto": {
    "gancho": "Para mim, [palavra comum] é outra coisa",
    "tensao": "As suas mãos fazendo algo do começo ao fim",
@@ -3113,7 +3365,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 74,
+   "cenas": 3,
+   "imagem": "mãos modelando vistas de cima, depois a peça pronta na mão",
+   "voz": "narração reflexiva de outra pessoa",
+   "texto_na_tela": "nenhum texto",
+   "musica": "acústica suave",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3146,7 +3407,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 427,
+   "cenas": 20,
+   "imagem": "bancada da cozinha vista do alto, câmera parada, acelerado, fotos prontas no fim",
+   "voz": "narração calma do começo ao fim",
+   "texto_na_tela": "nenhum texto",
+   "musica": "som da cozinha bem baixo",
+   "cta": "perguntar se gostam de vídeo em parte única, aos 392s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3221,7 +3491,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 64,
+   "cenas": 26,
+   "imagem": "mãos fazendo passo a passo, resultado pronto no começo e no fim",
+   "voz": "narração amigável, um verbo por cena",
+   "texto_na_tela": "legenda maiúscula branca e amarela",
+   "musica": "acústica alegre",
+   "cta": "curtir, salvar e seguir, aos 57s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3232,11 +3511,11 @@
   "mostra_o_rosto": "não",
   "sentimento": "sem ideia",
   "tempo": "até 1 hora",
-  "por_que_prende": "Ritual com começo, meio e fim. Som, textura e cuidado seguram sem uma palavra.",
+  "por_que_prende": "Ritual com começo, meio e fim. O encaixe e o cuidado seguram sem uma palavra.",
   "como_foi_construido": "Câmera de cima. Perfume nas peças, arrumação, fechamento. Cada gesto aparece inteiro e termina na caixa pronta.",
   "esqueleto": {
    "gancho": "As suas mãos começam sem explicar",
-   "tensao": "Cada etapa inteira, com o som real",
+   "tensao": "Cada etapa inteira, um pouco acelerada",
    "virada": "O detalhe de carinho que ninguém pediu",
    "fecho": "A caixa, mala ou marmita fechada"
   },
@@ -3254,7 +3533,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 36,
+   "cenas": 1,
+   "imagem": "mesa branca vista de cima, câmera parada, acelerado",
+   "voz": "sem fala",
+   "texto_na_tela": "nenhum texto",
+   "musica": "música animada, sem o som do ambiente",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3287,7 +3575,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 64,
+   "cenas": 28,
+   "imagem": "mesa de jantar, do jeito largado ao arrumado, cortes de uns 2s",
+   "voz": "sem fala",
+   "texto_na_tela": "\"não faça isso\" nos 4 primeiros segundos e \"faça isso\" nos 8 últimos",
+   "musica": "balada romântica",
+   "cta": "código do produto na tela aos 4s (é divulgação)"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3320,7 +3617,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 44,
+   "cenas": 26,
+   "imagem": "você em ação em vários lugares, cortes de uns 2s, corpo inteiro no começo e no fim",
+   "voz": "narrador homem, animado, falando de você",
+   "texto_na_tela": "só o seu @",
+   "musica": "eletrônica animada",
+   "cta": "nenhum"
+  },
   "mais_de_1_milhao": true
  }
 ]
