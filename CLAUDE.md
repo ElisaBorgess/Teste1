@@ -79,6 +79,10 @@ Não usar mais "Me segue aqui pra eu te ver na sua próxima versão. Tchau, tcha
 - Salvar: com o momento em que a pessoa vai precisar.
 - Seguir: sempre com um motivo concreto.
 
+## Réplica de modelo (reels baseados no acervo)
+
+Quando um reel nasce de uma ficha do acervo: um modelo só por roteiro, sem misturar. Antes de escrever, assistir ao original (vidiq_watch_shortform_content) e copiar a produção: duração, número de cenas, enquadramento, narração ou fala, texto na tela, música, ritmo e lugar do CTA. O roteiro sai com linha de Formato e o tempo de cada bloco, e com a mesma quantidade de palavras do original (margem de 10%). Só o assunto e as palavras mudam. Se faltar uma cena pessoal, deixar o espaço marcado e perguntar. Aqui a linha de Formato é permitida, mesmo com a regra 7.
+
 ## Tipos de gancho para rodiziar
 
 Nunca use o mesmo tipo em dois roteiros seguidos.

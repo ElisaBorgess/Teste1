@@ -2342,7 +2342,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 127,
+   "cenas": 1,
+   "imagem": "rosto bem perto, câmera parada na altura dos olhos, luz natural",
+   "voz": "fala lenta, com pausas",
+   "texto_na_tela": "amarela, no peito, sincronizada",
+   "musica": "piano bem baixo",
+   "cta": "seguir, nos últimos 3s"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2507,7 +2516,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 112,
+   "cenas": 1,
+   "imagem": "corpo inteiro na cozinha, câmera parada, fazendo tarefas de casa",
+   "voz": "voz gravada por cima, rápida, com risada",
+   "texto_na_tela": "branca, letra de mão, embaixo; imagens de comentários aos 27s e aos 48s",
+   "musica": "sem música, efeitos na risada",
+   "cta": "não pede nada, termina seco"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2540,7 +2558,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "descrição e texto de tela",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 5,
+   "cenas": 1,
+   "imagem": "selfie do alto, dentro do carro, quase parada",
+   "voz": "sem fala",
+   "texto_na_tela": "quatro linhas brancas paradas no alto o vídeo todo",
+   "musica": "música em alta",
+   "cta": "a própria pergunta, do começo ao fim"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2672,7 +2699,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 125,
+   "cenas": 29,
+   "imagem": "tela dividida (cena em cima, pessoa embaixo) alternando com tela cheia",
+   "voz": "fala rápida e firme",
+   "texto_na_tela": "amarela, maiúscula, no centro",
+   "musica": "fundo de tensão, baixo",
+   "cta": "salvar aos 25s, compartilhar antes do terceiro sinal, comentar no fim"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -2969,7 +3005,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 103,
+   "cenas": 34,
+   "imagem": "manequim, mãos e detalhes da peça",
+   "voz": "narração animada, com falas ao vivo no meio",
+   "texto_na_tela": "branca, embaixo",
+   "musica": "pop leve, baixo",
+   "cta": "pedir nota aos 90s e perguntar \"você usaria?\" no fim"
+  },
   "mais_de_1_milhao": true
  },
  {
@@ -3134,7 +3179,16 @@
    "coletado_em": "2026-12-29"
   },
   "outras_provas": [],
-  "estudo": "transcrição lida",
+  "estudo": "vídeo analisado cena a cena",
+  "producao": {
+   "duracao_s": 23,
+   "cenas": 7,
+   "imagem": "só mãos e a peça, de cima e de perto",
+   "voz": "narrador animado, rápido",
+   "texto_na_tela": "nenhum texto",
+   "musica": "instrumental leve",
+   "cta": "nenhum pedido, termina no resultado"
+  },
   "mais_de_1_milhao": true
  },
  {
