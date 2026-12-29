@@ -2,7 +2,7 @@
 
 Coletado em 2026-12-29 pelo vidIQ (Instagram e TikTok, Brasil). "Vezes a mediana" compara o post com o desempenho normal do próprio perfil.
 
-Como ler: os números e links são reais. O "por que prende" e o esqueleto são leitura nossa, feita a partir da descrição, do texto de tela e do gancho de cada post, sem assistir vídeo por vídeo. Os exemplos e as personagens dos roteiros são fictícios. Os ganchos são modelos escritos para o Costura e não foram testados individualmente.
+Como ler: os números e links são reais. O "por que prende" e o esqueleto são leitura nossa, feita a partir da descrição, do texto de tela e do gancho de cada post, sem assistir às imagens. Em 20 das 30 fichas acima de 1 milhão (F69 a F98), a transcrição completa também foi lida. Os exemplos e as personagens dos roteiros são fictícios. Os ganchos são modelos escritos para o Costura e não foram testados individualmente.
 
 ## Fichas
 
@@ -927,6 +927,480 @@ Por que prende: Rotina vira história quando tem uma pergunta no começo.
 4. Fecho: A última cena responde à primeira
 
 Exemplo: Um dia comigo: enfermeira até as 19h, ceramista depois
+
+### F69 · Estou sozinha, e é de propósito
+costura · fala · rosto: sim · até 1 hora · para quando estou inspirada
+Referência: [@vitoriaciolli](https://www.instagram.com/reel/DefotD7RnZ7), 2.8M visualizações, 66.8x a mediana
+
+Por que prende: A cena desperta curiosidade antes da ideia. A pessoa fica para saber se é triste ou bonito.
+
+Como foi construído: Abre dizendo onde está e o que comemora (0s). Nega as explicações fáceis: não é pelo lugar, nem pela viagem (15s). Aos 31s generaliza para as mulheres. Perto do fim volta para o prazer de se conhecer.
+
+1. Gancho: Eu estou sozinha agora em [lugar], [fazendo algo que se faz acompanhada]
+2. Tensão: Não é importante por causa de [motivo óbvio 1], nem de [motivo óbvio 2]
+3. Virada: É importante porque me lembra que [verdade]
+4. Fecho: O que você faria se não precisasse de companhia?
+
+Exemplo: Eu estou sozinha agora numa aula de dança de casal, e não vim procurar um par
+
+### F70 · Ninguém conhece a história inteira
+costura · fala · rosto: sim · até 1 hora · para quando estou reflexiva
+Referência: [@eusoumanola](https://www.instagram.com/reel/Dfsh5pcMM62), 3.3M visualizações, 9.7x a mediana
+
+Por que prende: Três frases curtas e verdadeiras que doem um pouco. Depois a dor vira gentileza com você.
+
+Como foi construído: Três constatações seguidas (0 a 15s). Uma lembrança da mãe explica de onde veio a ideia (15s). A imagem dos capítulos organiza tudo (31s). Aos 68s vira para quem assiste.
+
+1. Gancho: [Pessoa 1] não vai ver [parte da sua vida]. [Pessoa 2] não viu [outra parte]
+2. Tensão: Conta a cena em que você percebeu isso
+3. Virada: Usa uma imagem só: capítulos, cômodos, estações
+4. Fecho: Só você esteve em todos. Trata bem quem atravessou isso
+
+Exemplo: Sua chefe nunca viu você cantar. Sua amiga de infância nunca viu você numa reunião. Ninguém conhece a coleção inteira
+
+### F71 · Viu, mãe?
+costura · texto na tela · rosto: sim · até 1 hora · para quando estou nostálgica
+Referência: [@valdeniceusa](https://www.instagram.com/reel/DfV-DsZNwkr), 1.5M visualizações, 470.6x a mediana
+
+Por que prende: É uma carta para uma pessoa só, e por isso qualquer um se coloca no lugar. Responde a um medo antigo da família.
+
+Como foi construído: Vídeo parado no espelho, em casa. O texto responde a alguém que duvidou, com idade e situação atual.
+
+1. Gancho: Viu, [pessoa]? Agora eu tenho [idade] e não [medo que ela tinha]
+2. Tensão: Duas coisas concretas que deram certo do seu jeito
+3. Virada: Uma que ainda não deu, dita com carinho
+4. Fecho: Para quem você escreveria a sua?
+
+Exemplo: Viu, pai? Eu tenho 30 anos, larguei a engenharia e ainda sei consertar o chuveiro
+
+### F72 · Guardei esse áudio para um dia
+do zero · texto na tela · rosto: sim · até 1 hora · para quando estou animada
+Referência: [@ana.godoy_](https://www.instagram.com/reel/DfiTZy7Ck4F), 1.1M visualizações, 1351.5x a mediana
+
+Por que prende: A espera já é a história. A pessoa quer saber que dia é esse.
+
+Como foi construído: Texto diz que o áudio estava guardado. O áudio fala de superação enquanto ela ri e cobre a boca, sem explicar tudo.
+
+1. Gancho: Guardei [áudio / roupa / frase] para usar um dia
+2. Tensão: A sua reação, sem falar
+3. Virada: O texto revela o que aconteceu hoje
+4. Fecho: O que você está guardando para quando der certo?
+
+Exemplo: Guardei essa caneca para o dia em que eu vendesse a primeira peça. Hoje tem café nela
+
+### F73 · Quando me perguntam meu maior medo
+antes da técnica · texto na tela · rosto: sim · até 1 hora · para quando estou cansada
+Referência: [@mavicarpin](https://www.instagram.com/reel/DgvLtMVMWGK), 1.6M visualizações, 58.6x a mediana
+
+Por que prende: A pergunta é séria e a resposta é ridícula de tão honesta. Riso com verdade dentro.
+
+Como foi construído: Selfie rindo com a mão na boca. A pergunta fica no alto da tela e a resposta foge do esperado.
+
+1. Gancho: Quando me perguntam qual é o meu maior medo
+2. Tensão: Pausa com a sua cara pensando
+3. Virada: A resposta pequena, estranha e verdadeira
+4. Fecho: E o seu?
+
+Exemplo: Quando me perguntam qual é o meu maior medo: alguém do trabalho dizer "vi o seu vídeo" e não dizer mais nada
+
+### F74 · Me conte algo que ninguém sabe
+costura · texto na tela · rosto: sim · até 1 hora · para quando estou com vergonha
+Referência: [@relatosporangelica](https://www.instagram.com/reel/Deewv9LvAWe), 1.3M visualizações, 7.3x a mediana
+
+Por que prende: A pergunta promete segredo e convida a responder nos comentários.
+
+Como foi construído: Pergunta no alto, confissão no meio, convite embaixo. A imagem é só ela olhando para a câmera.
+
+1. Gancho: Me conte algo sobre você que quase ninguém sabe
+2. Tensão: A sua confissão em duas ou três linhas
+3. Virada: Um detalhe que muda como a pessoa te vê
+4. Fecho: Agora você
+
+Exemplo: Quase ninguém sabe que eu sou contadora de dia e escrevo cartas de amor por encomenda
+
+Cuidado: Conte só o que você contaria numa mesa com desconhecidas. Não exponha outras pessoas.
+
+### F75 · Eu fiz uma besteira e vou contar
+do zero · fala · rosto: sim · até 1 hora · para quando estou animada
+Referência: [@kimcorsini](https://www.tiktok.com/@kimcorsini/video/7705617715423087878), 1.4M visualizações, 190.7x a mediana
+
+Por que prende: Ela já começa rindo do próprio erro. A pessoa ri junto e aprende sem levar bronca.
+
+Como foi construído: A besteira inteira na primeira frase (0s). Lê a reação dos comentários (15s). Explica a lógica errada que parecia certa (47s). Fecha com a informação correta (96s).
+
+1. Gancho: Eu [fiz a besteira] achando que [lógica errada]
+2. Tensão: O que as pessoas me disseram quando eu contei
+3. Virada: Por que fazia sentido na minha cabeça
+4. Fecho: O certo é [informação]. Aprende comigo
+
+Exemplo: Eu lavei a lã do tapete na água quente achando que limpava melhor. Hoje eu tenho um tapete de boneca
+
+Cuidado: Se o erro envolver saúde ou segurança, confira a orientação com um profissional.
+
+### F76 · Com o que vocês trabalham?
+do zero · texto na tela · rosto: sim · até 1 hora · para quando estou sem ideia
+Referência: [@vannysilveiraa](https://www.instagram.com/reel/DeFkDzZxnAs), 2.4M visualizações, 227.4x a mediana
+
+Por que prende: O conteúdo está nos comentários. Quem lê fica rolando e quem responde se orgulha.
+
+Como foi construído: Ela sentada no carro, olhando para a câmera, com uma pergunta aberta para um grupo específico.
+
+1. Gancho: Vamos nos ajudar? [Grupo específico], [pergunta que elas gostam de responder]
+2. Tensão: Você olhando para a câmera, sem falar
+3. Virada: Responde primeiro nos comentários, com capricho
+4. Fecho: Faz um segundo post com as melhores respostas
+
+Exemplo: Vamos nos ajudar? Quem tem duas profissões que não combinam: quais são?
+
+### F77 · Se eu fosse você, eu começaria por
+do zero · fala · rosto: sim · até 1 hora · para quando estou com opinião
+Referência: [@ralfnobrega](https://www.instagram.com/reel/Dd_kgwuRG-2), 1.9M visualizações, 28.6x a mediana
+
+Por que prende: Ele se coloca no lugar de uma pessoa bem específica e fala a dúvida dela antes dela.
+
+Como foi construído: Grupo e situação exatos (0s). Repete a objeção com a voz da pessoa (5 a 20s). Dois motivos numerados. Pede para mandar a quem precisa (104s).
+
+1. Gancho: Se eu fosse [pessoa em situação específica], eu [conselho]
+2. Tensão: Aí você vai me dizer: "[objeção]"
+3. Virada: Primeiro ponto. Segundo ponto. Fala simples
+4. Fecho: Você conhece alguém assim? Manda para ela
+
+Exemplo: Se eu tivesse 35 anos e nunca tivesse costurado nada, eu começaria por uma barra de calça, e não por um vestido
+
+### F78 · Isso não é X, isso não é Y
+do zero · fala · rosto: sim · até 1 dia · para quando estou com opinião
+Referência: [@marceladermatologista](https://www.instagram.com/reel/Df0Gk06JeFL), 3.4M visualizações, 34.7x a mediana
+
+Por que prende: Duas negações derrubam o que a pessoa ouviu a vida toda. Só depois vem o nome certo.
+
+Como foi construído: Duas negações e a afirmação (0s). Descreve a vida de quem passa por isso (5 a 30s). Tira a culpa ("não é"). Explica e pede para compartilhar (87s).
+
+1. Gancho: Isso não é [nome errado 1], isso não é [nome errado 2], é [nome certo]
+2. Tensão: O que quem passa por isso costuma ouvir
+3. Virada: Não é culpa sua. É [explicação simples]
+4. Fecho: Manda para quem está ouvindo a explicação errada
+
+Exemplo: Isso não é bolor, isso não é sujeira, é a sua cerâmica pedindo mais tempo de secagem
+
+Cuidado: Em saúde, direito e dinheiro, só afirme o que for da sua formação.
+
+### F79 · A pergunta dramática
+do zero · esquete · rosto: sim · até 1 hora · para quando estou animada
+Referência: [@renatakopf](https://www.instagram.com/reel/Dfn0y2jMYC0), 4.2M visualizações, 139.2x a mediana
+
+Por que prende: Uma fala exagerada abre a cena e a resposta calma ensina no meio da risada.
+
+Como foi construído: Começa pela frase mais absurda, que só acontece depois na conversa (0s). Volta ao início (3s). Pergunta e resposta até o diagnóstico (83s). Retoma a piada no fim (117s).
+
+1. Gancho: A frase mais dramática que a sua cliente já disse
+2. Tensão: Volta e mostra a conversa do começo
+3. Virada: Você explica com calma, uma dúvida por vez
+4. Fecho: Retoma a frase dramática com humor
+
+Exemplo: "Se esse bolo murchar, eu cancelo o casamento." Calma, me conta a temperatura do forno
+
+Cuidado: Encene com amiga ou peça autorização. Nunca exponha cliente ou paciente.
+
+### F80 · Três sinais que ninguém te contou
+do zero · tela dividida · rosto: sim · até 1 dia · para quando estou com opinião
+Referência: [@doutorpadilha](https://www.instagram.com/reel/DdDIe41sm9Q), 5.3M visualizações, 376.9x a mediana
+
+Por que prende: Promete um número, nega o que todo mundo imagina e entrega um por vez.
+
+Como foi construído: Promessa com número e três negações (0s). Contraste entre o de cinema e o real (5s). Cada sinal tem nome e cena do dia a dia. Pede para compartilhar antes do último (71s).
+
+1. Gancho: Antes de [acontecimento], [coisa] vai te dar três sinais
+2. Tensão: E não é [o que todo mundo pensa]. Isso é o [assunto] de cinema
+3. Virada: Sinal 1, 2 e 3, cada um com uma cena da vida real
+4. Fecho: Qual desses você já viu e ignorou?
+
+Exemplo: Antes de você largar um hobby, ele te dá três sinais. E nenhum deles é falta de tempo
+
+Cuidado: Não use medo com saúde se não for da área. Com hobbies, casa e carreira funciona com leveza.
+
+### F81 · Evite isso, escreva isso
+do zero · texto na tela · rosto: sim · até 1 hora · para quando estou sem ideia
+Referência: [@thalitabraganutri.concursos](https://www.instagram.com/reel/DfXfHThSASw), 6.4M visualizações, 227.3x a mediana
+
+Por que prende: Uma tabela que dá para usar na hora. Muita informação e pouco tempo de tela convidam a salvar.
+
+Como foi construído: Ela olha para a câmera com uma tabela de duas colunas parada na tela, com música. O vídeo repete.
+
+1. Gancho: Não erre mais: [assunto]
+2. Tensão: Duas colunas: evite e prefira
+3. Virada: De 5 a 8 linhas curtas
+4. Fecho: Salva para consultar
+
+Exemplo: Evite: "desculpa incomodar". Prefira: "você tem dois minutos?"
+
+Cuidado: Confira cada linha. Um erro numa lista de erros vira o assunto.
+
+### F82 · Eu vi uma pessoa e resolvi ajudar
+do zero · fala · rosto: sim · até 1 hora · para quando estou inspirada
+Referência: [@karolbabadeira](https://www.tiktok.com/@karolbabadeira/video/7696297017546476807), 3M visualizações, 27.1x a mediana
+
+Por que prende: Começa com uma história de alguém que não vendeu nada. A torcida segura até o fim.
+
+Como foi construído: Conta como encontrou a pessoa e o dia ruim dela (0s). Diz o que escreveu para ela (16s). Abre a caixa e reage item por item (31s). Fecha com uma opinião sobre vender (111s).
+
+1. Gancho: Eu estava [rolando a tela / andando na feira] e vi [pessoa] que [dificuldade]
+2. Tensão: O que eu escrevi ou comprei
+3. Virada: Abre, testa e reage de verdade
+4. Fecho: Marca a pessoa e diz por que vale a visita
+
+Exemplo: Eu estava na feira e vi uma senhora vendendo bordado sem uma placa. Eu voltei com cartolina
+
+Cuidado: Peça autorização antes de contar a história de alguém.
+
+### F83 · Duas coisas crescendo juntas
+costura · narração · rosto: opcional · até 1 semana ou mais · para quando estou nostálgica
+Referência: [@artedycroche](https://www.tiktok.com/@artedycroche/video/7695075799602433301), 1.9M visualizações, 58.0x a mediana
+
+Por que prende: A peça avança e a bebê cresce no mesmo vídeo. O tempo passa na frente dos olhos.
+
+Como foi construído: Diz para quem é a peça (0s). Cruza o projeto com um acontecimento da vida (15s). Trechos curtos de vários dias. Compara o tamanho da bebê no começo e no fim (63s).
+
+1. Gancho: Eu que fiz [projeto], e ele começou junto com [acontecimento da vida]
+2. Tensão: Um trecho por dia, sem pressa
+3. Virada: Mostra o quanto as duas coisas mudaram
+4. Fecho: O resultado, com as duas na mesma cena
+
+Exemplo: Eu comecei esse tapete no dia em que adotei a gata. Os dois ficaram prontos juntos
+
+Cuidado: Pense bem antes de mostrar o rosto de crianças.
+
+### F84 · Isso aconteceu hoje no meu trabalho
+antes da técnica · fala · rosto: sim · até 1 hora · para quando estou com opinião
+Referência: [@aleixo.gi](https://www.tiktok.com/@aleixo.gi/video/7701743581022653716), 1.6M visualizações, 482.0x a mediana
+
+Por que prende: A emoção é do dia e a história tem personagem, obstáculo e virada antes da opinião.
+
+Como foi construído: Avisa que está mexida e que serve de alerta (0s). Conta o caso em ordem, com detalhes (15 a 70s). Diz que não é um caso isolado (69s). Só depois opina.
+
+1. Gancho: Eu ainda estou pensando numa coisa que aconteceu hoje no meu trabalho
+2. Tensão: Conta em ordem: quem, o que precisava, o que deu errado
+3. Virada: Não é uma história só dela, é de muita gente que [padrão]
+4. Fecho: O que eu quero que você leve disso
+
+Exemplo: Hoje uma cliente pediu desculpa por escolher um corte curto. Ela tem 52 anos
+
+Cuidado: Mude detalhes que identifiquem a pessoa ou peça autorização.
+
+### F85 · O que a nossa mãe implorava
+do zero · fala · rosto: sim · até 1 dia · para quando estou animada
+Referência: [@protocolodapele](https://www.tiktok.com/@protocolodapele/video/7718149320075152660), 1.3M visualizações, 395.6x a mediana
+
+Por que prende: Conselho de mãe com arrependimento de filha. A autoridade vem com afeto.
+
+Como foi construído: Promessa com humor: a mãe implorava e ninguém ouvia (0s). Escolhe um conselho só. Dois motivos práticos (15s). Anuncia o próximo vídeo (38s).
+
+1. Gancho: Coisas que [minha mãe, que é X] implorava para eu fazer e eu não ouvia
+2. Tensão: O conselho, com a voz dela
+3. Virada: Por que ela estava certa: motivo 1, motivo 2
+4. Fecho: No próximo eu conto [continuação]
+
+Exemplo: Coisas que a minha avó costureira implorava: passa o tecido antes de cortar. Eu tenho três saias tortas para provar
+
+### F86 · Não diga isso, diga isso
+do zero · tela dividida · rosto: sim · até 1 hora · para quando estou sem ideia
+Referência: [@eupatriciamapa](https://www.tiktok.com/@eupatriciamapa/video/7705104815050837261), 3M visualizações, 3215.4x a mediana
+
+Por que prende: Situação comum, frase pronta. Dá para usar no mesmo dia.
+
+Como foi construído: A primeira troca vem na primeira frase (0s). Promete quantas são e pede para salvar (7s). Um ritmo só: quando acontecer isso, não diga X, diga Y.
+
+1. Gancho: Quando alguém te disser [frase], não responda [automático]
+2. Tensão: São [número] trocas, salva
+3. Virada: Quando [situação], troca [X] por [Y], e uma linha de motivo
+4. Fecho: Qual você vai testar hoje?
+
+Exemplo: Quando te perguntarem "mas isso é hobby ou trabalho?", não diga "é só um hobby". Diga "é o que eu faço às quintas"
+
+Cuidado: Prometa clareza na conversa, e não riqueza ou respeito garantido.
+
+### F87 · Não julgue o treino da outra
+do zero · montagem · rosto: sim · até 1 dia · para quando estou animada
+Referência: [@mimofestabr](https://www.instagram.com/reel/DeHa3w3xw2i), 4M visualizações, 1358.1x a mediana
+
+Por que prende: Compara dois mundos que não têm nada a ver e trata o seu com a mesma seriedade.
+
+Como foi construído: Mulher concentrada na academia, corte para as mãos no papel, no mesmo ritmo. A piada está na semelhança do esforço.
+
+1. Gancho: Não julgue o [treino / plantão / campeonato] da outra
+2. Tensão: Cenas sérias do mundo conhecido
+3. Virada: Corta para o seu, com o mesmo enquadramento e a mesma cara
+4. Fecho: O último corte é o seu "troféu"
+
+Exemplo: Não julgue a maratona da outra: corte entre corredora e você enrolando 200 brigadeiros
+
+### F88 · Transformar isso nisso
+do zero · montagem · rosto: não · até 1 hora · para quando estou sem ideia
+Referência: [@joiasatacadogd](https://www.instagram.com/reel/DhAs3IsqPsN), 1.1M visualizações, 214.1x a mediana
+
+Por que prende: O começo é tão simples que o final parece truque. Quase não precisa de texto.
+
+Como foi construído: Mão segurando a peça crua com o texto que termina em dois pontos (0s). Corta para a peça pronta.
+
+1. Gancho: O meu trabalho é transformar isso:
+2. Tensão: A matéria crua, feia, na mão
+3. Virada: nisso.
+4. Fecho: Um detalhe de perto
+
+Exemplo: O meu trabalho é transformar isso: um áudio confuso de 7 minutos. Nisso: um roteiro de uma página
+
+### F89 · Eu tinha isso parado
+do zero · narração · rosto: sim · até 1 semana ou mais · para quando estou inspirada
+Referência: [@alecroche.costa](https://www.instagram.com/reel/Dd-RP_MR-90), 2.9M visualizações, 23.9x a mediana
+
+Por que prende: Todo mundo tem uma coisa parada em casa. E ela quase erra no meio, o que segura até o fim.
+
+Como foi construído: O problema da peça (0s) e a pergunta "e se" (8s). Processo com medidas. Falso final aos 56s, porque ainda falta metade. Resultado e pergunta (89s).
+
+1. Gancho: Eu tinha [coisa] parada porque [defeito]. E se eu fizesse dela [outra coisa]?
+2. Tensão: Três etapas curtas
+3. Virada: Achei que tinha acabado, mas [faltava algo]
+4. Fecho: O resultado. Você usaria?
+
+Exemplo: Eu tinha um caderno de receitas que ninguém lia. E se ele virasse um calendário?
+
+### F90 · Calma, que isso virou uma saga
+costura · narração · rosto: sim · até 1 dia · para quando estou cansada
+Referência: [@crespanafronteira](https://www.instagram.com/reel/DeDA6rJvTMY), 1.8M visualizações, 28.6x a mediana
+
+Por que prende: Projeto com problema é mais interessante do que projeto pronto. A última frase liga a peça à vida.
+
+Como foi construído: Começa no meio do caos (0s). O que já deu certo e o que ainda não (5s). Um acidente novo muda tudo (33s). Fecha comparando com o que ela já venceu na vida (52s).
+
+1. Gancho: Calma, que esse [projeto] está dando mais trabalho do que eu pensei
+2. Tensão: O que já está pronto e o que está me tirando o sono
+3. Virada: E aí, depois de tudo, [aconteceu isto]
+4. Fecho: Se eu consegui [conquista da vida], eu consigo isso também
+
+Exemplo: Calma, que essa horta na varanda virou uma saga. O gato aprendeu a colher
+
+### F91 · Te convencendo a começar
+do zero · narração · rosto: opcional · até 1 dia · para quando estou inspirada
+Referência: [@leticia_braga._](https://www.instagram.com/reel/DfZ_s83gxWI), 4.4M visualizações, 27.2x a mediana
+
+Por que prende: Derruba as desculpas antes de a pessoa pensar nelas. Menos de 30 segundos.
+
+Como foi construído: Mostra a peça pronta com o convite na tela (0s). Elimina barreiras uma a uma: sem forno, barato, sem ferramenta cara. Fecha com o prazer de largar o celular (16s).
+
+1. Gancho: Te convencendo a começar [hobby]
+2. Tensão: Você não precisa de [barreira 1], nem de [barreira 2]
+3. Virada: O passo que é o mais gostoso
+4. Fecho: É bom ter [benefício simples] que não seja o celular
+
+Exemplo: Te convencendo a começar um diário de uma linha: não precisa de caderno bonito, nem de assunto, nem de todo dia
+
+### F92 · Mãos trabalhando, ideia por cima
+costura · narração · rosto: não · até 1 hora · para quando estou reflexiva
+Referência: [@daliane_reinaldo_](https://www.instagram.com/reel/Db88EhrCCIn), 3.3M visualizações, 267.1x a mediana
+
+Por que prende: A imagem calma deixa a pessoa ouvir uma opinião até o fim, mesmo sem mostrar rosto.
+
+Como foi construído: Mãos moldando argila o vídeo inteiro. A narração define uma palavra comum de outro jeito, dá exemplos e fecha com o próprio caso.
+
+1. Gancho: Para mim, [palavra comum] é outra coisa
+2. Tensão: As suas mãos fazendo algo do começo ao fim
+3. Virada: Dois exemplos e o seu caso
+4. Fecho: A sua definição em uma frase
+
+Exemplo: Para mim, preguiça é outra coisa. (mãos descascando laranja numa tira só)
+
+Cuidado: Grave a sua própria voz e a sua opinião. O áudio original elogia trabalhar sem parar, não precisa repetir isso.
+
+### F93 · Eu disse que não ia, e fui
+do zero · narração · rosto: não · até 1 semana ou mais · para quando estou cansada
+Referência: [@rafaellavalerian1](https://www.tiktok.com/@rafaellavalerian1/video/7719169283028274484), 1.1M visualizações, 13.8x a mediana
+
+Por que prende: Ela se contradiz na primeira frase e o número é grande. Quase 7 minutos e a pessoa fica para ver se deu.
+
+Como foi construído: Frase com contradição e o dinheiro caindo (0s). O tamanho do desafio: mais de 1.400 doces (15s). Um pedido por vez. A massa acaba às 23h (198s). Todos prontos no fim (397s).
+
+1. Gancho: Ah, porque eu não [regra que eu mesma criei]. (corta) Eu fazendo
+2. Tensão: O tamanho da encrenca, com número e prazo
+3. Virada: O momento em que quase não deu
+4. Fecho: A cena de tudo pronto, com você cansada
+
+Exemplo: "Eu não compro mais tecido esse ano." (corta) Eu na fila com 9 metros
+
+### F94 · Narrar a própria vida como série
+costura · narração · rosto: não · até 1 semana ou mais · para quando estou com vergonha
+Referência: [@patricia_crochexclusivo](https://www.tiktok.com/@patricia_crochexclusivo/video/7699507696445279506), 2.6M visualizações, 6.8x a mediana
+
+Por que prende: Falar de si na terceira pessoa tira a vergonha e transforma crítica em roteiro. Tem 23 segundos.
+
+Como foi construído: Apresenta a personagem (0s). O sonho e o que ela fez. As críticas viram piada com uma série conhecida (6s). A virada: "nem todo mundo". Termina com o resultado (19s).
+
+1. Gancho: Essa é a [seu nome]. Ela sempre [desejo antigo]
+2. Tensão: Quando ela mostrou, disseram [crítica]
+3. Virada: Só que tinha um detalhe: nem todo mundo
+4. Fecho: Ela não agradou a todos, mas [resultado pequeno e real]
+
+Exemplo: Essa é a Bia. Ela é dentista e pinta azulejos. Disseram que ela ia confundir os clientes. Um deles levou dois
+
+### F95 · Você nunca mais vai jogar isso fora
+do zero · narração · rosto: não · até 1 dia · para quando estou sem ideia
+Referência: [@diy.vidareal](https://www.tiktok.com/@diy.vidareal/video/7698399228887928085), 1.3M visualizações, 463.4x a mediana
+
+Por que prende: Mostra o final primeiro e promete aproveitar uma coisa que todo mundo tem.
+
+Como foi construído: Resultado pronto (0s) e a promessa sobre o objeto comum (5s). Passos em ordem com verbo no começo. Fecha com quanto custa e pedido para salvar (51s).
+
+1. Gancho: Olha [resultado] feito com [coisa comum]
+2. Tensão: Você nunca mais vai jogar [coisa] fora
+3. Virada: Pega, corta, dobra, cola: um verbo por cena
+4. Fecho: Quase de graça. Salva para fazer no fim de semana
+
+Exemplo: Olha essa capa de caderno feita com uma camisa velha
+
+### F96 · Preparando para alguém
+do zero · montagem · rosto: não · até 1 hora · para quando estou sem ideia
+Referência: [@eucarllaatelie](https://www.instagram.com/reel/Deo9mL4uzi7), 1.2M visualizações, 85.3x a mediana
+
+Por que prende: Ritual com começo, meio e fim. Som, textura e cuidado seguram sem uma palavra.
+
+Como foi construído: Câmera de cima. Perfume nas peças, arrumação, fechamento. Cada gesto aparece inteiro e termina na caixa pronta.
+
+1. Gancho: As suas mãos começam sem explicar
+2. Tensão: Cada etapa inteira, com o som real
+3. Virada: O detalhe de carinho que ninguém pediu
+4. Fecho: A caixa, mala ou marmita fechada
+
+Exemplo: Preparando a sacola de livros que eu empresto para a minha vizinha todo mês
+
+### F97 · Não faça assim, faça assim
+do zero · montagem · rosto: não · até 1 dia · para quando estou animada
+Referência: [@nossolarap305](https://www.instagram.com/reel/Db5tKn6Pzaq), 1.8M visualizações, 8.3x a mediana
+
+Por que prende: O erro é o jeito que todo mundo faz. A transformação é rápida e dá para copiar.
+
+Como foi construído: A cena largada da cena com um "não faça isso" (0s). Cortes no ritmo da música. A cena arrumada no fim.
+
+1. Gancho: Não faça [jeito comum]
+2. Tensão: A cena do jeito que todo mundo faz
+3. Virada: Os cortes da mudança, um item por vez
+4. Fecho: O resultado e o que custou
+
+Exemplo: Não coma o pão em pé na pia. Corta para a mesa posta para uma pessoa só
+
+Cuidado: O original divulga produtos de uma loja. Se for parceria, avise.
+
+### F98 · Essa é ela, e ela não tem sossego
+costura · narração · rosto: sim · até 1 semana ou mais · para quando estou com vergonha
+Referência: [@geyselauanyy](https://www.tiktok.com/@geyselauanyy/video/7701064022409383189), 1.7M visualizações, 133.5x a mediana
+
+Por que prende: Um narrador apresenta você como personagem de documentário. A mania vira superpoder.
+
+Como foi construído: "Essa é a..." e o que ela faz de diferente (0s). Contraste com a internet perfeita (6s). Lista de feitos com cenas. Termina rindo da mania (43s).
+
+1. Gancho: Essa é a [seu nome]. Ela [o que faz] sem [sacrifício comum]
+2. Tensão: Algumas pessoas usam a internet para [comum]. Ela usa para [seu jeito]
+3. Virada: Três cenas da sua mania em ação
+4. Fecho: Pelo visto, [consequência engraçada]
+
+Exemplo: Essa é a Lu. Ela é advogada e não consegue ver uma parede vazia sem pensar em prateleira
 
 ## Ganchos
 
