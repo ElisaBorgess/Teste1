@@ -23,3 +23,8 @@ Fotos: STJ (CC BY 2.0), Alex Gorzen (CC BY-SA 2.0), com cortes e ajustes.
 Qual correção você já fez mais de três vezes na mesma peça? Ela é a primeira linha do seu manual. O resto está no slide 6. Comenta PADRÃO e a gente te manda o pedido pronto para começar.
 
 Fotos: David Adam Kess (CC BY-SA 4.0), Carl Lender (CC BY 2.0), Shixart1985 (CC BY 2.0), com cortes e ajustes.
+
+
+## Se usar o slide final MÉTODO
+
+Trocar a frase "Comenta PALAVRA e a gente te manda..." por: Comenta MÉTODO para falar com a LAO e implementar um agente no seu escritório.

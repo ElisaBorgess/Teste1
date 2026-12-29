@@ -11,3 +11,7 @@ sil('c1amb_3_cut',0,'s1.png'); sil('rings_cut',0,'s2.png'); tinta('3stj51','s3.p
 cta('1-9',*CT[1],'s1.png','left:60px;top:300px;width:960px'); cta('2-9',*CT[2],'s2.png','left:-40px;top:380px;width:1160px')
 cta('3-9',*CT[3],'s3.png','left:0;top:0;width:1080px')
 if os.path.exists('hi/4vh84_cut.png'): sil('vh3',0,'s4.png'); cta('4-9',*CT[4],'s4.png','left:130px;top:40px;width:850px')
+
+MT={1:'Um agente de IA pode montar a linha do tempo do caso, com você conferindo cada linha antes de protocolar.',2:'Um agente de IA pode ajudar a manter os arquivos no padrão, com alguém da equipe conferindo.',3:'Um agente de IA pode testar cada julgado contra o seu caso, com você lendo o inteiro teor e assinando.',4:'Um agente de IA pode redigir a minuta no padrão da casa, com você revisando antes de sair.'}
+ST={1:'left:60px;top:300px;width:960px',2:'left:-40px;top:380px;width:1160px',3:'left:0;top:0;width:1080px',4:'left:130px;top:40px;width:850px'}
+for i in MT: cta(f'{i}-9m',MT[i],'Comenta MÉTODO para falar com a LAO e implementar um agente no seu escritório.',f's{i}.png',ST[i])
