@@ -1,0 +1,2078 @@
+[
+ {
+  "id": "F01",
+  "pilar": "costura",
+  "nome": "Fã de tudo",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Transforma o \"defeito\" de gostar de muita coisa em identidade de grupo. Quem é igual se marca nos comentários.",
+  "esqueleto": {
+   "gancho": "pov: você gosta de tudo, então quer falar de [tecido 1], mas também de [tecido 2]",
+   "tensao": "Continua a lista até ficar engraçado: [interesse 3], [interesse 4], [interesse improvável]",
+   "virada": "O último item é o mais específico e mais seu",
+   "fecho": "Me diz que você também é assim"
+  },
+  "exemplo": "pov: você quer falar de direito do trabalho, mas também da receita de pão da sua avó, de Clarice e da reforma do banheiro",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "thuylaamanda",
+   "url": "https://www.instagram.com/reel/Dgu0QBlNWpt",
+   "views": "67.7K",
+   "seguidores": "13.8K",
+   "data": "2026-12-09",
+   "vezes_a_mediana": 31.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F02",
+  "pilar": "costura",
+  "nome": "Deixa eu adivinhar",
+  "formato": "lista",
+  "mostra_o_rosto": "sim",
+  "sentimento": "inspirada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "A pessoa vira o assunto e fica conferindo quantas você acertou. Dá vontade de comentar o número.",
+  "esqueleto": {
+   "gancho": "Deixa eu adivinhar: se você gosta de [tecido 1]...",
+   "tensao": "...você também [hábito 1], [hábito 2] e [hábito 3], com uma imagem para cada",
+   "virada": "Solta um palpite tão específico que parece espionagem",
+   "fecho": "Quantas eu acertei?"
+  },
+  "exemplo": "Deixa eu adivinhar: se você gosta de cerâmica, você também tem três cadernos começados, chá em vez de café e uma planta que sobreviveu por milagre",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "isabelavicarpi",
+   "url": "https://www.tiktok.com/@isabelavicarpi/video/7710024864630869268",
+   "views": "347.3K",
+   "seguidores": "128.1K",
+   "data": "2026-11-19",
+   "vezes_a_mediana": 160.7,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F03",
+  "pilar": "costura",
+  "nome": "A amiga que faz de tudo",
+  "formato": "esquete",
+  "mostra_o_rosto": "sim",
+  "sentimento": "animada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Cortes rápidos entre atividades sem relação criam ritmo e humor. O exagero deixa a verdade leve.",
+  "esqueleto": {
+   "gancho": "Texto fixo: aquela amiga que [característica exagerada]",
+   "tensao": "Você explicando séria por que está ocupada: [atividade 1]",
+   "virada": "Corta para [atividade 2], [atividade 3], cada uma num lugar",
+   "fecho": "Volta para a primeira cena, sem explicar"
+  },
+  "exemplo": "Texto: aquela amiga que resolve ansiedade com hobby novo. Cortes: crochê, corrida, pão, violão",
+  "cuidado": "Pede cenas em lugares diferentes. Grave ao longo da semana.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "dinizewellinn",
+   "url": "https://www.instagram.com/reel/Df0fOPUh-_5",
+   "views": "50.2K",
+   "seguidores": "1.4K",
+   "data": "2026-11-18",
+   "vezes_a_mediana": 225.0,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F04",
+  "pilar": "costura",
+  "nome": "Quero tudo, não faço nada",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "perdida",
+  "tempo": "até 1 dia",
+  "por_que_prende": "A contradição está na primeira frase e a pessoa pensa \"sou eu\". Depois ganha um nome para o que sente.",
+  "esqueleto": {
+   "gancho": "Eu quero [fazer tudo], mas eu não [faço nada]",
+   "tensao": "Cena real do seu dia em que isso aconteceu",
+   "virada": "Dá nome ao mecanismo: escolher uma porta parece fechar as outras",
+   "fecho": "Que porta você está segurando aberta à toa?"
+  },
+  "exemplo": "Eu quero aprender tudo, mas passo a noite escolhendo qual curso começar",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "licemiranda",
+   "url": "https://www.tiktok.com/@licemiranda/video/7719640578828422420",
+   "views": "55.4K",
+   "seguidores": "644.7K",
+   "data": "2026-12-15",
+   "vezes_a_mediana": 38.9,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F05",
+  "pilar": "costura",
+  "nome": "Como você sabe tanto sobre isso?",
+  "formato": "montagem",
+  "mostra_o_rosto": "sim",
+  "sentimento": "nostálgica",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Uma pergunta que alguém já te fez abre a história, e as imagens respondem sem você se gabar.",
+  "esqueleto": {
+   "gancho": "Texto: \"nossa, como você sabe tanto de [assunto]?\"",
+   "tensao": "Você olha para a câmera e não responde",
+   "virada": "Montagem rápida do que está por trás: [livros], [tentativas], [noites], [erros]",
+   "fecho": "Termina na imagem mais antiga"
+  },
+  "exemplo": "\"nossa, como você entende tanto de planta?\" e aí aparecem todas as que morreram antes",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "allandantas24",
+   "url": "https://www.instagram.com/reel/DgIbm1_gLgV",
+   "views": "65.7K",
+   "seguidores": "2.2K",
+   "data": "2026-11-24",
+   "vezes_a_mediana": 31.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F06",
+  "pilar": "costura",
+  "nome": "Não é por isso, é por aquilo",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "não",
+  "sentimento": "reflexiva",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Nega a leitura errada que os outros fazem de você e entrega o motivo verdadeiro. Soa como confissão.",
+  "esqueleto": {
+   "gancho": "Eu não [faço isso] para [motivo que julgam]",
+   "tensao": "Eu [faço isso] porque [motivo vulnerável]",
+   "virada": "Uma frase sobre o que você procurava desde o começo",
+   "fecho": "Fecha com o que encontrou até agora"
+  },
+  "exemplo": "Eu não organizo tudo para parecer perfeita. Eu organizo porque cresci numa casa onde ninguém achava nada",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "ellenzsmah",
+   "url": "https://www.instagram.com/reel/Df2uhZDP0v3",
+   "views": "30.4K",
+   "seguidores": "4.2K",
+   "data": "2026-11-17",
+   "vezes_a_mediana": 14.5,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F07",
+  "pilar": "costura",
+  "nome": "O que eu me recuso a largar",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Defende algo que os outros acham infantil ou inútil. Quem também foi julgada se sente defendida.",
+  "esqueleto": {
+   "gancho": "Mais uma reflexão que ninguém pediu: eu me recuso a largar [coisa]",
+   "tensao": "Conta o que já te disseram sobre isso",
+   "virada": "Explica o que essa coisa guarda de você",
+   "fecho": "O que você largou só porque cresceu?"
+  },
+  "exemplo": "Eu me recuso a parar de colecionar papel de carta aos 31",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "lemoschi",
+   "url": "https://www.tiktok.com/@lemoschi/video/7715446186773122324",
+   "views": "81.7K",
+   "seguidores": "36.6K",
+   "data": "2026-12-04",
+   "vezes_a_mediana": 10.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F08",
+  "pilar": "costura",
+  "nome": "Sem motivo nenhum",
+  "formato": "tela dividida",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "A pergunta parece simples e a pessoa trava ao responder. O incômodo faz ler a legenda.",
+  "esqueleto": {
+   "gancho": "Você faz alguma coisa que te faz bem sem nenhum motivo?",
+   "tensao": "Conta quando te perguntaram isso ou quando percebeu que não tinha resposta",
+   "virada": "Diferença entre hobby e mais uma obrigação",
+   "fecho": "Me conta uma coisa que você faz só porque sim"
+  },
+  "exemplo": "Você tem algum hobby que não virou meta, renda extra ou conteúdo?",
+  "cuidado": "Se reagir ao vídeo de alguém, dê o crédito.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "laiza_terapeuta",
+   "url": "https://www.instagram.com/reel/DghjF1dhlau",
+   "views": "182.3K",
+   "seguidores": "97.4K",
+   "data": "2026-12-04",
+   "vezes_a_mediana": 11.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F09",
+  "pilar": "costura",
+  "nome": "Conversa comigo mesma",
+  "formato": "esquete",
+  "mostra_o_rosto": "sim",
+  "sentimento": "perdida",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Duas de você discutindo mostram o conflito interno sem parecer aula.",
+  "esqueleto": {
+   "gancho": "Você 1: e se [dúvida grande com uma imagem simples]?",
+   "tensao": "Você 2 responde com a desculpa de sempre",
+   "virada": "Você 1 devolve com a pergunta que desmonta a desculpa",
+   "fecho": "Resolve com uma frase curta e um pouco de humor"
+  },
+  "exemplo": "E se você entrou na fila errada? Mas eu já esperei tanto. E vai esperar mais por algo que nem quer?",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "barbaraarrudagomes",
+   "url": "https://www.instagram.com/reel/Dfw_A5wM11K",
+   "views": "106K",
+   "seguidores": "28.1K",
+   "data": "2026-11-15",
+   "vezes_a_mediana": 21.1,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F10",
+  "pilar": "costura",
+  "nome": "Fazendo X com tantos anos",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Uma imagem comum com um texto honesto sobre idade tira a culpa de quem se sente atrasada.",
+  "esqueleto": {
+   "gancho": "Fazendo [coisa] aos [idade], porque aos [idade menor] eu [verdade engraçada]",
+   "tensao": "A cena é você fazendo a coisa, sem posar",
+   "virada": "O humor protege a vulnerabilidade",
+   "fecho": "Legenda com o que você tentou antes"
+  },
+  "exemplo": "Aprendendo a nadar aos 32, porque aos 12 eu inventava dor de barriga",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "miareisz",
+   "url": "https://www.instagram.com/reel/DfTFbBruPqU",
+   "views": "2.7M",
+   "seguidores": "158K",
+   "data": "2026-11-03",
+   "vezes_a_mediana": 13.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": [
+   {
+    "plataforma": "TikTok",
+    "perfil": "dianagrison",
+    "url": "https://www.tiktok.com/@dianagrison/video/7711456978869964053",
+    "views": "297.1K",
+    "seguidores": "2.8K",
+    "data": "2026-11-23",
+    "vezes_a_mediana": 306.3,
+    "parceria_paga": false,
+    "coletado_em": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "F11",
+  "pilar": "costura",
+  "nome": "O peso de ter X anos",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "não",
+  "sentimento": "perdida",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Diz em voz alta um pensamento que a pessoa escondia até de si. Foi um dos maiores saltos do acervo.",
+  "esqueleto": {
+   "gancho": "O peso de ter [idade] anos e perceber que talvez eu não queira mais [o que construiu]",
+   "tensao": "Imagem parada e bonita: fogo, janela, estrada",
+   "virada": "Nenhuma solução. O alívio é ver escrito",
+   "fecho": "Legenda curta: mudar é difícil, e eu estou aqui"
+  },
+  "exemplo": "O peso de ter 29 anos e perceber que eu era boa numa coisa que eu nem gosto",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "meysousa",
+   "url": "https://www.instagram.com/reel/Df-raRwCvfv",
+   "views": "701.4K",
+   "seguidores": "5.2K",
+   "data": "2026-11-20",
+   "vezes_a_mediana": 829.1,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F12",
+  "pilar": "costura",
+  "nome": "Por volta dos X anos",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "opcional",
+  "sentimento": "perdida",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Fala de uma fase como se fosse esperada. Quem está nela se sente menos sozinha.",
+  "esqueleto": {
+   "gancho": "Por volta dos [idade] você vai precisar [recomeço]",
+   "tensao": "Porque [motivo que ninguém fala]",
+   "virada": "Imagem de você fazendo algo que gosta, em câmera lenta",
+   "fecho": "Recomeçar não apaga o que você já sabe"
+  },
+  "exemplo": "Por volta dos 30 você vai querer aprender algo do zero só para lembrar como era ser péssima",
+  "cuidado": "Fale do que viveu, sem prometer que vale para todas.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "peufranca1",
+   "url": "https://www.instagram.com/reel/DfcXIWfs0vf",
+   "views": "541.3K",
+   "seguidores": "46.3K",
+   "data": "2026-11-07",
+   "vezes_a_mediana": 120.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F13",
+  "pilar": "costura",
+  "nome": "As reviravoltas até aqui",
+  "formato": "montagem",
+  "mostra_o_rosto": "sim",
+  "sentimento": "nostálgica",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Cada corte é um capítulo e a pessoa fica para saber onde acaba.",
+  "esqueleto": {
+   "gancho": "Uma frase que você disse e não se cumpriu: \"vai ser só [plano inicial]\"",
+   "tensao": "Capítulo 2 e 3 em texto curto sobre vídeos antigos",
+   "virada": "O momento em que o plano mudou de vez",
+   "fecho": "Onde você está hoje, sem lição de moral"
+  },
+  "exemplo": "\"é só um freela até eu passar no concurso\" e hoje eu tenho um ateliê na garagem",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "vitoriateixs",
+   "url": "https://www.instagram.com/reel/Dg5YXD2gHME",
+   "views": "36.9K",
+   "seguidores": "7.7K",
+   "data": "2026-12-13",
+   "vezes_a_mediana": 15.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F14",
+  "pilar": "costura",
+  "nome": "Aos 20 eu, aos 30 eu",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "opcional",
+  "sentimento": "nostálgica",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Duas frases contam uma vida. O contraste faz a pessoa completar com a dela.",
+  "esqueleto": {
+   "gancho": "Aos [idade] eu [papel que ocupava]",
+   "tensao": "Aos [idade atual] eu estou descobrindo [quem é além disso]",
+   "virada": "Uma cena quieta: varanda, pôr do sol, café",
+   "fecho": "E você, quem é além de [papel]?"
+  },
+  "exemplo": "Aos 22 eu era a que resolvia tudo. Aos 31 estou descobrindo do que eu gosto",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "kayferrazz",
+   "url": "https://www.instagram.com/reel/Df4V075iAHe",
+   "views": "273.7K",
+   "seguidores": "11K",
+   "data": "2026-11-18",
+   "vezes_a_mediana": 58.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F15",
+  "pilar": "costura",
+  "nome": "A lista de tudo que eu quero",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "A lista é longa e contraditória, e o vídeo é curto. A pessoa assiste de novo para terminar de ler.",
+  "esqueleto": {
+   "gancho": "Crise dos [idade] anos",
+   "tensao": "Lista de desejos que brigam: [descansar], [crescer na carreira], [viajar], [juntar dinheiro]",
+   "virada": "O último item é o mais honesto",
+   "fecho": "Sem conclusão. O corte seco é a piada"
+  },
+  "exemplo": "Crise dos 27: quero uma casa, quero sumir, quero estudar, quero dormir, quero um cachorro, quero silêncio",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "abrunacarolinne",
+   "url": "https://www.instagram.com/reel/DeWs7qhRIm9",
+   "views": "543.5K",
+   "seguidores": "29.4K",
+   "data": "2026-10-22",
+   "vezes_a_mediana": 49.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F16",
+  "pilar": "costura",
+  "nome": "Eu era a pior em",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Começa por baixo, com número concreto. O tempo que levou vira prova, não vergonha.",
+  "esqueleto": {
+   "gancho": "Eu era [a pior posição] em [contexto]",
+   "tensao": "Fiz [número] tentativas até [me encontrar]",
+   "virada": "O fato de hoje, dito sem festa",
+   "fecho": "Você fazendo algo banal enquanto o texto passa"
+  },
+  "exemplo": "Eu era a pior da turma de desenho. Fiz 3 cursos e larguei 2. Hoje eu desenho todo dia, ainda torto",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "eusoudrlee",
+   "url": "https://www.tiktok.com/@eusoudrlee/video/7713589541327719687",
+   "views": "30.2K",
+   "seguidores": "14.1K",
+   "data": "2026-11-29",
+   "vezes_a_mediana": 5.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F17",
+  "pilar": "costura",
+  "nome": "Lembrete para quem está em dúvida",
+  "formato": "montagem",
+  "mostra_o_rosto": "sim",
+  "sentimento": "perdida",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Fala com um grupo pequeno e específico. As imagens provam que dá para mudar.",
+  "esqueleto": {
+   "gancho": "Um lembrete para quem está em dúvida sobre [escolha]",
+   "tensao": "Você no começo, no lugar que não era seu",
+   "virada": "Você depois, em três cenas diferentes",
+   "fecho": "Trocar também é um caminho"
+  },
+  "exemplo": "Um lembrete para quem está em dúvida se larga a pós: eu larguei e o mundo continuou",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "annaa_barbsa",
+   "url": "https://www.instagram.com/reel/DgNlXggR16K",
+   "views": "13.4K",
+   "seguidores": "37",
+   "data": "2026-11-26",
+   "vezes_a_mediana": 7.9,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F18",
+  "pilar": "costura",
+  "nome": "Eu desisti de",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Desistir costuma ser segredo. Dizer com calma, na primeira frase, surpreende.",
+  "esqueleto": {
+   "gancho": "Eu desisti de [algo que todo mundo quer]",
+   "tensao": "O que essa coisa ia custar, em detalhes",
+   "virada": "O que eu escolhi no lugar",
+   "fecho": "Do que você desistiria se ninguém fosse comentar?"
+  },
+  "exemplo": "Eu desisti de ser chefe. Eu gosto é de fazer, e não de cobrar quem faz",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "nicolidejesus1",
+   "url": "https://www.tiktok.com/@nicolidejesus1/video/7706294401777077510",
+   "views": "39.9K",
+   "seguidores": "6K",
+   "data": "2026-11-09",
+   "vezes_a_mediana": 36.7,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F19",
+  "pilar": "costura",
+  "nome": "Talvez isso me resuma",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "reflexiva",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Um hábito pequeno revela o caráter inteiro. É uma apresentação sem cara de apresentação.",
+  "esqueleto": {
+   "gancho": "Eu nunca [característica pequena]",
+   "tensao": "Um exemplo com gesto e objeto",
+   "virada": "...e talvez isso me resuma como pessoa",
+   "fecho": "E o que resume você?"
+  },
+  "exemplo": "Eu nunca joguei fora um bilhete escrito à mão, e talvez isso me resuma como pessoa",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "reginaxaviier_",
+   "url": "https://www.instagram.com/reel/DhYv-D6BNJD",
+   "views": "72.5K",
+   "seguidores": "4.7K",
+   "data": "2026-12-25",
+   "vezes_a_mediana": 27.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F20",
+  "pilar": "costura",
+  "nome": "Mãos ocupadas, conversa boa",
+  "formato": "narração",
+  "mostra_o_rosto": "não",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "As mãos prendem o olho e a conversa prende o ouvido. Ótimo para quem tem vergonha do rosto.",
+  "esqueleto": {
+   "gancho": "Uma frase que te disseram: \"eu nunca vi você [estado]\"",
+   "tensao": "Responde como se fosse para uma amiga, enquanto faz [atividade manual]",
+   "virada": "Conta o seu jeito de lidar com isso, com humor",
+   "fecho": "Mostra a peça ou a tarefa pronta"
+  },
+  "exemplo": "\"você nunca para, né?\" respondida enquanto você borda, cozinha ou organiza a gaveta",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "soulorenamiranda",
+   "url": "https://www.instagram.com/reel/DfskwxciSql",
+   "views": "312.2K",
+   "seguidores": "1.6K",
+   "data": "2026-11-13",
+   "vezes_a_mediana": 30.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": [
+   {
+    "plataforma": "Instagram",
+    "perfil": "luxurycleaningau",
+    "url": "https://www.instagram.com/reel/Df1XbQnTwRC",
+    "views": "104.1K",
+    "seguidores": "4K",
+    "data": "2026-11-17",
+    "vezes_a_mediana": 10.4,
+    "parceria_paga": false,
+    "coletado_em": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "F21",
+  "pilar": "costura",
+  "nome": "Ninguém me avisou que",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Parece fofoca sobre a vida adulta. Um pensamento um pouco ácido que muita gente tem.",
+  "esqueleto": {
+   "gancho": "Ninguém me avisou que depois de [fase] eu [mudança inesperada]",
+   "tensao": "Você parada numa cena banal: carro, fila, cozinha",
+   "virada": "A frase não se explica",
+   "fecho": "Legenda com um exemplo real"
+  },
+  "exemplo": "Ninguém me avisou que depois dos 30 eu ia ficar feliz de verdade com um pano de prato novo",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "brunachaves11",
+   "url": "https://www.instagram.com/reel/DgaCfn_BNA-",
+   "views": "574.9K",
+   "seguidores": "33.4K",
+   "data": "2026-12-01",
+   "vezes_a_mediana": 16.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F22",
+  "pilar": "costura",
+  "nome": "Quando esse ano acabar",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "nostálgica",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Fecha um ciclo sem fingir que foi lindo. Funciona no fim do ano, no aniversário ou no fim de um trabalho.",
+  "esqueleto": {
+   "gancho": "Quando [período] acabar, eu não vou [comemoração óbvia]",
+   "tensao": "Eu vou [o que realmente fica]",
+   "virada": "Cena de movimento: dirigindo, andando",
+   "fecho": "Uma palavra para esse período?"
+  },
+  "exemplo": "Quando esse semestre acabar, eu não vou postar retrospectiva. Eu vou dormir",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "thais_1rocha",
+   "url": "https://www.instagram.com/reel/Dfk2VkLtKc9",
+   "views": "508.4K",
+   "seguidores": "23K",
+   "data": "2026-11-10",
+   "vezes_a_mediana": 31.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F23",
+  "pilar": "costura",
+  "nome": "Existe um momento na vida",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Você se arruma e conversa. A frase \"existe um momento\" promete revelação.",
+  "esqueleto": {
+   "gancho": "Existe um momento na vida de quem [grupo] em que [mudança]",
+   "tensao": "Descreve antes desse momento, com cena",
+   "virada": "Descreve depois, com o que deixou de importar",
+   "fecho": "Você já passou por ele?"
+  },
+  "exemplo": "Existe um momento na vida de quem começa mil coisas em que você para de pedir desculpa por isso",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "isabella.gmartins",
+   "url": "https://www.tiktok.com/@isabella.gmartins/video/7708013029593566482",
+   "views": "337K",
+   "seguidores": "21.3K",
+   "data": "2026-11-14",
+   "vezes_a_mediana": 20.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F24",
+  "pilar": "antes da técnica",
+  "nome": "Dia 1",
+  "formato": "série",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 hora",
+  "por_que_prende": "O perfil tinha cerca de mil seguidores. Assumir que está começando tira a cobrança e cria vontade de acompanhar.",
+  "esqueleto": {
+   "gancho": "Dia 1 de [desafio pequeno]",
+   "tensao": "Por que isso te dá medo",
+   "virada": "O combinado: o que vai fazer e até quando",
+   "fecho": "Amanhã eu volto com o dia 2"
+  },
+  "exemplo": "Dia 1 de falar com a câmera sem apagar o vídeo depois",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "maacostas",
+   "url": "https://www.instagram.com/reel/DfzdMlzOxpJ",
+   "views": "109.5K",
+   "seguidores": "1.1K",
+   "data": "2026-11-19",
+   "vezes_a_mediana": 41.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F25",
+  "pilar": "antes da técnica",
+  "nome": "Você tem vergonha de?",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Pergunta de sim ou não. Quem responde sim já ficou.",
+  "esqueleto": {
+   "gancho": "Você tem vergonha de [aparecer / postar / falar]?",
+   "tensao": "Descreve o que a pessoa faz para fugir",
+   "virada": "Diz o que você faz mesmo com vergonha",
+   "fecho": "Uma ação de dois minutos para hoje"
+  },
+  "exemplo": "Você tem vergonha de alguém do trabalho achar o seu perfil?",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "patyv.live",
+   "url": "https://www.tiktok.com/@patyv.live/video/7693953579274489108",
+   "views": "35.4K",
+   "seguidores": "42.2K",
+   "data": "2026-10-07",
+   "vezes_a_mediana": 97.0,
+   "parceria_paga": true,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F26",
+  "pilar": "antes da técnica",
+  "nome": "A mentira que te segura",
+  "formato": "narração",
+  "mostra_o_rosto": "não",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 semana",
+  "por_que_prende": "Culpa uma mentira, não a pessoa. Depois mostra o efeito holofote, que tem estudo.",
+  "esqueleto": {
+   "gancho": "Você está parada por causa de uma mentira",
+   "tensao": "A mentira: todo mundo está reparando em você",
+   "virada": "O estudo do holofote: a gente superestima o quanto os outros notam",
+   "fecho": "Posta e observa quantas pessoas comentam o que você temia"
+  },
+  "exemplo": "Você não postou por causa de uma mentira: a de que a sua prima vai analisar cada segundo",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "void_money",
+   "url": "https://www.tiktok.com/@void_money/video/7711473384588102913",
+   "views": "27.5K",
+   "seguidores": "101.6K",
+   "data": "2026-11-23",
+   "vezes_a_mediana": 7.9,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F27",
+  "pilar": "antes da técnica",
+  "nome": "O exato momento",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Mostra o bastidor da insegurança acontecendo de verdade, não contado depois.",
+  "esqueleto": {
+   "gancho": "Veja o exato momento em que [a dúvida aparece]",
+   "tensao": "O trecho cru da gravação",
+   "virada": "Você hoje comentando o que passou pela sua cabeça ali",
+   "fecho": "E eu postei mesmo assim"
+  },
+  "exemplo": "Veja o exato momento em que eu quase desisti desse vídeo porque a minha voz falhou",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "natalygoomes",
+   "url": "https://www.tiktok.com/@natalygoomes/video/7703683768665623816",
+   "views": "34.7K",
+   "seguidores": "20.7K",
+   "data": "2026-11-02",
+   "vezes_a_mediana": 29.7,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F28",
+  "pilar": "antes da técnica",
+  "nome": "Errar de propósito",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Conselho ao contrário: em vez de evitar o erro, marcar hora com ele.",
+  "esqueleto": {
+   "gancho": "E se você fizesse [coisa] mal feita de propósito?",
+   "tensao": "Onde o capricho te travou",
+   "virada": "O que você aprendeu fazendo uma ruim por dia",
+   "fecho": "Faz uma feia hoje e me mostra"
+  },
+  "exemplo": "E se o seu primeiro vídeo tivesse a obrigação de ser ruim?",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "myzticpics",
+   "url": "https://www.instagram.com/reel/DfpZoufsKIq",
+   "views": "143.6K",
+   "seguidores": "16.7K",
+   "data": "2026-11-14",
+   "vezes_a_mediana": 40.0,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F29",
+  "pilar": "antes da técnica",
+  "nome": "Um hábito para gravar melhor",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Dica única, prática, que dá para testar em cinco minutos. Gera salvamento.",
+  "esqueleto": {
+   "gancho": "Crie o hábito de [ação pequena]",
+   "tensao": "O problema que isso resolve: você decora, erra e desiste",
+   "virada": "Mostra fazendo na hora",
+   "fecho": "Testa no próximo e me conta"
+  },
+  "exemplo": "Crie o hábito de gravar uma frase por vez, com pausa no meio",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "amandadossantosms",
+   "url": "https://www.tiktok.com/@amandadossantosms/video/7703988231913655559",
+   "views": "65.7K",
+   "seguidores": "98.7K",
+   "data": "2026-11-03",
+   "vezes_a_mediana": 87.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F30",
+  "pilar": "antes da técnica",
+  "nome": "A cicatriz que não existia",
+  "formato": "narração",
+  "mostra_o_rosto": "não",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 semana",
+  "por_que_prende": "Começa no meio de um experimento estranho. A pessoa precisa saber o que acontece.",
+  "esqueleto": {
+   "gancho": "Uma maquiadora pinta uma cicatriz falsa no rosto de uma pessoa",
+   "tensao": "Antes de ela sair, a cicatriz é apagada sem que ela saiba",
+   "virada": "Mesmo assim ela sente que os outros reagem a ela",
+   "fecho": "Que cicatriz você acha que todo mundo está vendo?"
+  },
+  "exemplo": "Conte com objetos em cima da mesa ou desenhos no caderno",
+  "cuidado": "O estudo é de Kleck e Strenta, 1980. Cite os autores.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "llaryyy",
+   "url": "https://www.instagram.com/reel/Df2SLFcpE5b",
+   "views": "312.6K",
+   "seguidores": "3.5K",
+   "data": "2026-11-17",
+   "vezes_a_mediana": 222.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F31",
+  "pilar": "antes da técnica",
+  "nome": "Não é falta de motivação",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Troca a causa óbvia por outra que faz sentido e não acusa.",
+  "esqueleto": {
+   "gancho": "O que me ajudou a parar de adiar [coisa]",
+   "tensao": "Todo mundo diz que é falta de [causa comum]",
+   "virada": "Para mim era [outra causa]: eu não confiava nas minhas promessas",
+   "fecho": "Promete uma coisa ridícula de pequena e cumpre hoje"
+  },
+  "exemplo": "Eu não adiava por preguiça. Eu adiava porque já tinha me prometido demais",
+  "cuidado": "Conte como experiência sua, sem prometer cura.",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "shaktijaniake",
+   "url": "https://www.tiktok.com/@shaktijaniake/video/7701021594004507924",
+   "views": "344.8K",
+   "seguidores": "2.3M",
+   "data": "2026-10-26",
+   "vezes_a_mediana": 61.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F32",
+  "pilar": "antes da técnica",
+  "nome": "Isso não é aquilo",
+  "formato": "tela dividida",
+  "mostra_o_rosto": "sim",
+  "sentimento": "reflexiva",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Pega um comportamento que parece qualidade e mostra outro lado. A pessoa se vê e manda para a amiga.",
+  "esqueleto": {
+   "gancho": "[Comportamento] não é [explicação comum]",
+   "tensao": "Três cenas em que ele aparece",
+   "virada": "O que ele pode estar protegendo",
+   "fecho": "Manda para aquela amiga que [cena específica]"
+  },
+  "exemplo": "Refazer a arte dez vezes não é capricho",
+  "cuidado": "Fale de possibilidade (\"pode ser\"), sem dar diagnóstico.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "emanuellymartineli",
+   "url": "https://www.instagram.com/reel/Df4uaYiP2C-",
+   "views": "547.9K",
+   "seguidores": "285.4K",
+   "data": "2026-11-18",
+   "vezes_a_mediana": 8.0,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F33",
+  "pilar": "antes da técnica",
+  "nome": "Existe um tipo de mulher que",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Retrato tão exato que a pessoa ri. Depois vem o nome do fenômeno.",
+  "esqueleto": {
+   "gancho": "Existe um tipo de mulher que [cena minúscula e exata]",
+   "tensao": "Mais duas cenas do mesmo tipo",
+   "virada": "O que está por trás: a vontade de voltar ao que ficou aberto",
+   "fecho": "Escolhe uma aba para fechar hoje"
+  },
+  "exemplo": "Existe um tipo de mulher que tem 14 rascunhos e nenhum post",
+  "cuidado": "O vídeo original cita o efeito Zeigarnik. A parte sobre memória é discutida por pesquisas recentes, então não venda como certeza.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "maynazupelliferreira",
+   "url": "https://www.instagram.com/reel/Df9ZsxRsiJo",
+   "views": "1.1M",
+   "seguidores": "444.6K",
+   "data": "2026-11-20",
+   "vezes_a_mediana": 58.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F34",
+  "pilar": "antes da técnica",
+  "nome": "Isso não é, isso não é",
+  "formato": "narração",
+  "mostra_o_rosto": "opcional",
+  "sentimento": "com opinião",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Três negações com imagens criam um ritmo que segura até a resposta.",
+  "esqueleto": {
+   "gancho": "Isso não é [coisa 1]. Isso não é [coisa 2]. E isso aqui não é [coisa 3]",
+   "tensao": "Mostra o que as três têm em comum",
+   "virada": "Diz o que é de verdade, na sua opinião",
+   "fecho": "Qual das três você confundia?"
+  },
+  "exemplo": "Isso não é disciplina. Isso não é foco. E isso aqui não é ter um nicho",
+  "cuidado": "Critique ideias, não o corpo ou o jeito de outras mulheres.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "gabisufuente",
+   "url": "https://www.instagram.com/reel/DgyB6_CR8CW",
+   "views": "274.6K",
+   "seguidores": "410.2K",
+   "data": "2026-12-10",
+   "vezes_a_mediana": 16.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F35",
+  "pilar": "biblioteca",
+  "nome": "Quem sente X tem que assistir",
+  "formato": "tela dividida",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Filme é uma porta conhecida para falar de sentimento. Salva como lista e aprende como aula.",
+  "esqueleto": {
+   "gancho": "Quem [sentimento] tem que assistir [filme]",
+   "tensao": "A cena que importa, contada por você",
+   "virada": "O que ela ensina sobre [sentimento]",
+   "fecho": "Qual filme explica você?"
+  },
+  "exemplo": "Quem começa mil coisas tem que assistir Julie e Julia",
+  "cuidado": "Prefira contar a cena. Trechos de filme podem ter bloqueio por direito autoral.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "camilla.mamede",
+   "url": "https://www.instagram.com/reel/DgAUKfmCW0h",
+   "views": "162.4K",
+   "seguidores": "73K",
+   "data": "2026-11-21",
+   "vezes_a_mediana": 45.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F36",
+  "pilar": "antes da técnica",
+  "nome": "Você foi a menina que",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "não",
+  "sentimento": "nostálgica",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Fala com a criança que a pessoa foi. Tarefa repetitiva na tela, memória no texto.",
+  "esqueleto": {
+   "gancho": "Você foi a menina que [cena de infância]",
+   "tensao": "O que ela ouvia dos adultos",
+   "virada": "Como isso aparece hoje, na hora de [criar / descansar / errar]",
+   "fecho": "O que você diria para ela?"
+  },
+  "exemplo": "Você foi a menina que apagava o desenho até rasgar a folha",
+  "cuidado": "Tema sensível: escreva com cuidado e sem culpar ninguém.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "elloh_017",
+   "url": "https://www.instagram.com/reel/DhGY3_ezZZG",
+   "views": "66.8K",
+   "seguidores": "3.7K",
+   "data": "2026-12-18",
+   "vezes_a_mediana": 17.6,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F37",
+  "pilar": "antes da técnica",
+  "nome": "Frase que consola",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Uma afirmação forte sobre os outros alivia quem está sem apoio.",
+  "esqueleto": {
+   "gancho": "Quem [situação] nunca vai [apoio esperado]",
+   "tensao": "Um exemplo do dia a dia",
+   "virada": "O nome de um conceito que explica",
+   "fecho": "O que você faz com essa informação"
+  },
+  "exemplo": "Quem nunca começou nada vai achar o seu começo estranho",
+  "cuidado": "\"Nunca\" é exagero de gancho. Equilibre no meio do vídeo.",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "estelamarangoni",
+   "url": "https://www.tiktok.com/@estelamarangoni/video/7712908776663190792",
+   "views": "400.4K",
+   "seguidores": "171.1K",
+   "data": "2026-11-27",
+   "vezes_a_mediana": 18.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F38",
+  "pilar": "antes da técnica",
+  "nome": "O que me fazia feliz virou peso",
+  "formato": "narração",
+  "mostra_o_rosto": "não",
+  "sentimento": "cansada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Junta processo manual com uma virada emocional. A peça pronta é o final feliz.",
+  "esqueleto": {
+   "gancho": "O que antes me deixava feliz virou motivo de [peso]",
+   "tensao": "Quando a cobrança entrou: vender, postar, caprichar",
+   "virada": "O projeto sem pressão que você inventou para voltar",
+   "fecho": "Mostra o resultado, com defeito e tudo"
+  },
+  "exemplo": "Desenhar me deixava feliz até eu abrir uma loja de desenho",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "lavinialrc",
+   "url": "https://www.tiktok.com/@lavinialrc/video/7698861620029656340",
+   "views": "200.9K",
+   "seguidores": "75.3K",
+   "data": "2026-10-20",
+   "vezes_a_mediana": 28.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F39",
+  "pilar": "antes da técnica",
+  "nome": "Qual passo você está adiando?",
+  "formato": "montagem",
+  "mostra_o_rosto": "não",
+  "sentimento": "inspirada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Imagens bonitas e uma pergunta direta. Fácil de fazer e fácil de compartilhar.",
+  "esqueleto": {
+   "gancho": "Quantas vezes você já disse \"quando [condição], eu [desejo]\"?",
+   "tensao": "Cenas de rotina filmadas por você",
+   "virada": "A condição nunca chega sozinha",
+   "fecho": "Qual passo você está adiando?"
+  },
+  "exemplo": "Quantas vezes você já disse \"quando eu tiver tempo, eu começo\"?",
+  "cuidado": "Use cenas suas em vez de trechos de filme.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "gleiceroliveira",
+   "url": "https://www.instagram.com/reel/DfhOPZVxCzE",
+   "views": "217.3K",
+   "seguidores": "2.7K",
+   "data": "2026-11-09",
+   "vezes_a_mediana": 690.9,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F40",
+  "pilar": "antes da técnica",
+  "nome": "Reagindo para dizer outra coisa",
+  "formato": "tela dividida",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Começa com um vídeo que a pessoa quer julgar e vira para uma provocação útil.",
+  "esqueleto": {
+   "gancho": "Você ouvindo um trecho absurdo sobre [assunto]",
+   "tensao": "A sua cara conta metade",
+   "virada": "\"Se essa pessoa posta isso sem medo, por que você não posta [algo bom]?\"",
+   "fecho": "O que falta para você publicar hoje?"
+  },
+  "exemplo": "Reagir a um conselho ruim da sua área e mostrar o certo",
+  "cuidado": "Critique a ideia, nunca exponha uma pessoa comum.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "gladssanches",
+   "url": "https://www.instagram.com/reel/Df7VRihR4Ld",
+   "views": "17.6K",
+   "seguidores": "1.3K",
+   "data": "2026-11-19",
+   "vezes_a_mediana": 76.1,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F41",
+  "pilar": "antes da técnica",
+  "nome": "De que vale isso?",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Pergunta que mexe numa regra que todo mundo aceita. Divide opiniões sem brigar.",
+  "esqueleto": {
+   "gancho": "Se você, [grupo], precisa [concessão] para [resultado], de que vale [resultado]?",
+   "tensao": "Quando você sentiu isso",
+   "virada": "O que você decidiu manter",
+   "fecho": "O que você não negocia mais?"
+  },
+  "exemplo": "Se você precisa esconder metade do que gosta para ter seguidor, de que vale esse seguidor?",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "giovannabandeirx",
+   "url": "https://www.instagram.com/reel/DeITQwtB94y",
+   "views": "741.7K",
+   "seguidores": "137.6K",
+   "data": "2026-10-05",
+   "vezes_a_mediana": 10.7,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F42",
+  "pilar": "do zero",
+  "nome": "Além de fazer, preciso divulgar",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Reclamação pequena, engraçada e universal, gravada em qualquer lugar.",
+  "esqueleto": {
+   "gancho": "Eu quando lembro que, além de [fazer bem], eu preciso [tarefa chata]",
+   "tensao": "Você no meio de algo banal: escada, fila, ônibus",
+   "virada": "Uma reclamação por frase",
+   "fecho": "Me demito"
+  },
+  "exemplo": "Eu quando lembro que, além de fazer o bolo, eu preciso filmar o bolo",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "souantisocialmedia",
+   "url": "https://www.instagram.com/reel/De3_z4chUkK",
+   "views": "1.1M",
+   "seguidores": "210.2K",
+   "data": "2026-10-24",
+   "vezes_a_mediana": 14.9,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F43",
+  "pilar": "biblioteca",
+  "nome": "Imagine o potencial",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "reflexiva",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Uma pergunta grande sobre uma caminhada simples. Faz pensar e repostar.",
+  "esqueleto": {
+   "gancho": "Imagine [potencial] se, desde [quando], a gente fosse incentivada a [outra coisa]",
+   "tensao": "Você entrando num museu, livraria, biblioteca",
+   "virada": "O texto fica parado até o fim",
+   "fecho": "Quem te apresentou ao mundo?"
+  },
+  "exemplo": "Imagine quantas artistas existiriam se \"isso não dá dinheiro\" não fosse a primeira resposta",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "iancaloureiro",
+   "url": "https://www.tiktok.com/@iancaloureiro/video/7713235571807636743",
+   "views": "34.1K",
+   "seguidores": "12.2K",
+   "data": "2026-11-28",
+   "vezes_a_mediana": 12.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F44",
+  "pilar": "biblioteca",
+  "nome": "Cinco livros para lembrar que",
+  "formato": "lista",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "O título não promete aprender, promete lembrar quem você é. A lista gera salvamento.",
+  "esqueleto": {
+   "gancho": "Cinco livros para você ler e lembrar que [verdade]",
+   "tensao": "Um por vez, uma frase cada, com o livro na mão",
+   "virada": "O quarto é o inesperado",
+   "fecho": "Qual você colocaria aqui?"
+  },
+  "exemplo": "Três livros para ler e lembrar que você pode gostar de mil coisas",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "aimee.aespinosa",
+   "url": "https://www.instagram.com/reel/DeAdP4JqPCB",
+   "views": "1.3M",
+   "seguidores": "177.1K",
+   "data": "2026-10-02",
+   "vezes_a_mediana": 22.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F45",
+  "pilar": "biblioteca",
+  "nome": "Em quanto tempo eu",
+  "formato": "montagem",
+  "mostra_o_rosto": "não",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Repetição com número na tela. O olho espera o próximo.",
+  "esqueleto": {
+   "gancho": "Em quanto tempo eu [terminei cada coisa]",
+   "tensao": "Item, número, item, número, no ritmo da música",
+   "virada": "Um número absurdo no meio",
+   "fecho": "O que ainda está pela metade"
+  },
+  "exemplo": "Em quanto tempo eu larguei cada hobby: violão 3 meses, inglês 2, crochê 9 dias",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "yeli_booktok",
+   "url": "https://www.instagram.com/reel/DfiCrGGxhgW",
+   "views": "119.9K",
+   "seguidores": "8.9K",
+   "data": "2026-11-09",
+   "vezes_a_mediana": 98.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F46",
+  "pilar": "biblioteca",
+  "nome": "A pergunta que o livro deixou",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "opcional",
+  "sentimento": "reflexiva",
+  "tempo": "até 1 hora",
+  "por_que_prende": "O livro aparece, mas quem fala é a pergunta. Serve para quem nunca leu.",
+  "esqueleto": {
+   "gancho": "O que acontece com alguém que [pergunta do livro]?",
+   "tensao": "Você lendo, quieta",
+   "virada": "Duas frases sobre a personagem",
+   "fecho": "O título só no fim ou na legenda"
+  },
+  "exemplo": "O que acontece com alguém que só descobre o que gosta quando ninguém está olhando?",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "psi.tamyrosaa",
+   "url": "https://www.instagram.com/reel/DfgIXQ_hQOr",
+   "views": "45.4K",
+   "seguidores": "4.6K",
+   "data": "2026-11-09",
+   "vezes_a_mediana": 18.7,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F47",
+  "pilar": "biblioteca",
+  "nome": "Tem uma frase que",
+  "formato": "narração",
+  "mostra_o_rosto": "sim",
+  "sentimento": "inspirada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Voz calma, imagem bonita e uma frase curta. Emoção antes de explicação.",
+  "esqueleto": {
+   "gancho": "Tem uma frase de [autora] que [efeito em você]",
+   "tensao": "Lê a frase devagar",
+   "virada": "Silêncio de dois segundos com você na cena",
+   "fecho": "Uma linha sua, embaixo da dela"
+  },
+  "exemplo": "Tem uma frase da minha avó que eu só entendi esse ano",
+  "cuidado": "Confira a frase no livro. Muita citação famosa na internet é falsa.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "karolineaandradee",
+   "url": "https://www.instagram.com/reel/DfbKiXwN-V7",
+   "views": "220.6K",
+   "seguidores": "3.4K",
+   "data": "2026-11-07",
+   "vezes_a_mediana": 93.5,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F48",
+  "pilar": "biblioteca",
+  "nome": "Falta página para resolver isso",
+  "formato": "esquete",
+  "mostra_o_rosto": "sim",
+  "sentimento": "animada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Uma situação que só quem é do assunto entende. Piada interna cria turma.",
+  "esqueleto": {
+   "gancho": "Quando [situação específica de quem gosta de X]",
+   "tensao": "A sua cara percebendo",
+   "virada": "Um gesto só: contar páginas, olhar o relógio",
+   "fecho": "Corta antes de explicar"
+  },
+  "exemplo": "Quando faltam 10 minutos de forno e a massa ainda está decidindo o que quer ser",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "nosso_universo_literario",
+   "url": "https://www.instagram.com/reel/Deondpzt7VC",
+   "views": "1.6M",
+   "seguidores": "59.4K",
+   "data": "2026-10-18",
+   "vezes_a_mediana": 448.7,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F49",
+  "pilar": "biblioteca",
+  "nome": "Um clássico explica o seu problema",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "perdida",
+  "tempo": "até 1 hora",
+  "por_que_prende": "O maior resultado do acervo: 4,9 milhões num perfil de 10 mil seguidores. Problema atual, resposta num livro antigo.",
+  "esqueleto": {
+   "gancho": "Eu estou em [situação boa], mas [sentimento confuso]",
+   "tensao": "Em [livro], [personagem] passa por isso: conta a cena",
+   "virada": "O que a personagem confundia, e a gente também",
+   "fecho": "Talvez não seja o seu caso. Talvez seja"
+  },
+  "exemplo": "Eu consegui o que eu queria e não senti nada. Machado já tinha escrito sobre isso",
+  "cuidado": "Só use livro que você leu. A graça é a sua leitura.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "psi.priscilaandrica",
+   "url": "https://www.instagram.com/reel/DechJJJJG-S",
+   "views": "4.9M",
+   "seguidores": "10.2K",
+   "data": "2026-10-14",
+   "vezes_a_mediana": 1904.6,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F50",
+  "pilar": "biblioteca",
+  "nome": "A média e eu",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "animada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Um número comum e, em seguida, a pilha enorme. O contraste é visual.",
+  "esqueleto": {
+   "gancho": "A média de [hábito] é [número]",
+   "tensao": "Você olha para a câmera",
+   "virada": "Mostra a sua pilha, prateleira ou caderno",
+   "fecho": "Um detalhe engraçado sobre o exagero"
+  },
+  "exemplo": "A média de hobbies por pessoa eu não sei, mas o meu armário tem material para nove",
+  "cuidado": "Se citar uma média, confira a fonte antes.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "eualinemarqueso_",
+   "url": "https://www.instagram.com/reel/DhTBlpsT6Gx",
+   "views": "491.2K",
+   "seguidores": "104.6K",
+   "data": "2026-12-23",
+   "vezes_a_mediana": 102.3,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F51",
+  "pilar": "biblioteca",
+  "nome": "Poderia ter dito X, mas foi além",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "não",
+  "sentimento": "reflexiva",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Traduz a frase clichê e mostra a original, mais bonita. Convida a ler devagar.",
+  "esqueleto": {
+   "gancho": "[Autora] poderia ter dito \"[clichê]\", mas foi além:",
+   "tensao": "A citação verdadeira, com livro e ano",
+   "virada": "Cena parada, luz de janela",
+   "fecho": "Legenda com o contexto da citação"
+  },
+  "exemplo": "Rilke poderia ter dito \"tenha paciência\", mas foi além: e aí entra o trecho que você marcou no livro",
+  "cuidado": "Copie o trecho do livro, nunca de uma imagem da internet.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "ojohnmiler",
+   "url": "https://www.instagram.com/reel/DfnletGInPr",
+   "views": "2.7M",
+   "seguidores": "34.1K",
+   "data": "2026-11-11",
+   "vezes_a_mediana": 13.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F52",
+  "pilar": "biblioteca",
+  "nome": "Toda vez que eu volto",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Um vídeo de 8 segundos sobre voltar para si. Nada acontece, e é esse o ponto.",
+  "esqueleto": {
+   "gancho": "Toda vez que eu volto a [prazer antigo], eu lembro que [parte de você]",
+   "tensao": "Você quieta fazendo isso",
+   "virada": "Sem corte",
+   "fecho": "Faz quanto tempo que você não faz isso?"
+  },
+  "exemplo": "Toda vez que eu volto a desenhar, eu lembro que existe uma parte de mim que não trabalha",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "deboracaruom",
+   "url": "https://www.tiktok.com/@deboracaruom/video/7710737267366628629",
+   "views": "136K",
+   "seguidores": "7.1K",
+   "data": "2026-11-21",
+   "vezes_a_mediana": 176.6,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F53",
+  "pilar": "biblioteca",
+  "nome": "Imagina que um dia",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Joga a pessoa dentro da história antes de falar que é um livro.",
+  "esqueleto": {
+   "gancho": "Imagina que um dia você acorda e [situação impossível]",
+   "tensao": "Conta como se fosse acontecer com ela",
+   "virada": "Para no ponto mais tenso",
+   "fecho": "É assim que começa [livro]"
+  },
+  "exemplo": "Imagina que você acorda e o mundo esqueceu que uma cor existia",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "editoraintrinseca",
+   "url": "https://www.tiktok.com/@editoraintrinseca/video/7701335687253200149",
+   "views": "428.6K",
+   "seguidores": "158.9K",
+   "data": "2026-10-27",
+   "vezes_a_mediana": 48.5,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F54",
+  "pilar": "biblioteca",
+  "nome": "Livros que me fizeram",
+  "formato": "lista",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "O livro é prometido pelo efeito, não pelo assunto.",
+  "esqueleto": {
+   "gancho": "[Coisas] que me fizeram [mudança concreta]",
+   "tensao": "Uma frase por item: o que mudou na sua semana",
+   "virada": "O item que não é livro",
+   "fecho": "Qual te fez [mudança]?"
+  },
+  "exemplo": "Livros que me fizeram voltar a escrever à mão",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "sofiastefanonsantos",
+   "url": "https://www.tiktok.com/@sofiastefanonsantos/video/7709446150780243206",
+   "views": "32.6K",
+   "seguidores": "203.1K",
+   "data": "2026-11-18",
+   "vezes_a_mediana": 14.6,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F55",
+  "pilar": "biblioteca",
+  "nome": "Você pertence ao grupo 4",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "animada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Parece que o vídeo escolheu a pessoa. Ela quer saber que grupo é esse.",
+  "esqueleto": {
+   "gancho": "Se esse vídeo chegou em você, você pertence ao grupo de quem [traço]",
+   "tensao": "O que esse grupo tem em comum",
+   "virada": "Três recomendações feitas só para ele",
+   "fecho": "Quem mais é desse grupo?"
+  },
+  "exemplo": "Se esse vídeo chegou em você, você é do grupo que tem 12 abas abertas e 3 cursos pela metade",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "paginasagridoces",
+   "url": "https://www.tiktok.com/@paginasagridoces/video/7707275342439927061",
+   "views": "1M",
+   "seguidores": "342.8K",
+   "data": "2026-11-12",
+   "vezes_a_mediana": 15.8,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F56",
+  "pilar": "biblioteca",
+  "nome": "Assuntos que eu quero estudar",
+  "formato": "lista",
+  "mostra_o_rosto": "sim",
+  "sentimento": "inspirada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Você aprende junto, então não precisa ser especialista. Tem prazo e número.",
+  "esqueleto": {
+   "gancho": "3 assuntos que eu quero estudar antes de [data]",
+   "tensao": "O assunto e por que ele te chama",
+   "virada": "Por onde vai começar: um livro, um vídeo, uma pessoa",
+   "fecho": "Escolhe um e estuda comigo"
+  },
+  "exemplo": "3 assuntos que eu quero estudar antes de julho: cor, luto e economia doméstica",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "amandadossantosms",
+   "url": "https://www.tiktok.com/@amandadossantosms/video/7706939138716601608",
+   "views": "126.8K",
+   "seguidores": "99.3K",
+   "data": "2026-11-11",
+   "vezes_a_mediana": 25.5,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F57",
+  "pilar": "do zero",
+  "nome": "Vamos ser amigas?",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Junta quem está no mesmo degrau, com números honestos.",
+  "esqueleto": {
+   "gancho": "Nós, [grupo] que temos [número pequeno real], vamos ser amigas?",
+   "tensao": "Um giro, um sorriso, nada mais",
+   "virada": "O texto fica até o fim",
+   "fecho": "Me conta o que você faz"
+  },
+  "exemplo": "Nós, que temos 140 seguidores e metade é parente, vamos ser amigas?",
+  "cuidado": "Convide para conversar. Troca de seguidores por seguidores enche o perfil de gente que não liga para você.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "isamarquesbela",
+   "url": "https://www.instagram.com/reel/Df1pqEJp9Ip",
+   "views": "89.9K",
+   "seguidores": "9K",
+   "data": "2026-11-17",
+   "vezes_a_mediana": 40.9,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": [
+   {
+    "plataforma": "Instagram",
+    "perfil": "gabriela_czm",
+    "url": "https://www.instagram.com/reel/Df3DUcyuOIW",
+    "views": "84.9K",
+    "seguidores": "10.1K",
+    "data": "2026-11-18",
+    "vezes_a_mediana": 19.1,
+    "parceria_paga": false,
+    "coletado_em": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "F58",
+  "pilar": "do zero",
+  "nome": "O que eu aprendi, agora eu passo",
+  "formato": "texto na tela",
+  "mostra_o_rosto": "sim",
+  "sentimento": "inspirada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Mostra a transformação em cena, não em depoimento.",
+  "esqueleto": {
+   "gancho": "pov: você aprendeu [coisa] e agora [alguém] te pede ajuda",
+   "tensao": "Você ensinando de verdade, filmada de longe",
+   "virada": "O erro da pessoa que era o seu erro",
+   "fecho": "Quem te ensinou?"
+  },
+  "exemplo": "pov: a sua mãe te pediu para fotografar o bolo dela",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "rebbekaq",
+   "url": "https://www.instagram.com/reel/DehijhZJr8H",
+   "views": "1.7M",
+   "seguidores": "34.7K",
+   "data": "2026-10-15",
+   "vezes_a_mediana": 729.5,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F59",
+  "pilar": "do zero",
+  "nome": "O que eu roubei de cada uma",
+  "formato": "lista",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Elogia outras criadoras e ensina ao mesmo tempo. Quem é citada pode repostar.",
+  "esqueleto": {
+   "gancho": "Um hábito que eu roubei de cada [pessoa] que eu admiro",
+   "tensao": "Nome, foto e o hábito, um por vez",
+   "virada": "Como você adaptou para a sua vida",
+   "fecho": "De quem você roubaria um hábito?"
+  },
+  "exemplo": "Um hábito que eu roubei de cada mulher da minha família",
+  "cuidado": "Dê o crédito com o @.",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "byvickmachado",
+   "url": "https://www.instagram.com/reel/Df11To3yQW4",
+   "views": "57.2K",
+   "seguidores": "57.1K",
+   "data": "2026-11-17",
+   "vezes_a_mediana": 39.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F60",
+  "pilar": "do zero",
+  "nome": "Três fases respondem à mesma pergunta",
+  "formato": "esquete",
+  "mostra_o_rosto": "sim",
+  "sentimento": "animada",
+  "tempo": "até 1 dia",
+  "por_que_prende": "A mesma pergunta para três fases mostra a diferença sem explicar.",
+  "esqueleto": {
+   "gancho": "Como você [tarefa]? respondida por você em 3 fases",
+   "tensao": "Iniciante: a resposta exagerada",
+   "virada": "Intermediária: complicada demais. Experiente: simples",
+   "fecho": "Em qual você está?"
+  },
+  "exemplo": "Como você escolhe o tema do post? Dia 1, mês 6, ano 3",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "lucureau",
+   "url": "https://www.instagram.com/reel/Df3ZVa9AifQ",
+   "views": "151.1K",
+   "seguidores": "472.5K",
+   "data": "2026-11-18",
+   "vezes_a_mediana": 50.4,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F61",
+  "pilar": "do zero",
+  "nome": "Abri os números e vi",
+  "formato": "fala",
+  "mostra_o_rosto": "opcional",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 semana",
+  "por_que_prende": "Um perfil de menos de 500 seguidores que mostrou o próprio fracasso com número.",
+  "esqueleto": {
+   "gancho": "O Instagram mostrou [conteúdo] para [número] pessoas. Só [número] me seguiram",
+   "tensao": "O que você achou que era",
+   "virada": "O que os números mostraram",
+   "fecho": "O que vai mudar no próximo"
+  },
+  "exemplo": "Meu post teve 900 visualizações e zero salvamento. Fui entender por quê",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "kaiodev.ia",
+   "url": "https://www.instagram.com/reel/DfngTL6BEnY",
+   "views": "10.1K",
+   "seguidores": "475",
+   "data": "2026-11-11",
+   "vezes_a_mediana": 71.5,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F62",
+  "pilar": "do zero",
+  "nome": "Quanto custa, quanto ganha",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Ninguém fala de valor. Falar com clareza vira referência.",
+  "esqueleto": {
+   "gancho": "Quanto [ganha / custa / demora] [coisa] sendo pequena?",
+   "tensao": "Item por item, com o número na tela",
+   "virada": "O número que te surpreendeu",
+   "fecho": "A soma no final"
+  },
+  "exemplo": "Quanto custou o meu primeiro mês criando: luz, tripé e 11 cafés",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "nandadoti",
+   "url": "https://www.instagram.com/reel/DhOLtS7um33",
+   "views": "90.4K",
+   "seguidores": "24.9K",
+   "data": "2026-12-21",
+   "vezes_a_mediana": 6.0,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F63",
+  "pilar": "do zero",
+  "nome": "Eu estava fazendo errado",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Assume o erro antes de ensinar. Perfil pequeno, resultado grande.",
+  "esqueleto": {
+   "gancho": "Eu estava desperdiçando [recurso] e demorei para perceber",
+   "tensao": "O que você fazia, com detalhe",
+   "virada": "A mudança simples",
+   "fecho": "Quanto tempo ou trabalho economizou"
+  },
+  "exemplo": "Eu estava jogando fora 9 fotos para postar 1",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "isasocialcopy",
+   "url": "https://www.tiktok.com/@isasocialcopy/video/7698878839312649490",
+   "views": "42.8K",
+   "seguidores": "2.2K",
+   "data": "2026-10-20",
+   "vezes_a_mediana": 75.0,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F64",
+  "pilar": "do zero",
+  "nome": "Só assista se",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "cansada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Fecha a porta para todo mundo e quem é do grupo entra correndo.",
+  "esqueleto": {
+   "gancho": "Só assista se você [situação específica]",
+   "tensao": "Você sabe como é, conta uma cena",
+   "virada": "O que você diria para si mesma naquele dia",
+   "fecho": "Me conta há quanto tempo está aí"
+  },
+  "exemplo": "Só assista se você já apagou um post porque ninguém curtiu",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "camila.creatorshop",
+   "url": "https://www.tiktok.com/@camila.creatorshop/video/7700421218301676801",
+   "views": "53.7K",
+   "seguidores": "3.6K",
+   "data": "2026-10-25",
+   "vezes_a_mediana": 54.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F65",
+  "pilar": "do zero",
+  "nome": "Você não precisa ser",
+  "formato": "série",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com vergonha",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Tira um requisito falso e transforma o aprendizado em episódios. O perfil tinha 311 seguidores.",
+  "esqueleto": {
+   "gancho": "Você não precisa ser [requisito falso] para [desejo]",
+   "tensao": "Eu também não sou. Este é o episódio 1",
+   "virada": "Mostra a tela, a mesa, o processo",
+   "fecho": "O episódio 2 é sobre [próximo passo]"
+  },
+  "exemplo": "Você não precisa ser fotógrafa para ter um perfil bonito. Episódio 1: a janela",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "etipanes",
+   "url": "https://www.tiktok.com/@etipanes/video/7709993744732359956",
+   "views": "12K",
+   "seguidores": "311",
+   "data": "2026-11-19",
+   "vezes_a_mediana": 48.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F66",
+  "pilar": "do zero",
+  "nome": "Hoje eu completo X dias",
+  "formato": "série",
+  "mostra_o_rosto": "sim",
+  "sentimento": "animada",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Marco pequeno e exato. Quem viu o dia 1 volta.",
+  "esqueleto": {
+   "gancho": "Hoje eu completo [número] dias de [desafio]",
+   "tensao": "O que eu esperava no começo",
+   "virada": "O que aconteceu de verdade, bom e ruim",
+   "fecho": "O que muda daqui para frente"
+  },
+  "exemplo": "Hoje eu completo 30 dias postando com vergonha",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "tatiiglezias",
+   "url": "https://www.tiktok.com/@tatiiglezias/video/7713355805948480786",
+   "views": "79.6K",
+   "seguidores": "20.7K",
+   "data": "2026-11-28",
+   "vezes_a_mediana": 35.2,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F67",
+  "pilar": "do zero",
+  "nome": "O erro que você sempre comete",
+  "formato": "fala",
+  "mostra_o_rosto": "sim",
+  "sentimento": "com opinião",
+  "tempo": "até 1 hora",
+  "por_que_prende": "Bronca de amiga, com solução. A toalha na cabeça tira o ar de aula.",
+  "esqueleto": {
+   "gancho": "[Tarefa] precisa ser [certo], mas você erra em [detalhe]",
+   "tensao": "Mostra o jeito errado",
+   "virada": "Mostra o certo, com exemplo pronto",
+   "fecho": "Salva para o próximo"
+  },
+  "exemplo": "A primeira frase precisa ser curta, mas você começa com \"oi, gente, tudo bem?\"",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "Instagram",
+   "perfil": "bruna_valipe",
+   "url": "https://www.instagram.com/reel/DfkPSr3x9xB",
+   "views": "46.4K",
+   "seguidores": "17.8K",
+   "data": "2026-11-10",
+   "vezes_a_mediana": 35.1,
+   "parceria_paga": false,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ },
+ {
+  "id": "F68",
+  "pilar": "do zero",
+  "nome": "Um dia comigo",
+  "formato": "narração",
+  "mostra_o_rosto": "sim",
+  "sentimento": "sem ideia",
+  "tempo": "até 1 dia",
+  "por_que_prende": "Rotina vira história quando tem uma pergunta no começo.",
+  "esqueleto": {
+   "gancho": "Um dia comigo: [papel 1] de manhã, [papel 2] de noite",
+   "tensao": "Cenas curtas com hora na tela",
+   "virada": "O momento em que os dois mundos se cruzam",
+   "fecho": "A última cena responde à primeira"
+  },
+  "exemplo": "Um dia comigo: enfermeira até as 19h, ceramista depois",
+  "cuidado": "",
+  "referencia": {
+   "plataforma": "TikTok",
+   "perfil": "andressacarrascoza",
+   "url": "https://www.tiktok.com/@andressacarrascoza/video/7696904509158640928",
+   "views": "1.8M",
+   "seguidores": "88.5K",
+   "data": "2026-10-15",
+   "vezes_a_mediana": 157.2,
+   "parceria_paga": true,
+   "coletado_em": "2026-12-29"
+  },
+  "outras_provas": []
+ }
+]

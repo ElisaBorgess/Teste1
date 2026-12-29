@@ -1,0 +1,602 @@
+[
+ {
+  "id": "G001",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eram [hora] e eu estava [ação estranha] quando percebi que [descoberta].",
+  "preencher": true
+ },
+ {
+  "id": "G002",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eu estava no meio de [lugar comum] e comecei a [reação] por causa de [detalhe].",
+  "preencher": true
+ },
+ {
+  "id": "G003",
+  "tipo": "Cena no meio da ação",
+  "texto": "A tela ficou aberta 40 minutos. Eu escrevi uma frase.",
+  "preencher": false
+ },
+ {
+  "id": "G004",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eu apertei publicar e virei o celular para baixo.",
+  "preencher": false
+ },
+ {
+  "id": "G005",
+  "tipo": "Cena no meio da ação",
+  "texto": "Minha [pessoa] abriu a gaveta e encontrou [prova de um hobby abandonado].",
+  "preencher": true
+ },
+ {
+  "id": "G006",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eu já estava de casaco, na porta, quando [frase ou acontecimento].",
+  "preencher": true
+ },
+ {
+  "id": "G007",
+  "tipo": "Cena no meio da ação",
+  "texto": "Hoje eu apaguei [número] rascunhos. Um deles era bom.",
+  "preencher": true
+ },
+ {
+  "id": "G008",
+  "tipo": "Cena no meio da ação",
+  "texto": "São [hora], eu trabalhei o dia todo e agora começa a outra vida.",
+  "preencher": true
+ },
+ {
+  "id": "G009",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eu parei na frente da prateleira de [coisa] e não soube escolher.",
+  "preencher": true
+ },
+ {
+  "id": "G010",
+  "tipo": "Cena no meio da ação",
+  "texto": "Fecharam a porta da sala e me perguntaram: \"[pergunta]\".",
+  "preencher": true
+ },
+ {
+  "id": "G011",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eu ri na hora. No ônibus eu entendi.",
+  "preencher": false
+ },
+ {
+  "id": "G012",
+  "tipo": "Cena no meio da ação",
+  "texto": "Essa é a mesa onde eu [papel 1]. E, depois das [hora], é onde eu [papel 2].",
+  "preencher": true
+ },
+ {
+  "id": "G013",
+  "tipo": "Cena no meio da ação",
+  "texto": "Eu gravei esse vídeo quatro vezes. Você está vendo a primeira.",
+  "preencher": false
+ },
+ {
+  "id": "G014",
+  "tipo": "Pergunta incômoda",
+  "texto": "O que você faz quando ninguém está pedindo nada?",
+  "preencher": false
+ },
+ {
+  "id": "G015",
+  "tipo": "Pergunta incômoda",
+  "texto": "Do que você gostava antes de precisar ser boa em alguma coisa?",
+  "preencher": false
+ },
+ {
+  "id": "G016",
+  "tipo": "Pergunta incômoda",
+  "texto": "Se ninguém fosse ver, você ainda faria?",
+  "preencher": false
+ },
+ {
+  "id": "G017",
+  "tipo": "Pergunta incômoda",
+  "texto": "Quem te disse que [crença] e por que você acreditou?",
+  "preencher": true
+ },
+ {
+  "id": "G018",
+  "tipo": "Pergunta incômoda",
+  "texto": "Há quanto tempo você está quase começando?",
+  "preencher": false
+ },
+ {
+  "id": "G019",
+  "tipo": "Pergunta incômoda",
+  "texto": "Você quer mesmo [objetivo] ou só cansou de explicar por que não quer?",
+  "preencher": true
+ },
+ {
+  "id": "G020",
+  "tipo": "Pergunta incômoda",
+  "texto": "Qual parte de você nunca aparece no seu perfil?",
+  "preencher": false
+ },
+ {
+  "id": "G021",
+  "tipo": "Pergunta incômoda",
+  "texto": "O que os seus hobbies largados têm em comum?",
+  "preencher": false
+ },
+ {
+  "id": "G022",
+  "tipo": "Pergunta incômoda",
+  "texto": "Você está esperando ficar pronta para quê, exatamente?",
+  "preencher": false
+ },
+ {
+  "id": "G023",
+  "tipo": "Pergunta incômoda",
+  "texto": "Se você só pudesse guardar um dos seus interesses, por que essa pergunta dói?",
+  "preencher": false
+ },
+ {
+  "id": "G024",
+  "tipo": "Pergunta incômoda",
+  "texto": "Quando foi a última vez que você foi iniciante em público?",
+  "preencher": false
+ },
+ {
+  "id": "G025",
+  "tipo": "Pergunta incômoda",
+  "texto": "Você tem opinião ou só repete a de quem fala bonito?",
+  "preencher": false
+ },
+ {
+  "id": "G026",
+  "tipo": "Pergunta incômoda",
+  "texto": "O que te dá raiva e você nunca transformou em post?",
+  "preencher": false
+ },
+ {
+  "id": "G027",
+  "tipo": "Contra o senso comum",
+  "texto": "Você não precisa de um nicho. Precisa de um jeito de olhar.",
+  "preencher": false
+ },
+ {
+  "id": "G028",
+  "tipo": "Contra o senso comum",
+  "texto": "Constância não é postar todo dia.",
+  "preencher": false
+ },
+ {
+  "id": "G029",
+  "tipo": "Contra o senso comum",
+  "texto": "Planejar demais também é uma forma de fugir.",
+  "preencher": false
+ },
+ {
+  "id": "G030",
+  "tipo": "Contra o senso comum",
+  "texto": "O seu perfil não está bagunçado. Está sem linha.",
+  "preencher": false
+ },
+ {
+  "id": "G031",
+  "tipo": "Contra o senso comum",
+  "texto": "Pare de tentar parecer profissional.",
+  "preencher": false
+ },
+ {
+  "id": "G032",
+  "tipo": "Contra o senso comum",
+  "texto": "Terminar tudo o que começa não é virtude.",
+  "preencher": false
+ },
+ {
+  "id": "G033",
+  "tipo": "Contra o senso comum",
+  "texto": "O conselho \"seja você mesma\" não ajuda ninguém.",
+  "preencher": false
+ },
+ {
+  "id": "G034",
+  "tipo": "Contra o senso comum",
+  "texto": "Você não está sem ideia. Está sem coragem de usar a que tem.",
+  "preencher": false
+ },
+ {
+  "id": "G035",
+  "tipo": "Contra o senso comum",
+  "texto": "Vídeo bonito demais pode afastar quem precisava de você.",
+  "preencher": false
+ },
+ {
+  "id": "G036",
+  "tipo": "Contra o senso comum",
+  "texto": "Ter muitos interesses não é falta de foco.",
+  "preencher": false
+ },
+ {
+  "id": "G037",
+  "tipo": "Contra o senso comum",
+  "texto": "Quem espera inspiração costuma esperar sozinha.",
+  "preencher": false
+ },
+ {
+  "id": "G038",
+  "tipo": "Contra o senso comum",
+  "texto": "Você não precisa aparecer todo dia. Precisa ser reconhecida quando aparece.",
+  "preencher": false
+ },
+ {
+  "id": "G039",
+  "tipo": "Contra o senso comum",
+  "texto": "Copiar o que está em alta é o jeito mais lento de ser lembrada.",
+  "preencher": false
+ },
+ {
+  "id": "G040",
+  "tipo": "Fala de alguém",
+  "texto": "\"Mas afinal, o que você faz?\"",
+  "preencher": false
+ },
+ {
+  "id": "G041",
+  "tipo": "Fala de alguém",
+  "texto": "\"Isso é só uma fase\", me disseram. Já dura [tempo].",
+  "preencher": true
+ },
+ {
+  "id": "G042",
+  "tipo": "Fala de alguém",
+  "texto": "Minha [pessoa] me disse uma coisa que eu odiei e era verdade.",
+  "preencher": true
+ },
+ {
+  "id": "G043",
+  "tipo": "Fala de alguém",
+  "texto": "\"Você começa tudo e não termina nada.\"",
+  "preencher": false
+ },
+ {
+  "id": "G044",
+  "tipo": "Fala de alguém",
+  "texto": "Uma seguidora me perguntou [pergunta] e eu não soube responder.",
+  "preencher": true
+ },
+ {
+  "id": "G045",
+  "tipo": "Fala de alguém",
+  "texto": "\"Quem você pensa que é para falar disso?\"",
+  "preencher": false
+ },
+ {
+  "id": "G046",
+  "tipo": "Fala de alguém",
+  "texto": "Minha chefe achou o meu perfil. Ela disse:",
+  "preencher": false
+ },
+ {
+  "id": "G047",
+  "tipo": "Fala de alguém",
+  "texto": "\"Você devia escolher uma coisa só.\"",
+  "preencher": false
+ },
+ {
+  "id": "G048",
+  "tipo": "Fala de alguém",
+  "texto": "A frase que a minha avó repetia e eu só entendi agora:",
+  "preencher": false
+ },
+ {
+  "id": "G049",
+  "tipo": "Fala de alguém",
+  "texto": "\"Isso não dá dinheiro.\" Eu tinha [idade] anos.",
+  "preencher": true
+ },
+ {
+  "id": "G050",
+  "tipo": "Fala de alguém",
+  "texto": "Me perguntaram o que eu quero ser. Eu fiz uma lista.",
+  "preencher": false
+ },
+ {
+  "id": "G051",
+  "tipo": "Fala de alguém",
+  "texto": "\"Nossa, como você sabe tanto sobre isso?\"",
+  "preencher": false
+ },
+ {
+  "id": "G052",
+  "tipo": "Confissão",
+  "texto": "Eu passei [tempo] planejando um perfil que ninguém viu.",
+  "preencher": true
+ },
+ {
+  "id": "G053",
+  "tipo": "Confissão",
+  "texto": "Eu tenho vergonha de [coisa pequena e específica].",
+  "preencher": true
+ },
+ {
+  "id": "G054",
+  "tipo": "Confissão",
+  "texto": "Eu fingia não ligar para os números.",
+  "preencher": false
+ },
+ {
+  "id": "G055",
+  "tipo": "Confissão",
+  "texto": "Eu já apaguei um post porque [pessoa] viu.",
+  "preencher": true
+ },
+ {
+  "id": "G056",
+  "tipo": "Confissão",
+  "texto": "Eu desisti de [algo que todo mundo quer] e estou aliviada.",
+  "preencher": true
+ },
+ {
+  "id": "G057",
+  "tipo": "Confissão",
+  "texto": "Eu copiei uma criadora por [tempo] e ninguém percebeu. Só eu.",
+  "preencher": true
+ },
+ {
+  "id": "G058",
+  "tipo": "Confissão",
+  "texto": "Eu não terminei [curso, livro, projeto] e não vou terminar.",
+  "preencher": true
+ },
+ {
+  "id": "G059",
+  "tipo": "Confissão",
+  "texto": "Eu comecei esse perfil pelo motivo errado.",
+  "preencher": false
+ },
+ {
+  "id": "G060",
+  "tipo": "Confissão",
+  "texto": "Eu tinha inveja de quem gosta de uma coisa só.",
+  "preencher": false
+ },
+ {
+  "id": "G061",
+  "tipo": "Confissão",
+  "texto": "Eu escrevo legenda como se a minha [pessoa] fosse corrigir.",
+  "preencher": true
+ },
+ {
+  "id": "G062",
+  "tipo": "Confissão",
+  "texto": "Meu perfil tem [número] seguidores e eu quase escondi isso.",
+  "preencher": true
+ },
+ {
+  "id": "G063",
+  "tipo": "Confissão",
+  "texto": "Eu comprei [material caro] para adiar o começo.",
+  "preencher": true
+ },
+ {
+  "id": "G064",
+  "tipo": "Objeto estranho",
+  "texto": "Esse caderno tem três páginas escritas e [número] anos.",
+  "preencher": true
+ },
+ {
+  "id": "G065",
+  "tipo": "Objeto estranho",
+  "texto": "Eu guardo [objeto estranho] na minha mesa de trabalho.",
+  "preencher": true
+ },
+ {
+  "id": "G066",
+  "tipo": "Objeto estranho",
+  "texto": "Essa é a pior peça que eu já fiz, e ela fica na estante.",
+  "preencher": false
+ },
+ {
+  "id": "G067",
+  "tipo": "Objeto estranho",
+  "texto": "O violão está atrás da porta há [tempo].",
+  "preencher": true
+ },
+ {
+  "id": "G068",
+  "tipo": "Objeto estranho",
+  "texto": "Eu tenho uma pasta no celular chamada [nome real].",
+  "preencher": true
+ },
+ {
+  "id": "G069",
+  "tipo": "Objeto estranho",
+  "texto": "Olha o que tem dentro da minha bolsa de [profissão].",
+  "preencher": true
+ },
+ {
+  "id": "G070",
+  "tipo": "Objeto estranho",
+  "texto": "Esse post it está aqui desde [data].",
+  "preencher": true
+ },
+ {
+  "id": "G071",
+  "tipo": "Objeto estranho",
+  "texto": "Eu herdei [objeto] e, junto, uma mania.",
+  "preencher": true
+ },
+ {
+  "id": "G072",
+  "tipo": "Objeto estranho",
+  "texto": "Esse livro tem marca de café em todas as páginas que importam.",
+  "preencher": false
+ },
+ {
+  "id": "G073",
+  "tipo": "Objeto estranho",
+  "texto": "Uma caixa com tudo o que eu larguei. Vou abrir.",
+  "preencher": false
+ },
+ {
+  "id": "G074",
+  "tipo": "Objeto estranho",
+  "texto": "O item mais barato da minha mesa é o que eu mais uso.",
+  "preencher": false
+ },
+ {
+  "id": "G075",
+  "tipo": "Objeto estranho",
+  "texto": "Isso aqui parece lixo. É o começo de tudo.",
+  "preencher": false
+ },
+ {
+  "id": "G076",
+  "tipo": "Lembrança antiga",
+  "texto": "Com [idade] anos eu [brincadeira] por horas e ninguém entendia.",
+  "preencher": true
+ },
+ {
+  "id": "G077",
+  "tipo": "Lembrança antiga",
+  "texto": "A primeira coisa que eu vendi na vida foi [coisa].",
+  "preencher": true
+ },
+ {
+  "id": "G078",
+  "tipo": "Lembrança antiga",
+  "texto": "Eu fui a menina que [cena].",
+  "preencher": true
+ },
+ {
+  "id": "G079",
+  "tipo": "Lembrança antiga",
+  "texto": "A professora de [matéria] escreveu no meu caderno: \"[frase]\".",
+  "preencher": true
+ },
+ {
+  "id": "G080",
+  "tipo": "Lembrança antiga",
+  "texto": "No meu quarto de adolescente tinha [detalhe].",
+  "preencher": true
+ },
+ {
+  "id": "G081",
+  "tipo": "Lembrança antiga",
+  "texto": "Eu lembro do dia em que parei de [prazer].",
+  "preencher": true
+ },
+ {
+  "id": "G082",
+  "tipo": "Lembrança antiga",
+  "texto": "A minha primeira plateia foi [bonecas, primos, cachorro].",
+  "preencher": true
+ },
+ {
+  "id": "G083",
+  "tipo": "Lembrança antiga",
+  "texto": "Antes de saber ler, eu já [ação].",
+  "preencher": true
+ },
+ {
+  "id": "G084",
+  "tipo": "Lembrança antiga",
+  "texto": "Eu apagava o desenho até rasgar a folha.",
+  "preencher": false
+ },
+ {
+  "id": "G085",
+  "tipo": "Lembrança antiga",
+  "texto": "Em [ano], eu jurava que ia ser [profissão].",
+  "preencher": true
+ },
+ {
+  "id": "G086",
+  "tipo": "Lembrança antiga",
+  "texto": "Tem um cheiro que me devolve para [lugar].",
+  "preencher": true
+ },
+ {
+  "id": "G087",
+  "tipo": "Lembrança antiga",
+  "texto": "A última vez que eu [ação] sem pensar em resultado foi em [quando].",
+  "preencher": true
+ },
+ {
+  "id": "G088",
+  "tipo": "Dado ou fato",
+  "texto": "Um estudo deu uma camiseta constrangedora a estudantes para ver quem reparava.",
+  "preencher": false
+ },
+ {
+  "id": "G089",
+  "tipo": "Dado ou fato",
+  "texto": "Pintaram uma cicatriz falsa no rosto de pessoas e depois apagaram em segredo.",
+  "preencher": false
+ },
+ {
+  "id": "G090",
+  "tipo": "Dado ou fato",
+  "texto": "Eu tenho [número] abas abertas e [número] projetos pela metade. Contei hoje.",
+  "preencher": true
+ },
+ {
+  "id": "G091",
+  "tipo": "Dado ou fato",
+  "texto": "Quanto mais a gente vê uma coisa, mais tende a gostar dela.",
+  "preencher": false
+ },
+ {
+  "id": "G092",
+  "tipo": "Dado ou fato",
+  "texto": "Eu contei: em um ano eu comecei [número] coisas.",
+  "preencher": true
+ },
+ {
+  "id": "G093",
+  "tipo": "Dado ou fato",
+  "texto": "Meu post mais simples teve [número] vezes mais visualizações que o mais produzido.",
+  "preencher": true
+ },
+ {
+  "id": "G094",
+  "tipo": "Dado ou fato",
+  "texto": "Levei [número] minutos para gravar e [número] dias para ter coragem de postar.",
+  "preencher": true
+ },
+ {
+  "id": "G095",
+  "tipo": "Dado ou fato",
+  "texto": "Leonardo da Vinci também deixava trabalho inacabado.",
+  "preencher": false
+ },
+ {
+  "id": "G096",
+  "tipo": "Dado ou fato",
+  "texto": "De [número] ideias que eu anotei esse mês, eu usei [número].",
+  "preencher": true
+ },
+ {
+  "id": "G097",
+  "tipo": "Dado ou fato",
+  "texto": "Separei os meus últimos 9 posts por assunto e levei um susto.",
+  "preencher": false
+ },
+ {
+  "id": "G098",
+  "tipo": "Dado ou fato",
+  "texto": "Perguntei a 3 pessoas no que eu sou boa. As 3 deram a mesma resposta.",
+  "preencher": false
+ },
+ {
+  "id": "G099",
+  "tipo": "Dado ou fato",
+  "texto": "Eu testei postar [frequência] por 30 dias. Olha os números.",
+  "preencher": true
+ },
+ {
+  "id": "G100",
+  "tipo": "Fala de alguém",
+  "texto": "\"Você ainda está nessa?\" Estou. E olha o que virou.",
+  "preencher": false
+ }
+]
