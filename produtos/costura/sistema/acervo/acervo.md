@@ -2,7 +2,7 @@
 
 Coletado em 2026-12-29 pelo vidIQ (Instagram e TikTok, Brasil). "Vezes a mediana" compara o post com o desempenho normal do próprio perfil.
 
-Como ler: os números e links são reais. O "por que prende" e o esqueleto são leitura nossa, feita a partir da descrição, do texto de tela e do gancho de cada post, sem assistir às imagens. Em 20 das 30 fichas acima de 1 milhão (F69 a F98), a transcrição completa também foi lida. Os exemplos e as personagens dos roteiros são fictícios. Os ganchos são modelos escritos para o Costura e não foram testados individualmente.
+Como ler: os números e links são reais. O "por que prende" e o esqueleto são leitura nossa, feita a partir da descrição, do texto de tela e do gancho de cada post, sem assistir às imagens. Em 20 das 30 fichas acima de 1 milhão (F69 a F98), a transcrição completa também foi lida. As fichas com a linha "Como gravar" vêm de vídeos analisados cena a cena. Os exemplos e as personagens dos roteiros são fictícios. Os ganchos são modelos escritos para o Costura e não foram testados individualmente.
 
 ## Fichas
 
@@ -951,6 +951,8 @@ Por que prende: Três frases curtas e verdadeiras que doem um pouco. Depois a do
 
 Como foi construído: Três constatações seguidas (0 a 15s). Uma lembrança da mãe explica de onde veio a ideia (15s). A imagem dos capítulos organiza tudo (31s). Aos 68s vira para quem assiste.
 
+Como gravar: 127s, 1 cena(s). Imagem: rosto bem perto, câmera parada na altura dos olhos, luz natural. Voz: fala lenta, com pausas. Texto: amarela, no peito, sincronizada. Música: piano bem baixo. CTA: seguir, nos últimos 3s.
+
 1. Gancho: [Pessoa 1] não vai ver [parte da sua vida]. [Pessoa 2] não viu [outra parte]
 2. Tensão: Conta a cena em que você percebeu isso
 3. Virada: Usa uma imagem só: capítulos, cômodos, estações
@@ -1028,6 +1030,8 @@ Por que prende: Ela já começa rindo do próprio erro. A pessoa ri junto e apre
 
 Como foi construído: A besteira inteira na primeira frase (0s). Lê a reação dos comentários (15s). Explica a lógica errada que parecia certa (47s). Fecha com a informação correta (96s).
 
+Como gravar: 112s, 1 cena(s). Imagem: corpo inteiro na cozinha, câmera parada, fazendo tarefas de casa. Voz: voz gravada por cima, rápida, com risada. Texto: branca, letra de mão, embaixo; imagens de comentários aos 27s e aos 48s. Música: sem música, efeitos na risada. CTA: não pede nada, termina seco.
+
 1. Gancho: Eu [fiz a besteira] achando que [lógica errada]
 2. Tensão: O que as pessoas me disseram quando eu contei
 3. Virada: Por que fazia sentido na minha cabeça
@@ -1044,6 +1048,8 @@ Referência: [@vannysilveiraa](https://www.instagram.com/reel/DeFkDzZxnAs), 2.4M
 Por que prende: O conteúdo está nos comentários. Quem lê fica rolando e quem responde se orgulha.
 
 Como foi construído: Ela sentada no carro, olhando para a câmera, com uma pergunta aberta para um grupo específico.
+
+Como gravar: 5s, 1 cena(s). Imagem: selfie do alto, dentro do carro, quase parada. Voz: sem fala. Texto: quatro linhas brancas paradas no alto o vídeo todo. Música: música em alta. CTA: a própria pergunta, do começo ao fim.
 
 1. Gancho: Vamos nos ajudar? [Grupo específico], [pergunta que elas gostam de responder]
 2. Tensão: Você olhando para a câmera, sem falar
@@ -1108,6 +1114,8 @@ Referência: [@doutorpadilha](https://www.instagram.com/reel/DdDIe41sm9Q), 5.3M 
 Por que prende: Promete um número, nega o que todo mundo imagina e entrega um por vez.
 
 Como foi construído: Promessa com número e três negações (0s). Contraste entre o de cinema e o real (5s). Cada sinal tem nome e cena do dia a dia. Pede para compartilhar antes do último (71s).
+
+Como gravar: 125s, 29 cena(s). Imagem: tela dividida (cena em cima, pessoa embaixo) alternando com tela cheia. Voz: fala rápida e firme. Texto: amarela, maiúscula, no centro. Música: fundo de tensão, baixo. CTA: salvar aos 25s, compartilhar antes do terceiro sinal, comentar no fim.
 
 1. Gancho: Antes de [acontecimento], [coisa] vai te dar três sinais
 2. Tensão: E não é [o que todo mundo pensa]. Isso é o [assunto] de cinema
@@ -1256,6 +1264,8 @@ Por que prende: Todo mundo tem uma coisa parada em casa. E ela quase erra no mei
 
 Como foi construído: O problema da peça (0s) e a pergunta "e se" (8s). Processo com medidas. Falso final aos 56s, porque ainda falta metade. Resultado e pergunta (89s).
 
+Como gravar: 103s, 34 cena(s). Imagem: manequim, mãos e detalhes da peça. Voz: narração animada, com falas ao vivo no meio. Texto: branca, embaixo. Música: pop leve, baixo. CTA: pedir nota aos 90s e perguntar "você usaria?" no fim.
+
 1. Gancho: Eu tinha [coisa] parada porque [defeito]. E se eu fizesse dela [outra coisa]?
 2. Tensão: Três etapas curtas
 3. Virada: Achei que tinha acabado, mas [faltava algo]
@@ -1332,6 +1342,8 @@ Referência: [@patricia_crochexclusivo](https://www.tiktok.com/@patricia_crochex
 Por que prende: Falar de si na terceira pessoa tira a vergonha e transforma crítica em roteiro. Tem 23 segundos.
 
 Como foi construído: Apresenta a personagem (0s). O sonho e o que ela fez. As críticas viram piada com uma série conhecida (6s). A virada: "nem todo mundo". Termina com o resultado (19s).
+
+Como gravar: 23s, 7 cena(s). Imagem: só mãos e a peça, de cima e de perto. Voz: narrador animado, rápido. Texto: nenhum texto. Música: instrumental leve. CTA: nenhum pedido, termina no resultado.
 
 1. Gancho: Essa é a [seu nome]. Ela sempre [desejo antigo]
 2. Tensão: Quando ela mostrou, disseram [crítica]
