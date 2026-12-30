@@ -1,0 +1,59 @@
+[
+ {
+  "titulo": "Comece por aqui",
+  "resumo": "Como usar a Costura para sair do zero.",
+  "status": "rascunho",
+  "aulas": [
+   {
+    "titulo": "Um passeio pelo ateliê",
+    "ir": "/hoje"
+   },
+   {
+    "titulo": "Do modelo ao post, do começo ao fim",
+    "ir": "/criar"
+   },
+   {
+    "titulo": "Como preencher o caderno",
+    "ir": "/caminho/caderno"
+   }
+  ]
+ },
+ {
+  "titulo": "Gravar com o celular",
+  "resumo": "Luz, enquadramento e som com o que você já tem.",
+  "status": "rascunho",
+  "aulas": [
+   {
+    "titulo": "A luz da janela",
+    "ir": "/ideias/como-gravar"
+   },
+   {
+    "titulo": "Mãos, objetos e vídeos sem rosto",
+    "ir": "/ideias/modelos"
+   },
+   {
+    "titulo": "Voz por cima das imagens",
+    "ir": "/ideias/como-gravar"
+   }
+  ]
+ },
+ {
+  "titulo": "Editar sem complicar",
+  "resumo": "Cortar, legendar e publicar pelo celular.",
+  "status": "rascunho",
+  "aulas": [
+   {
+    "titulo": "Texto na tela que dá para ler",
+    "ir": "/criar"
+   },
+   {
+    "titulo": "Cortes e ritmo",
+    "ir": "/criar"
+   },
+   {
+    "titulo": "Capa e legenda",
+    "ir": "/ideias/legendas"
+   }
+  ]
+ }
+]
