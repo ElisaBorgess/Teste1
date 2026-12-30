@@ -30,7 +30,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttl"
  },
  {
   "id": "F02",
@@ -63,7 +64,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F03",
@@ -96,7 +98,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tfcc"
  },
  {
   "id": "F04",
@@ -129,7 +132,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F05",
@@ -162,7 +166,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tccc"
  },
  {
   "id": "F06",
@@ -195,7 +200,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttl"
  },
  {
   "id": "F07",
@@ -228,7 +234,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F08",
@@ -261,7 +268,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F09",
@@ -294,7 +302,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F10",
@@ -348,7 +357,8 @@
    "musica": "música brasileira conhecida",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tcnl"
  },
  {
   "id": "F11",
@@ -381,7 +391,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcnl"
  },
  {
   "id": "F12",
@@ -414,7 +425,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ttct"
  },
  {
   "id": "F13",
@@ -447,7 +459,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttc"
  },
  {
   "id": "F14",
@@ -480,7 +493,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ttcl"
  },
  {
   "id": "F15",
@@ -513,7 +527,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttn"
  },
  {
   "id": "F16",
@@ -546,7 +561,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttc"
  },
  {
   "id": "F17",
@@ -579,7 +595,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcct"
  },
  {
   "id": "F18",
@@ -612,7 +629,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F19",
@@ -645,7 +663,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttl"
  },
  {
   "id": "F20",
@@ -690,7 +709,8 @@
   ],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "fffc"
  },
  {
   "id": "F21",
@@ -723,7 +743,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcnl"
  },
  {
   "id": "F22",
@@ -756,7 +777,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ttcl"
  },
  {
   "id": "F23",
@@ -789,7 +811,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F24",
@@ -822,7 +845,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F25",
@@ -855,7 +879,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F26",
@@ -888,7 +913,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F27",
@@ -921,7 +947,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "fcff"
  },
  {
   "id": "F28",
@@ -954,7 +981,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F29",
@@ -987,7 +1015,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffcf"
  },
  {
   "id": "F30",
@@ -1020,7 +1049,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F31",
@@ -1053,7 +1083,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F32",
@@ -1086,7 +1117,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F33",
@@ -1128,7 +1160,8 @@
    "musica": "piano suave",
    "cta": "seguir e comentar uma palavra aos 110s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F34",
@@ -1161,7 +1194,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F35",
@@ -1194,7 +1228,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F36",
@@ -1227,7 +1262,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttl"
  },
  {
   "id": "F37",
@@ -1260,7 +1296,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F38",
@@ -1293,7 +1330,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "fffc"
  },
  {
   "id": "F39",
@@ -1326,7 +1364,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tctl"
  },
  {
   "id": "F40",
@@ -1359,7 +1398,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ccff"
  },
  {
   "id": "F41",
@@ -1392,7 +1432,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F42",
@@ -1434,7 +1475,8 @@
    "musica": "sem música, só o áudio falado",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tcff"
  },
  {
   "id": "F43",
@@ -1467,7 +1509,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcnl"
  },
  {
   "id": "F44",
@@ -1509,7 +1552,8 @@
    "musica": "sem música",
    "cta": "pedir uma indicação no fim (84s)"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F45",
@@ -1542,7 +1586,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tttt"
  },
  {
   "id": "F46",
@@ -1575,7 +1620,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tctl"
  },
  {
   "id": "F47",
@@ -1608,7 +1654,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffct"
  },
  {
   "id": "F48",
@@ -1650,7 +1697,8 @@
    "musica": "música dramática em alta",
    "cta": "nenhum, o vídeo recomeça"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tccn"
  },
  {
   "id": "F49",
@@ -1692,7 +1740,8 @@
    "musica": "sem música",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F50",
@@ -1725,7 +1774,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcct"
  },
  {
   "id": "F51",
@@ -1767,7 +1817,8 @@
    "musica": "instrumental lento",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ttcl"
  },
  {
   "id": "F52",
@@ -1800,7 +1851,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcnl"
  },
  {
   "id": "F53",
@@ -1833,7 +1885,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F54",
@@ -1866,7 +1919,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F55",
@@ -1908,7 +1962,8 @@
    "musica": "sem música",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F56",
@@ -1941,7 +1996,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F57",
@@ -1986,7 +2042,8 @@
   ],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "tcnl"
  },
  {
   "id": "F58",
@@ -2028,7 +2085,8 @@
    "musica": "música pop animada",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tccl"
  },
  {
   "id": "F59",
@@ -2061,7 +2119,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F60",
@@ -2094,7 +2153,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F61",
@@ -2127,7 +2187,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F62",
@@ -2160,7 +2221,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F63",
@@ -2193,7 +2255,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F64",
@@ -2226,7 +2289,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F65",
@@ -2259,7 +2323,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffcf"
  },
  {
   "id": "F66",
@@ -2292,7 +2357,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F67",
@@ -2325,7 +2391,8 @@
   "outras_provas": [],
   "como_foi_construido": "",
   "estudo": "descrição e texto de tela",
-  "mais_de_1_milhao": false
+  "mais_de_1_milhao": false,
+  "papeis": "ffff"
  },
  {
   "id": "F68",
@@ -2367,7 +2434,8 @@
    "musica": "eletrônica leve",
    "cta": "compra do produto nos últimos 3s (é publicidade)"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "fcfc"
  },
  {
   "id": "F69",
@@ -2409,7 +2477,8 @@
    "musica": "só o som do lugar",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F70",
@@ -2451,7 +2520,8 @@
    "musica": "piano bem baixo",
    "cta": "seguir, nos últimos 3s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F71",
@@ -2493,7 +2563,8 @@
    "musica": "canção brasileira com violão",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tttl"
  },
  {
   "id": "F72",
@@ -2535,7 +2606,8 @@
    "musica": "piano emocional",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tctl"
  },
  {
   "id": "F73",
@@ -2577,7 +2649,8 @@
    "musica": "áudio em alta",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tttc"
  },
  {
   "id": "F74",
@@ -2619,7 +2692,8 @@
    "musica": "funk animado",
    "cta": "seguir para mais relatos, escrito na tela o vídeo todo"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tttl"
  },
  {
   "id": "F75",
@@ -2661,7 +2735,8 @@
    "musica": "sem música, efeitos na risada",
    "cta": "não pede nada, termina seco"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F76",
@@ -2703,7 +2778,8 @@
    "musica": "música em alta",
    "cta": "a própria pergunta, do começo ao fim"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tcpp"
  },
  {
   "id": "F77",
@@ -2745,7 +2821,8 @@
    "musica": "sem música",
    "cta": "compartilhar aos 110s e seguir aos 115s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F78",
@@ -2787,7 +2864,8 @@
    "musica": "eletrônica baixa",
    "cta": "compartilhar aos 87s e comentar aos 125s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F79",
@@ -2829,7 +2907,8 @@
    "musica": "sem música",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F80",
@@ -2871,7 +2950,8 @@
    "musica": "fundo de tensão, baixo",
    "cta": "salvar aos 25s, compartilhar antes do terceiro sinal, comentar no fim"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F81",
@@ -2913,7 +2993,8 @@
    "musica": "balada lenta",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tntl"
  },
  {
   "id": "F82",
@@ -2955,7 +3036,8 @@
    "musica": "música baixa e som da embalagem",
    "cta": "visitar a marca ajudada, no fim"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffcf"
  },
  {
   "id": "F83",
@@ -2997,7 +3079,8 @@
    "musica": "acústica animada",
    "cta": "comentar e marcar a pessoa, aos 126s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "fcfc"
  },
  {
   "id": "F84",
@@ -3039,7 +3122,8 @@
    "musica": "piano triste e baixo",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F85",
@@ -3081,7 +3165,8 @@
    "musica": "batida leve",
    "cta": "seguir para ver a próxima parte, aos 46s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F86",
@@ -3123,7 +3208,8 @@
    "musica": "fundo discreto",
    "cta": "salvar no começo, comentar e seguir aos 68s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F87",
@@ -3165,7 +3251,8 @@
    "musica": "eletrônica com batida marcada",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tccc"
  },
  {
   "id": "F88",
@@ -3207,7 +3294,8 @@
    "musica": "vocal dramático em alta",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tctc"
  },
  {
   "id": "F89",
@@ -3249,7 +3337,8 @@
    "musica": "pop leve, baixo",
    "cta": "pedir nota aos 90s e perguntar \"você usaria?\" no fim"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F90",
@@ -3291,7 +3380,8 @@
    "musica": "instrumental alegre",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F91",
@@ -3333,7 +3423,8 @@
    "musica": "acústica leve",
    "cta": "comentar uma palavra para receber o link, aos 13s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F92",
@@ -3375,7 +3466,8 @@
    "musica": "acústica suave",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "fcff"
  },
  {
   "id": "F93",
@@ -3417,7 +3509,8 @@
    "musica": "som da cozinha bem baixo",
    "cta": "perguntar se gostam de vídeo em parte única, aos 392s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "fffc"
  },
  {
   "id": "F94",
@@ -3459,7 +3552,8 @@
    "musica": "instrumental leve",
    "cta": "nenhum pedido, termina no resultado"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F95",
@@ -3501,7 +3595,8 @@
    "musica": "acústica alegre",
    "cta": "curtir, salvar e seguir, aos 57s"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  },
  {
   "id": "F96",
@@ -3543,7 +3638,8 @@
    "musica": "música animada, sem o som do ambiente",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "cccc"
  },
  {
   "id": "F97",
@@ -3585,7 +3681,8 @@
    "musica": "balada romântica",
    "cta": "código do produto na tela aos 4s (é divulgação)"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "tcct"
  },
  {
   "id": "F98",
@@ -3627,6 +3724,7 @@
    "musica": "eletrônica animada",
    "cta": "nenhum"
   },
-  "mais_de_1_milhao": true
+  "mais_de_1_milhao": true,
+  "papeis": "ffff"
  }
 ]

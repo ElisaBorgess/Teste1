@@ -17,13 +17,13 @@
   "titulo": "Aprendendo a nadar aos 32",
   "ficha": "F10",
   "personagem_ficticia": "analista financeira, natação e fotografia",
-  "gancho": "Aprendendo a nadar aos 32, porque aos 12 eu inventava dor de barriga.",
-  "tensao": "Na primeira aula tinha uma menina de sete anos na raia do lado. Ela me ensinou a soltar o ar embaixo da água.",
-  "virada": "Eu passei vinte anos dizendo \"eu não sou de água\". Eu era só alguém que nunca tinha tentado sem plateia.",
-  "fecho": "Qual é a frase que você repete sobre você e nunca conferiu?",
+  "gancho": "aprendendo a nadar aos 32, porque aos 12 eu inventava dor de barriga",
+  "tensao": "Você na borda da piscina, de touca e óculos, tentando soltar o ar embaixo da água. Uma tomada, sem posar.",
+  "virada": "Não explique a piada. A graça está em parecer sério.",
+  "fecho": "a menina da raia ao lado tem sete anos e me ensinou a respirar. eu passei vinte anos dizendo \"eu não sou de água\".",
   "legenda_primeira_linha": "a minha professora de natação não sabe, mas ela tem sete anos.",
   "palavras": 68,
-  "duracao_estimada_s": 27
+  "duracao_estimada_s": 9
  },
  {
   "id": "R03",
@@ -82,26 +82,26 @@
   "titulo": "O armário de nove hobbies",
   "ficha": "F50",
   "personagem_ficticia": "arquiteta colecionadora de começos",
-  "gancho": "Eu não sei quantos hobbies uma pessoa tem em média, mas esse armário tem material para nove.",
-  "tensao": "Lã, de quando eu ia fazer um cachecol. Aquarela, usada duas vezes. Argila seca. Uma gaita. Eu juro, uma gaita.",
-  "virada": "Eu tinha vergonha dele. Aí eu separei tudo em cima da cama e percebi que oito das nove coisas se fazem com a mão, em silêncio. Eu não estava perdida. Estava procurando a mesma sensação em lugares diferentes.",
-  "fecho": "Abre o seu armário e procura o que se repete. E me fala se tem uma gaita.",
+  "gancho": "eu não sei a média de hobbies por pessoa, mas o meu armário tem material para nove",
+  "tensao": "Você olha para a câmera, séria, com a mão na porta do armário.",
+  "virada": "A porta abre: lã, aquarela, argila seca, uma caixa que você não lembra de ter comprado.",
+  "fecho": "tem uma gaita. eu juro, uma gaita.",
   "legenda_primeira_linha": "fiz as pazes com a argila seca.",
   "palavras": 92,
-  "duracao_estimada_s": 37
+  "duracao_estimada_s": 12
  },
  {
   "id": "R08",
   "titulo": "Tenho 140 seguidores",
   "ficha": "F57",
   "personagem_ficticia": "bibliotecária que faz vídeos sobre cartas",
-  "gancho": "Eu tenho 140 seguidores, e metade me conhece desde o batizado.",
-  "tensao": "Eu quase escondi esse número. A gente aprende a fingir que o perfil é maior do que é.",
-  "virada": "Só que 140 pessoas é uma sala cheia. Se eu entrasse numa sala com 140 pessoas para falar de cartas antigas, eu ia tremer.",
-  "fecho": "Então, sala cheia, boa noite. Quem é você e o que você está começando?",
+  "gancho": "nós, que temos 140 seguidores e metade é parente, vamos ser amigas?",
+  "tensao": "Você dá um giro na cozinha e sorri. Só isso.",
+  "virada": "O texto fica parado até o fim, para dar tempo de ler.",
+  "fecho": "140 pessoas é uma sala cheia. eu falo de cartas antigas. e você, o que está começando?",
   "legenda_primeira_linha": "contei as cadeiras e fiquei nervosa.",
   "palavras": 67,
-  "duracao_estimada_s": 27
+  "duracao_estimada_s": 7
  },
  {
   "id": "R09",
@@ -173,13 +173,13 @@
   "titulo": "Você foi a menina que apagava",
   "ficha": "F36",
   "personagem_ficticia": "professora de artes",
-  "gancho": "Você foi a menina que apagava o desenho até rasgar a folha.",
-  "tensao": "Todo mundo achava bonito, menos você. E, quando alguém elogiava, você apontava o defeito primeiro, para ninguém apontar antes.",
-  "virada": "Hoje você faz a mesma coisa com um rascunho. Apaga, refaz, apaga, até o papel não aguentar. O papel agora é a sua vontade.",
-  "fecho": "Hoje deixa um risco torto. Só um. E posta com ele.",
+  "gancho": "você foi a menina que apagava o desenho até rasgar a folha",
+  "tensao": "todo mundo achava bonito, menos você",
+  "virada": "hoje você faz a mesma coisa com um rascunho",
+  "fecho": "hoje deixa um risco torto. só um. e posta com ele.",
   "legenda_primeira_linha": "para as que gastaram a borracha antes do lápis.",
   "palavras": 66,
-  "duracao_estimada_s": 26
+  "duracao_estimada_s": 10
  },
  {
   "id": "R15",
