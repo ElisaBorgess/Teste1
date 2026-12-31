@@ -13,3 +13,6 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - 31/12 Elisa entrou, fez a entrada e abriu a área de cadastro. Papel admin em duas contas, a pedido.
 - Próximo: revisão das telas pela Elisa, ajustes em um pedido só, depois Kiwify e bloqueio de quem não comprou.
 - Antes de publicar: config.modo_teste = false, webhook da Kiwify.
+- 31/12 Parte Kiwify, Acessos e privacidade pronta (16,2 créditos, total perto de 93,5). 21 testes passaram, segundo o Lovable. Falta o segredo KIWIFY_WEBHOOK_TOKEN, responsável e contato.
+- 31/12 Pedida a última parte: acesso de 1 ano e página de vendas em "/" (texto em pagina-de-vendas.md).
+- Imagem do produto para a Kiwify: produtos/costura/imagens/costura-produto-quadrada.png.
