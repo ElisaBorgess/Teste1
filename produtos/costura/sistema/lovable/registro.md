@@ -10,5 +10,6 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - Total: 77,3 créditos.
 - Para ter código no lugar do link: domínio próprio de e-mail.
 - Não testado: reprodução real de YouTube, Vimeo e Panda.
-- Próximo: Elisa entrar com o e-mail dela, receber o papel admin e revisar as telas.
-- Antes de publicar: config.modo_teste = false, papel admin para a Elisa, webhook da Kiwify.
+- 31/12 Elisa entrou, fez a entrada e abriu a área de cadastro. Papel admin em duas contas, a pedido.
+- Próximo: revisão das telas pela Elisa, ajustes em um pedido só, depois Kiwify e bloqueio de quem não comprou.
+- Antes de publicar: config.modo_teste = false, webhook da Kiwify.
