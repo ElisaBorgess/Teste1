@@ -1,13 +1,13 @@
 # Página de vendas da Costura (texto)
 
 Números conferidos no acervo: 98 modelos, 40 de vídeos com mais de 1 milhão de visualizações, 35 sem precisar falar, 100 primeiras frases, 20 exemplos, 30 dias, 8 etapas do caderno.
-Pendente da Elisa: prazo de acesso, link de compra, contato. Sem depoimentos até existirem de verdade.
+Acesso: 1 ano a partir da compra (decidido em 31/12). Pendente da Elisa: link de compra, contato. Sem depoimentos até existirem de verdade.
 
 ## 1. Abertura
 Título: Você gosta de coisa demais. Dá para criar com tudo isso.
 Texto: A Costura encontra a linha que une os seus assuntos e te diz o que gravar hoje. Você escolhe um modelo de vídeo, faz e posta.
 Botão: Quero a Costura por R$97
-Abaixo: Pagamento único. 7 dias para pedir o dinheiro de volta.
+Abaixo: Pagamento único. Acesso por 1 ano. 7 dias para pedir o dinheiro de volta.
 Imagem: colcha crescendo, com três telas do sistema.
 
 ## 2. Reconhecimento
@@ -55,7 +55,7 @@ Não é para você se:
 
 ## 8. Preço
 Título: R$97 no lançamento
-Texto: Depois do lançamento, passa a custar R$147. Pagamento único, sem mensalidade.
+Texto: Depois do lançamento, passa a custar R$147. Pagamento único, sem mensalidade, com 1 ano de acesso.
 Lista: tudo o que está em "O que tem dentro".
 Botão: Quero a Costura por R$97
 Abaixo: Se não for para você, peça o dinheiro de volta em até 7 dias.
@@ -67,6 +67,7 @@ Abaixo: Se não for para você, peça o dinheiro de volta em até 7 dias.
 - Ela escreve por mim? Não. Ela dá a estrutura, o exemplo e a pergunta certa. Se você usa o ChatGPT, copia o texto pronto para pedir ajuda lá.
 - Vou ganhar seguidores? Ninguém pode prometer isso. O que a Costura faz é te ajudar a postar e a enxergar o que funcionou.
 - Como eu entro? Com o e-mail da compra. Você recebe um link de acesso, sem senha.
+- Por quanto tempo eu tenho acesso? Por 1 ano, a partir do dia da compra. Não renova sozinho nem cobra de novo. Antes de acabar, você pode baixar tudo o que escreveu.
 - Funciona no celular? Sim, e no computador também.
 - Como peço reembolso? Em até 7 dias, pela própria Kiwify.
 
