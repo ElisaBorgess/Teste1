@@ -20,3 +20,4 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - 31/12 PUBLICADO em https://usecostura.lovable.app, com autorização da Elisa. modo_teste = false (só entram admins e e-mails liberados). link_compra vazio: "As vendas abrem em breve". Testado de fora: páginas abrem, demonstração funciona, sem rolagem lateral em 390px, sem login vai para /entrar.
 - Endereço do aviso da Kiwify: https://usecostura.lovable.app/api/public/kiwify (responde 503 até o segredo KIWIFY_WEBHOOK_TOKEN existir).
 - Pedidos ajustes finais: altura de linha dos títulos, ilustrações em "Como funciona", compra de quem estava bloqueada à mão.
+- 31/12 Ajustes finais prontos (5,9 créditos, total perto de 112) e republicados. 23 testes passaram, segundo o Lovable. Na Kiwify o token do webhook já vem pronto (campo cinza): copiar para o segredo KIWIFY_WEBHOOK_TOKEN no Lovable.
