@@ -1,0 +1,592 @@
+{
+ "aula-1": {
+  "fim": 112.491,
+  "falas": [
+   {
+    "bloco": "O seu perfil",
+    "fala": "Esse aqui é o Perfil. A Lia é uma aluna de exemplo, que eu inventei para te mostrar tudo já preenchido.",
+    "t": 0
+   },
+   {
+    "bloco": "O seu perfil",
+    "fala": "O seu vai estar quase vazio, e é assim mesmo que começa.",
+    "t": 9.388
+   },
+   {
+    "bloco": "O seu perfil",
+    "fala": "Aqui ficam o seu nome, o seu arroba e a sua frase. A frase é a linha que passa por todos os seus assuntos. A da Lia é: eu conto o que é feito à mão.",
+    "t": 14.947
+   },
+   {
+    "bloco": "Monte a sua personagem",
+    "fala": "Para mudar, clique em Editar perfil.",
+    "t": 30.724
+   },
+   {
+    "bloco": "Monte a sua personagem",
+    "fala": "Você pode trocar o nome, o arroba e montar a sua personagem. Tem pessoa, tem bicho, e dá para mudar a pele, o cabelo, a roupa e os óculos.",
+    "t": 33.729
+   },
+   {
+    "bloco": "Monte a sua personagem",
+    "fala": "Quando ficar com a sua cara, é só salvar.",
+    "t": 46.521
+   },
+   {
+    "bloco": "A sua colcha",
+    "fala": "Descendo a tela, você encontra a sua colcha. Cada vídeo que você posta vira um retalho.",
+    "t": 50.801
+   },
+   {
+    "bloco": "A sua colcha",
+    "fala": "Com quatro vídeos, ela vira faixa. Com dez, vira manta. Com trinta, colcha.",
+    "t": 58.06
+   },
+   {
+    "bloco": "A sua colcha",
+    "fala": "E se você sumir por umas semanas, ela não desmancha. Quando você volta, entra um retalho com remendo, e a colcha continua dali.",
+    "t": 64.042
+   },
+   {
+    "bloco": "A sua colcha",
+    "fala": "Aqui embaixo ficam os seus assuntos. Clicando em um deles, você troca a estampa.",
+    "t": 74.284
+   },
+   {
+    "bloco": "Os pontos",
+    "fala": "E na aba Pontos ficam os pontos de bordado. São treze, e cada um marca uma coisa que você fez: postar pela primeira vez, voltar depois de sumir, terminar o caderno.",
+    "t": 80.694
+   },
+   {
+    "bloco": "Os pontos",
+    "fala": "Nenhum ponto se perde, nem se você ficar um mês sem aparecer.",
+    "t": 94.336
+   },
+   {
+    "bloco": "Os pontos",
+    "fala": "Por hoje é só isso. Arrume o seu perfil, monte a sua personagem, e na próxima aula a gente descobre o que você vai postar.",
+    "t": 99.898
+   }
+  ]
+ },
+ "aula-2": {
+  "fim": 112.967,
+  "falas": [
+   {
+    "bloco": "Uma pergunta só",
+    "fala": "Sabe aquele dia em que você quer postar, abre o celular e não sai nada? Essa tela foi feita para ele.",
+    "t": 0
+   },
+   {
+    "bloco": "Uma pergunta só",
+    "fala": "O Hoje responde uma pergunta só: o que eu posto hoje? Você não precisa chegar com uma ideia. Precisa dizer como está o seu dia.",
+    "t": 9.387
+   },
+   {
+    "bloco": "Conte como está o dia",
+    "fala": "Primeiro, como você está se sentindo. A Lia hoje está reflexiva.",
+    "t": 20.484
+   },
+   {
+    "bloco": "Conte como está o dia",
+    "fala": "Depois, o que você prefere. Se tem gente em casa, clique aqui, e ele já marca sem rosto e sem fala.",
+    "t": 25.616
+   },
+   {
+    "bloco": "Conte como está o dia",
+    "fala": "Isso vale de verdade: se você pediu para não aparecer, não vem nenhum vídeo em que você precise aparecer.",
+    "t": 35.001
+   },
+   {
+    "bloco": "Puxe o fio",
+    "fala": "Agora puxe o fio do carretel.",
+    "t": 43.538
+   },
+   {
+    "bloco": "Puxe o fio",
+    "fala": "E chegam três possibilidades para o seu dia.",
+    "t": 46.542
+   },
+   {
+    "bloco": "Puxe o fio",
+    "fala": "Em cada uma você vê se o vídeo tem fala, quanto tempo ele dura e quantas visualizações teve o original que serviu de modelo.",
+    "t": 50.401
+   },
+   {
+    "bloco": "Puxe o fio",
+    "fala": "Embaixo vem um exemplo e, em uma linha, o que você vai precisar fazer.",
+    "t": 61.068
+   },
+   {
+    "bloco": "Puxe o fio",
+    "fala": "Se não gostar de nenhuma, puxe de novo que vêm outras.",
+    "t": 67.477
+   },
+   {
+    "bloco": "O passo do dia e a mistura",
+    "fala": "Mais para baixo fica o próximo passo do seu caminho de trinta dias, uma tarefa pequena para quando você não quiser gravar.",
+    "t": 72.61
+   },
+   {
+    "bloco": "O passo do dia e a mistura",
+    "fala": "E aqui você mistura dois assuntos seus. Clique em sortear até aparecer uma frase que te dê vontade de responder.",
+    "t": 82.427
+   },
+   {
+    "bloco": "O passo do dia e a mistura",
+    "fala": "Às vezes sai estranho. Guarde os estranhos, porque pouca gente chegaria neles.",
+    "t": 91.388
+   },
+   {
+    "bloco": "Escolha uma",
+    "fala": "Quando uma ideia te chamar, clique em Fazer este vídeo.",
+    "t": 96.945
+   },
+   {
+    "bloco": "Escolha uma",
+    "fala": "Pronto. Ela já está na sua mesa, com tudo separado. Na próxima aula a gente termina esse vídeo, do começo ao post.",
+    "t": 101.653
+   }
+  ]
+ },
+ "aula-3": {
+  "fim": 175.748,
+  "falas": [
+   {
+    "bloco": "A mesa de trabalho",
+    "fala": "Essa é a sua mesa de trabalho. A ideia que a Lia escolheu já está aqui, e ela vai passar por quatro etapas: escrever, gravar, legenda e postar.",
+    "t": 0
+   },
+   {
+    "bloco": "A mesa de trabalho",
+    "fala": "No alto fica o resumo do que fazer. Esse vídeo não tem fala: são duas frases na tela e uma cena só.",
+    "t": 12.365
+   },
+   {
+    "bloco": "A mesa de trabalho",
+    "fala": "Comece dizendo qual é o assunto. Livros.",
+    "t": 22.176
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "Em Escrever, cada parte tem uma explicação em cima e um espaço embaixo. A explicação é do modelo. O espaço é da sua história.",
+    "t": 25.605
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "A Lia vai falar de um livro que ela marcou na cozinha.",
+    "t": 36.272
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "E na segunda parte entra o trecho que ela sublinhou.",
+    "t": 41.829
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "O que você escreve é salvo sozinho. Dá para parar no meio e voltar amanhã.",
+    "t": 46.535
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "Se travar, use este botão. Ele copia o seu texto com as instruções prontas, para você colar no seu ChatGPT ou no Claude.",
+    "t": 53.371
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "E o texto já pede que ele te faça perguntas, em vez de inventar a sua vida.",
+    "t": 63.609
+   },
+   {
+    "bloco": "1. Escrever",
+    "fala": "Terminou? Pronto, ir gravar.",
+    "t": 71.298
+   },
+   {
+    "bloco": "2. Gravar",
+    "fala": "Aqui está como filmar: quantas cenas, quanto tempo, onde fica o texto e que música combina.",
+    "t": 73.45
+   },
+   {
+    "bloco": "2. Gravar",
+    "fala": "Anote qual vai ser a sua cena e marque quando terminar de gravar.",
+    "t": 80.711
+   },
+   {
+    "bloco": "2. Gravar",
+    "fala": "Nos vídeos com fala, aparece também um botão que abre o texto em letra grande, para você ler enquanto grava.",
+    "t": 86.694
+   },
+   {
+    "bloco": "2. Gravar",
+    "fala": "Já gravou? Vamos para a legenda.",
+    "t": 95.66
+   },
+   {
+    "bloco": "3. Legenda",
+    "fala": "Comece por um destes modelos. Ele já vem com as quebras de linha, e o que está entre colchetes é a parte que você troca.",
+    "t": 98.664
+   },
+   {
+    "bloco": "3. Legenda",
+    "fala": "A primeira linha é a mais importante, porque é ela que aparece antes do mais.",
+    "t": 109.757
+   },
+   {
+    "bloco": "3. Legenda",
+    "fala": "Quando terminar, copie a legenda e siga para postar.",
+    "t": 116.589
+   },
+   {
+    "bloco": "4. Postar",
+    "fala": "Antes de publicar, são cinco perguntas rápidas. A primeira é a que eu mais quero que você leve: só eu poderia postar exatamente isso?",
+    "t": 120.869
+   },
+   {
+    "bloco": "4. Postar",
+    "fala": "Aí você publica no Instagram, do jeito que sempre faz, volta aqui e clica em Já postei.",
+    "t": 131.532
+   },
+   {
+    "bloco": "4. Postar",
+    "fala": "E o vídeo vira um retalho da sua colcha.",
+    "t": 139.218
+   },
+   {
+    "bloco": "Todos os vídeos",
+    "fala": "Para ver tudo o que está em andamento, volte em Criar e abra Todos os vídeos.",
+    "t": 143.498
+   },
+   {
+    "bloco": "Todos os vídeos",
+    "fala": "De um lado ficam as ideias, no meio o que você está fazendo e, no fim, o que já gravou e falta postar.",
+    "t": 150.758
+   },
+   {
+    "bloco": "Todos os vídeos",
+    "fala": "Passou uma ideia pela cabeça no meio do dia? Escreva aqui e guarde.",
+    "t": 160.997
+   },
+   {
+    "bloco": "Todos os vídeos",
+    "fala": "E para começar outro, clique em Novo vídeo. Só tente terminar um antes de abrir cinco.",
+    "t": 166.986
+   }
+  ]
+ },
+ "aula-4": {
+  "fim": 141.478,
+  "falas": [
+   {
+    "bloco": "A sua estante",
+    "fala": "O Hoje escolhe por você. Aqui em Ideias é o contrário: é onde você vem olhar com calma e escolher.",
+    "t": 0
+   },
+   {
+    "bloco": "A sua estante",
+    "fala": "Em cima ficam seis prateleiras. Vou abrir uma por uma.",
+    "t": 8.963
+   },
+   {
+    "bloco": "Modelos",
+    "fala": "Em Modelos tem noventa e oito estruturas, tiradas de vídeos que foram muito além do normal do próprio perfil. Quarenta delas vieram de vídeos com mais de um milhão de visualizações.",
+    "t": 17.42
+   },
+   {
+    "bloco": "Modelos",
+    "fala": "Você pode filtrar. Só os de um milhão, só sem rosto, só sem fala.",
+    "t": 31.071
+   },
+   {
+    "bloco": "Modelos",
+    "fala": "Clique em um deles para entender por que ele prende e o que entra em cada parte.",
+    "t": 37.478
+   },
+   {
+    "bloco": "Modelos",
+    "fala": "O modelo te empresta o esqueleto. A história precisa ser sua.",
+    "t": 45.166
+   },
+   {
+    "bloco": "Temas",
+    "fala": "Em Temas, as ideias já vêm com os seus assuntos dentro. Gostou de uma, clique em Guardar e ela vai para a lista dos seus vídeos.",
+    "t": 50.297
+   },
+   {
+    "bloco": "Primeiras frases",
+    "fala": "Em Primeiras frases são cem começos. Clique em sortear e leia em voz alta. Se parecer com o seu jeito de falar, use.",
+    "t": 61.812
+   },
+   {
+    "bloco": "Primeiras frases",
+    "fala": "Se não for para agora, clique em Guardar, e ela fica esperando por você no filtro dos guardados.",
+    "t": 72.051
+   },
+   {
+    "bloco": "Exemplos",
+    "fala": "Em Exemplos tem vinte roteiros prontos, com personagens inventadas, para você ver um modelo funcionando do começo ao fim.",
+    "t": 80.161
+   },
+   {
+    "bloco": "Exemplos",
+    "fala": "Leia como quem prova a receita antes de cozinhar. Não é para copiar.",
+    "t": 88.696
+   },
+   {
+    "bloco": "Como gravar",
+    "fala": "Em Como gravar estão as cinco receitas que mais aparecem nos vídeos de um milhão. Cada uma com o passo a passo.",
+    "t": 94.679
+   },
+   {
+    "bloco": "Como gravar",
+    "fala": "Se você estiver com pressa, leia pelo menos o erro comum, que fica no fim de cada uma.",
+    "t": 104.491
+   },
+   {
+    "bloco": "Legendas",
+    "fala": "E em Legendas ficam oito modelos para copiar e, mais embaixo, pedidos para o fim do vídeo.",
+    "t": 112.606
+   },
+   {
+    "bloco": "Legendas",
+    "fala": "Uma curiosidade: dos quarenta vídeos de um milhão que a gente estudou, vinte e dois não pedem nada.",
+    "t": 120.338
+   },
+   {
+    "bloco": "Legendas",
+    "fala": "Só cuidado para não morar aqui. Olhar modelo parece trabalho, mas não é vídeo. Escolha um, clique em Fazer este vídeo e vá para a mesa.",
+    "t": 128.458
+   }
+  ]
+ },
+ "aula-5": {
+  "fim": 99.711,
+  "falas": [
+   {
+    "bloco": "As aulas",
+    "fala": "Aprender é onde ficam as aulas, inclusive esta que você está vendo.",
+    "t": 0
+   },
+   {
+    "bloco": "As aulas",
+    "fala": "Quando terminar uma aula, marque como assistida. Embaixo do vídeo tem um espaço para as suas anotações, e só você vê.",
+    "t": 5.557
+   },
+   {
+    "bloco": "Os 30 dias",
+    "fala": "Se você não sabe por onde começar, comece pelos 30 dias.",
+    "t": 14.944
+   },
+   {
+    "bloco": "Os 30 dias",
+    "fala": "São trinta tarefas pequenas, e cada botão é um dia. Primeiro você acha a sua linha, depois começa pequeno, ganha ritmo e, no fim, olha o que ficou.",
+    "t": 20.076
+   },
+   {
+    "bloco": "Os 30 dias",
+    "fala": "Clique em um dia para ver a tarefa e quanto tempo ela leva.",
+    "t": 32.443
+   },
+   {
+    "bloco": "Os 30 dias",
+    "fala": "O link Ir para lá te leva direto para o lugar certo. Fez, costure o botão.",
+    "t": 38.425
+   },
+   {
+    "bloco": "Os 30 dias",
+    "fala": "E se você pular um dia, ou uma semana, nada se desfaz. O caminho espera.",
+    "t": 45.688
+   },
+   {
+    "bloco": "Começar escondido",
+    "fala": "Agora, se o que te segura é alguém conhecido te ver, abra Começar escondido.",
+    "t": 52.525
+   },
+   {
+    "bloco": "Começar escondido",
+    "fala": "São seis passos para começar sem contar para ninguém. Nenhum deles garante que ninguém vai te achar, mas todos diminuem a chance.",
+    "t": 58.933
+   },
+   {
+    "bloco": "Começar escondido",
+    "fala": "E aqui você marca quem já sabe. Ninguém também é uma resposta, e você muda quando quiser.",
+    "t": 68.744
+   },
+   {
+    "bloco": "Leituras",
+    "fala": "Por último, as Leituras. São doze, de um minuto cada, com uma coisa para fazer no fim.",
+    "t": 76.429
+   },
+   {
+    "bloco": "Leituras",
+    "fala": "Boas para aquele dia em que você não quer gravar, mas também não quer sumir.",
+    "t": 84.116
+   },
+   {
+    "bloco": "Leituras",
+    "fala": "Ficou faltando uma aba, o Caderno. Ele merece uma aula só dele, e é a próxima.",
+    "t": 90.948
+   }
+  ]
+ },
+ "aula-6": {
+  "fim": 125.94,
+  "falas": [
+   {
+    "bloco": "Para que serve",
+    "fala": "Quando alguém pergunta do que é o seu perfil, você trava? O Caderno serve para isso.",
+    "t": 0
+   },
+   {
+    "bloco": "Para que serve",
+    "fala": "São oito etapas curtas que vão da bagunça até a sua bio. Não faça tudo no mesmo dia: uma por vez já está ótimo.",
+    "t": 7.259
+   },
+   {
+    "bloco": "O que sempre volta",
+    "fala": "Na primeira, liste tudo o que você já começou. Curso, hobby, mania de madrugada.",
+    "t": 17.926
+   },
+   {
+    "bloco": "O que sempre volta",
+    "fala": "Depois clique em cada item para marcar. V é o que voltou sozinho, F foi fase e O foi obrigação.",
+    "t": 24.335
+   },
+   {
+    "bloco": "O que sempre volta",
+    "fala": "Olhe só para os que voltaram. É ali que está o seu material.",
+    "t": 33.296
+   },
+   {
+    "bloco": "As pistas",
+    "fala": "A segunda etapa olha para trás: o que você fazia por horas quando era criança, e o que te irrita ver malfeito.",
+    "t": 39.277
+   },
+   {
+    "bloco": "As pistas",
+    "fala": "A terceira olha para fora. Você copia esta mensagem, manda para três pessoas e anota o que se repetiu nas respostas.",
+    "t": 49.089
+   },
+   {
+    "bloco": "Do verbo à frase",
+    "fala": "Na quarta, você troca o assunto pelo verbo. O que você estava fazendo de verdade ali? Escolha os dois que mais se repetem.",
+    "t": 58.476
+   },
+   {
+    "bloco": "Do verbo à frase",
+    "fala": "E com eles você escreve a sua frase. Ela aparece aqui em cima enquanto você digita.",
+    "t": 68.713
+   },
+   {
+    "bloco": "Do verbo à frase",
+    "fala": "Ela não precisa ser linda. Passe pelos quatro testes e siga com o que tem.",
+    "t": 78.303
+   },
+   {
+    "bloco": "Do caderno para o perfil",
+    "fala": "Depois você escolhe como tudo isso cabe no perfil: um guarda-chuva, uma lente ou um fio.",
+    "t": 85.134
+   },
+   {
+    "bloco": "Do caderno para o perfil",
+    "fala": "Na sétima, para cada assunto, pense em como as pessoas procuram por ele. Use palavra simples, do jeito que se digita na busca.",
+    "t": 92.393
+   },
+   {
+    "bloco": "Do caderno para o perfil",
+    "fala": "E a última monta a sua bio em três linhas. Do lado você já vê como fica.",
+    "t": 102.631
+   },
+   {
+    "bloco": "Do caderno para o perfil",
+    "fala": "Copie, cole no seu perfil hoje mesmo, e pronto. Dá para mudar quando você quiser.",
+    "t": 111.621
+   },
+   {
+    "bloco": "Do caderno para o perfil",
+    "fala": "Se quiser lapidar, este botão leva o caderno inteiro para o seu ChatGPT.",
+    "t": 118.455
+   }
+  ]
+ },
+ "aula-7": {
+  "fim": 121.636,
+  "falas": [
+   {
+    "bloco": "Depois de postar",
+    "fala": "Você postou. Agora vem a parte difícil, que é ficar atualizando o aplicativo para ver se alguém curtiu.",
+    "t": 0
+   },
+   {
+    "bloco": "Depois de postar",
+    "fala": "O meu pedido é: feche o aplicativo e volte aqui em três dias. Número de primeiro dia não é resposta sobre você.",
+    "t": 8.109
+   },
+   {
+    "bloco": "Depois de postar",
+    "fala": "Quando voltar, entre no Perfil e abra O que funcionou.",
+    "t": 17.927
+   },
+   {
+    "bloco": "Anote três números",
+    "fala": "Aqui embaixo estão os seus vídeos postados. Clique no que você quer anotar.",
+    "t": 22.634
+   },
+   {
+    "bloco": "Anote três números",
+    "fala": "São três números, e você acha todos no próprio Instagram: salvamentos, compartilhamentos e seguidores novos.",
+    "t": 28.616
+   },
+   {
+    "bloco": "Anote três números",
+    "fala": "Repare que não tem curtida. Salvamento diz que serviu para alguém. Compartilhamento diz que alguém se reconheceu e quis mostrar.",
+    "t": 35.449
+   },
+   {
+    "bloco": "Anote três números",
+    "fala": "Guardou, acabou.",
+    "t": 44.409
+   },
+   {
+    "bloco": "Leia as pistas",
+    "fala": "Com três vídeos anotados, aparecem as comparações. Qual formato rende mais e qual assunto rende mais, no seu perfil.",
+    "t": 46.3
+   },
+   {
+    "bloco": "Leia as pistas",
+    "fala": "E aqui vem um palpite. Trate como pista, porque poucos vídeos ainda não provam nada.",
+    "t": 54.837
+   },
+   {
+    "bloco": "Leia as pistas",
+    "fala": "O melhor uso dele é este botão. Você refaz o vídeo que mais deu certo, com outro assunto seu.",
+    "t": 61.673
+   },
+   {
+    "bloco": "Leia as pistas",
+    "fala": "Lá em cima, a vitrine mostra os seus últimos nove vídeos e avisa qual assunto ficou de fora.",
+    "t": 70.213
+   },
+   {
+    "bloco": "Se der vontade de apagar",
+    "fala": "E se um vídeo for mal e der vontade de apagar? Clique nele e em Quero apagar este post.",
+    "t": 78.324
+   },
+   {
+    "bloco": "Se der vontade de apagar",
+    "fala": "Ele te pergunta o motivo e te oferece um dia de pausa antes de decidir. Aí você decide no dia seguinte, com calma.",
+    "t": 86.86
+   },
+   {
+    "bloco": "Fechamento",
+    "fala": "E é isso. Agora você conhece a Costura inteira: o Hoje te dá uma ideia, o Criar te leva até o fim, as Ideias te dão repertório e o Aprender te acompanha.",
+    "t": 97.102
+   },
+   {
+    "bloco": "Fechamento",
+    "fala": "O resto é com você, um vídeo de cada vez. Fecha esta aula, abre o Hoje e puxa o fio.",
+    "t": 111.171
+   }
+  ]
+ }
+}
