@@ -23,3 +23,5 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - 31/12 Ajustes finais prontos (5,9 créditos, total perto de 112) e republicados. 23 testes passaram, segundo o Lovable. Na Kiwify o token do webhook já vem pronto (campo cinza): copiar para o segredo KIWIFY_WEBHOOK_TOKEN no Lovable.
 - 31/12 Kiwify ligada: token reconhecido (sem assinatura responde 401) e aviso de teste de compra aprovada liberou 1 ano. Registro de teste apagado. Contato e responsável preenchidos na privacidade.
 - Checkout: https://pay.kiwify.com.br/IDTDQQ2 . Em 31/12 mostrava "You need to complete your registration before you can start selling": falta a Elisa completar o cadastro na Kiwify. link_compra segue vazio até lá.
+- 01/01 Conta da Kiwify trocada pela do CPF da Elisa. Checkout valendo: https://pay.kiwify.com.br/rNVuUcS (o IDTDQQ2 foi abandonado). Token novo, republicado, aviso de teste liberou 1 ano, registro de teste apagado.
+- 01/01 VENDAS ABERTAS: link_compra preenchido. Ainda não houve compra real nem teste de reembolso vindo da Kiwify.
