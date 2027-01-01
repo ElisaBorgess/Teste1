@@ -37,3 +37,4 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - /gerenciar: o servidor devolve "não encontrada" para quem não é admin (conferido no código, falta testar com conta de aluna).
 - Não feito: juntar as abas Primeiras frases e Legendas dentro do Criar. É decisão da Elisa.
 - Publicado em 01/01/2027, commit 57e5c77 (9,7 créditos). Os 25 testes do Lovable passaram. Falta conferir com login as telas internas.
+- Compra real de teste em 01/01/2027: a Kiwify avisou a compra e o sistema liberou o acesso; 7 minutos depois veio o reembolso e o acesso foi bloqueado sozinho. Login por e-mail também funcionou. kiwify_produto_id segue vazio (sem ele, outro produto da mesma conta pode liberar a Costura).
