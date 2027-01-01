@@ -31,3 +31,8 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - Vendas: https://acostura.lovable.app (projeto "Costura Vendas", 71d033ca-6c3c-4e0b-a6b7-9bb16492057e). É um HTML pronto, sem banco e sem login. Fonte em `produtos/costura/pagina/base.html`; gerar o pacote com `empacotar.py SITE TEXTO_CONTATO PASTA_TESTE`.
 - Sistema: https://usecostura.lovable.app, só login e sistema. "/" leva ao login, "/conhecer" leva ao site de vendas.
 - O link de compra da página nova está escrito no HTML (pay.kiwify.com.br/rNVuUcS). Se mudar na Kiwify, mudar também em base.html.
+
+## 01/01/2027: teste de usuária (Claude no Chrome)
+- Confirmados no código e enviados para correção: Editar perfil não abre, Sugerir um começo apaga o texto, cards espremidos no quadro, falta "Novo vídeo", rolagem até as ideias, aviso ao avançar vazio, voltar etapa, renomear vídeo, ajuda do chat, texto em tela cheia, Aprender abrindo em aulas vazias, texto da vitrine, respiro, Ç, visualizações e Guardar vazio.
+- /gerenciar: o servidor devolve "não encontrada" para quem não é admin (conferido no código, falta testar com conta de aluna).
+- Não feito: juntar as abas Primeiras frases e Legendas dentro do Criar. É decisão da Elisa.
