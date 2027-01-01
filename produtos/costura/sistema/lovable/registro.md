@@ -25,3 +25,9 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - Checkout: https://pay.kiwify.com.br/IDTDQQ2 . Em 31/12 mostrava "You need to complete your registration before you can start selling": falta a Elisa completar o cadastro na Kiwify. link_compra segue vazio até lá.
 - 01/01 Conta da Kiwify trocada pela do CPF da Elisa. Checkout valendo: https://pay.kiwify.com.br/rNVuUcS (o IDTDQQ2 foi abandonado). Token novo, republicado, aviso de teste liberou 1 ano, registro de teste apagado.
 - 01/01 VENDAS ABERTAS: link_compra preenchido. Ainda não houve compra real nem teste de reembolso vindo da Kiwify.
+
+## 01/01/2027: página de vendas em site separado
+- Pedido da Elisa: vendas e sistema em endereços diferentes, para ninguém cair no lugar errado.
+- Vendas: https://acostura.lovable.app (projeto "Costura Vendas", 71d033ca-6c3c-4e0b-a6b7-9bb16492057e). É um HTML pronto, sem banco e sem login. Fonte em `produtos/costura/pagina/base.html`; gerar o pacote com `empacotar.py SITE TEXTO_CONTATO PASTA_TESTE`.
+- Sistema: https://usecostura.lovable.app, só login e sistema. "/" leva ao login, "/conhecer" leva ao site de vendas.
+- O link de compra da página nova está escrito no HTML (pay.kiwify.com.br/rNVuUcS). Se mudar na Kiwify, mudar também em base.html.
