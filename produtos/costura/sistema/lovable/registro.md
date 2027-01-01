@@ -36,3 +36,4 @@ Projeto: https://lovable.dev/projects/3109c5df-8461-4dd8-936d-5d6fe3f0dbbf (não
 - Confirmados no código e enviados para correção: Editar perfil não abre, Sugerir um começo apaga o texto, cards espremidos no quadro, falta "Novo vídeo", rolagem até as ideias, aviso ao avançar vazio, voltar etapa, renomear vídeo, ajuda do chat, texto em tela cheia, Aprender abrindo em aulas vazias, texto da vitrine, respiro, Ç, visualizações e Guardar vazio.
 - /gerenciar: o servidor devolve "não encontrada" para quem não é admin (conferido no código, falta testar com conta de aluna).
 - Não feito: juntar as abas Primeiras frases e Legendas dentro do Criar. É decisão da Elisa.
+- Publicado em 01/01/2027, commit 57e5c77 (9,7 créditos). Os 25 testes do Lovable passaram. Falta conferir com login as telas internas.
