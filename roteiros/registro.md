@@ -25,3 +25,7 @@ Títulos seguem os padrões de `analises/2026-11-22-titulos-virais-youtube.md`.
 - Em seis meses: conseguiu um emprego que virou clientes, abriu empresa, começou relacionamento com quem ama, mudou para o apartamento dos sonhos, começou o canal. Esperava comprar um carro; aprendeu que mudar era prioridade.
 - Pediu demissão para abrir a empresa; a mãe pediu para esperar até o fim do ano. O chefe virou o primeiro cliente. Trabalhava 12h por dia, ia do trabalho pro curso. Ao querer morar sozinha, a mãe falou do preço do aluguel. Chorou na primeira noite no apartamento. O namorado citou "torna-te quem tu és".
 - Tem um cliente artista, empresário e professor que também sofreu com "o que você faz?" (usado no vídeo de múltiplos interesses).
+
+## Aulas da Costura (01/01/2027)
+
+Sete aulas de uso do sistema, sem autor nem conceito batizado (são tutoriais). Roteiros e vídeos da tela em `produtos/costura/aulas/`, página "Aulas da Costura" no Notion. Aula 1 abre com a confissão "em tese, eu era a pessoa que sabia postar" e a lista do que começou e parou: não repetir essa abertura nos próximos reels. Nenhum fato novo sobre ela.
